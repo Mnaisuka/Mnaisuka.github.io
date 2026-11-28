@@ -12599,13 +12599,16 @@
     "Replaces": [],
     "ModUrl": "https://github.com/karsontr13/TLD-Seamless-Interiors",
     "RepoName": "SeamlessInteriors",
-    "Dependencies": [],
-    "Version": "2.5.0",
+    "Dependencies": [
+      "ModData",
+      "ComplexLogger"
+    ],
+    "Version": "2.5.5",
     "Error": false,
     "AutoUpdate": false,
-    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.0/SeamlessInteriors.dll",
+    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.5/SeamlessInteriors.dll",
     "Downloads": [
-      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.0/SeamlessInteriors.dll"
+      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.5/SeamlessInteriors.dll"
     ],
     "AuthorUrl": "https://github.com/karsontr13",
     "SupportUrl": "https://buymeacoffee.com/karsontr13",
@@ -12618,7 +12621,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-07-10",
-    "Updated": "2026-11-09",
+    "Updated": "2026-11-28",
     "Images": [
       "/thelongdark/assets/img/mods/cf2ded295663db4911d8e7aa.png?v=2d1a4a9c335d"
     ],
