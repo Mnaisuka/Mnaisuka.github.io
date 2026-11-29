@@ -12907,7 +12907,7 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "2.0.0",
+    "Version": "2.1.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/JesseWV/TLD-SilentWalker/releases/latest/download/SilentWalker.dll",
@@ -12921,18 +12921,18 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.60",
       "ml": "0.7.2"
     },
     "Released": "2026-10-01",
-    "Updated": "2026-10-01",
+    "Updated": "2026-11-28",
     "Images": [
       "/thelongdark/assets/img/mods/b65a3d90085a8efc3c836633.jpg?v=ce8572e256e6"
     ],
     "Status": {
       "working": true,
       "beta": false,
-      "patchnotes": "COMPLETE OVERHAUL! Now with two modes - Linked: One slider makes your footsteps quieter, for you AND for wildlife - Separate: Tune how much is just what you hear versus what the wildlife hears. Plus pack noise sliders for small supplies, wood, metal and water, detailed ground, clothing and tone controls, and an Enabled switch. Your 1.0.0 settings carry over.",
+      "patchnotes": "Fixed for TLD 2.60: the boots, clothing, pack and tone sliders work again (the update had stopped the mod's footstep sounds from loading). The settings menu is reorganized: a Wildlife hears choice, one overall slider, and a Your gear section (boots, clothing, Pack - Supplies, Wood, Metal, Water) that explains how the sliders combine. Your 2.0.0 settings carry over and sound the same.",
       "notes": "",
       "issues": ""
     },
