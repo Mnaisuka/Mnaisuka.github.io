@@ -1691,6 +1691,58 @@
     ]
   },
   {
+    "DisplayName": "BetterFlasks",
+    "Name": "BetterFlasks",
+    "Type": "mod",
+    "Author": "hzb1130",
+    "DisplayAuthor": [
+      "hzb1130"
+    ],
+    "Description": "Drink hot water from flasks, plus some basic modification features. 喝热水的保温杯。",
+    "Aliases": [
+      "BetterFlasks"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/hzb1130/BetterFlasks",
+    "RepoName": "BetterFlasks",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/hzb1130/BetterFlasks/releases/download/v1.0.1/BetterFlasks.dll",
+    "Downloads": [
+      "https://github.com/hzb1130/BetterFlasks/releases/latest/download/BetterFlasks.dll",
+      "https://github.com/hzb1130/BetterFlasks/releases/download/v1.0.1/BetterFlasks.dll"
+    ],
+    "AuthorUrl": "https://github.com/hzb1130",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "",
+      "ml": ""
+    },
+    "Released": "2026-11-30",
+    "Updated": "2026-11-25",
+    "Images": [
+      "/thelongdark/assets/img/mods/244650f2fc4384658dac7b46.png?v=5edbc230f454"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
+    "GameVersion": []
+  },
+  {
     "DisplayName": "扩建捕兽人小屋",
     "Name": "BiggerTrappers",
     "Type": "mod",
