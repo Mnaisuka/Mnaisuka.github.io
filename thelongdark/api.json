@@ -1723,8 +1723,8 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "",
-      "ml": ""
+      "tld": "2.60",
+      "ml": "0.7.2"
     },
     "Released": "2026-11-30",
     "Updated": "2026-11-25",
@@ -12675,7 +12675,7 @@
     "Released": "2026-07-10",
     "Updated": "2026-11-28",
     "Images": [
-      "/thelongdark/assets/img/mods/cf2ded295663db4911d8e7aa.png?v=2d1a4a9c335d"
+      "/thelongdark/assets/img/mods/f8ae8b18e91daf65b42f9fa4.png?v=5f9a70ae2b46"
     ],
     "Status": {
       "working": true,
