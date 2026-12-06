@@ -13823,12 +13823,12 @@
       "ModComponent",
       "ModData"
     ],
-    "Version": "0.1.2",
+    "Version": "0.1.3",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/karsontr13/Steam-Railway/releases/download/v0.1.2/SteamRailway.dll",
+    "Download": "https://github.com/karsontr13/Steam-Railway/releases/download/v0.1.3/SteamRailway.dll",
     "Downloads": [
-      "https://github.com/karsontr13/Steam-Railway/releases/download/v0.1.2/SteamRailway.dll"
+      "https://github.com/karsontr13/Steam-Railway/releases/download/v0.1.3/SteamRailway.dll"
     ],
     "AuthorUrl": "https://github.com/karsontr13",
     "SupportUrl": "https://buymeacoffee.com/karsontr13",
@@ -13841,7 +13841,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-11-22",
-    "Updated": "2026-11-26",
+    "Updated": "2026-12-06",
     "Images": [
       "/thelongdark/assets/img/mods/373fd6249fa739da5996322a.png?v=c7af1d97f06f"
     ],
