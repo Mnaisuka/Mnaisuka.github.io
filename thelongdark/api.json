@@ -17,7 +17,7 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.6.1",
+    "Version": "1.7.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/WillWunderhorn/AbsoluteCinema/releases/download/Latest/AbsoluteCinema.dll",
@@ -35,7 +35,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-10-10",
-    "Updated": "2026-11-01",
+    "Updated": "2026-12-07",
     "Images": [
       "/thelongdark/assets/img/mods/db69ce17dac443cd145cdb0b.webp?v=6676712888aa"
     ],
@@ -794,6 +794,59 @@
     ]
   },
   {
+    "DisplayName": "Arrow Mod 更新版",
+    "Name": "ArrowModRenewed",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "Arrow Mod Renewed 为 ttr 的经典 Arrow Mod 进行了更新，使其适用于现代版本的《漫漫长夜》。您可以调整箭矢和箭头的制作时间，无需工作台即可在任何地方制作箭矢（但制作时间会受到一定程度的惩罚），并解锁游戏中后期用硬木雕刻箭杆的配方。",
+    "Aliases": [
+      "Arrow Mod Renewed"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-ArrowModRenewed",
+    "RepoName": "ArrowModRenewed",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-ArrowModRenewed/releases/download/v1.0.0/ArrowModRenewed.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-ArrowModRenewed/releases/download/v1.0.0/ArrowModRenewed.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay",
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-19",
+    "Updated": "2026-11-19",
+    "Images": [
+      "/thelongdark/assets/img/mods/fd8452a95132ed263f139c90.jpg?v=19e525a4b3b6"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "ttr",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
     "DisplayName": "箭矢制作调整",
     "Name": "ArrowMod",
     "Type": "mod",
@@ -1061,6 +1114,56 @@
     "GameVersion": []
   },
   {
+    "DisplayName": "自动恢复生存",
+    "Name": "AutoResumeSurvival",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "自动恢复生存模式会在游戏启动后自动进入生存菜单，选择恢复，并在存档加载完成后打开暂停菜单，这样你就可以以暂停状态开始游戏。",
+    "Aliases": [
+      "Auto Resume Survival"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-AutoResumeSurvival",
+    "RepoName": "AutoResumeSurvival",
+    "Dependencies": [],
+    "Version": "1.0.4",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-AutoResumeSurvival/releases/download/v1.0.4/AutoResumeSurvival.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-AutoResumeSurvival/releases/download/v1.0.4/AutoResumeSurvival.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-22",
+    "Updated": "2026-11-27",
+    "Images": [
+      "/thelongdark/assets/img/mods/a75b089579b50c8b42f01bfc.jpg?v=779dc002a65e"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
     "DisplayName": "插件自动更新器",
     "Name": "AutoUpdatingPlugin",
     "Type": "plugin",
@@ -1263,6 +1366,56 @@
     "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
       "tftft"
+    ]
+  },
+  {
+    "DisplayName": "后台加载",
+    "Name": "BackgroundLoading",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "后台加载功能会在《漫漫长夜》窗口处于非焦点状态时保持加载状态，因此在加载过程中使用 Alt+Tab 切换窗口不会中断游戏。加载完成后，游戏会恢复到非焦点状态时暂停的默认设置，与原版游戏相同。",
+    "Aliases": [
+      "Background Loading"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-BackgroundLoading",
+    "RepoName": "BackgroundLoading",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.2",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-BackgroundLoading/releases/download/v1.0.2/BackgroundLoading.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-BackgroundLoading/releases/download/v1.0.2/BackgroundLoading.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-25",
+    "Updated": "2026-11-25",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
     ]
   },
   {
@@ -4795,6 +4948,57 @@
     ]
   },
   {
+    "DisplayName": "火灾预报",
+    "Name": "FireForecast",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "火灾预报显示突出显示的燃料将为您的火灾增加什么，在“添加燃料”面板的统计框下方会显示标签，例如“添加 +1 小时 30 分钟，+6°C”。",
+    "Aliases": [
+      "Fire Forecast",
+      "FireForecast-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-FireForecast",
+    "RepoName": "FireForecast",
+    "Dependencies": [],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-FireForecast/releases/download/v1.0.0/FireForecast-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-FireForecast/releases/download/v1.0.0/FireForecast-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-30",
+    "Updated": "2026-11-30",
+    "Images": [
+      "/thelongdark/assets/img/mods/da77b7475566bbc23173f6e8.jpg?v=869f6a0e2605"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
     "DisplayName": "火灾清理",
     "Name": "FireOverhaul",
     "Type": "mod",
@@ -6384,6 +6588,59 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "补充水分！",
+    "Name": "Hydrate",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "Hydrate! 添加了一个可选的饮水热键，以及在你喝水后屏幕顶部的一条黄线，显示你的背包中还剩下多少饮用水，例如“剩余饮用水：1.25 升”。",
+    "Aliases": [
+      "Hydrate!",
+      "Hydrate-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-Hydrate",
+    "RepoName": "Hydrate",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-Hydrate/releases/download/v1.0.0/Hydrate-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-Hydrate/releases/download/v1.0.0/Hydrate-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-02",
+    "Updated": "2026-12-02",
+    "Images": [
+      "/thelongdark/assets/img/mods/7c2e44a5856d4a9f75ba7cc2.jpg?v=59971e1fc14c"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
   },
   {
     "DisplayName": "疾病效果强化",
@@ -8685,6 +8942,56 @@
     "GameVersion": []
   },
   {
+    "DisplayName": "修复缺少制作图标的问题",
+    "Name": "MissingCraftingIconFix",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "缺失的制作图标修复程序恢复了制作菜单中缺失的蓝图图标，并阻止了由较旧或未更新的模组引起的 NullReferenceException 控制台错误。",
+    "Aliases": [
+      "Missing Crafting Icon Fix"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-MissingCraftingIconFix",
+    "RepoName": "MissingCraftingIconFix",
+    "Dependencies": [],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/download/v1.0.0/MissingCraftingIconFix.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-MissingCraftingIconFix/releases/download/v1.0.0/MissingCraftingIconFix.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-18",
+    "Updated": "2026-11-18",
+    "Images": [
+      "/thelongdark/assets/img/mods/f0b76f9e3461cfcacc6f5fe4.jpg?v=27d67f8f068f"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
     "DisplayName": "模组数据存储",
     "Name": "ModData",
     "Type": "mod",
@@ -8730,6 +9037,60 @@
     },
     "PreviousAuthors": "STBlade",
     "Source": "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "模组设置搜索",
+    "Name": "ModSettingsSearch",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "模组设置搜索功能在模组设置界面添加了搜索功能。点击模组选择器旁边的搜索按钮（或按 Ctrl+F），输入几个字母，然后从列表中选择模组，即可直接跳转到其设置页面。",
+    "Aliases": [
+      "Mod Settings Search",
+      "ModSettingsSearch-v1.0.1"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-ModSettingsSearch",
+    "RepoName": "ModSettingsSearch",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.0.1/ModSettingsSearch-v1.0.1.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-27",
+    "Updated": "2026-11-29",
+    "Images": [
+      "/thelongdark/assets/img/mods/1a090586aadf9128dea5f7a9.jpg?v=5b9c1b6702d8"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8838,6 +9199,54 @@
     },
     "PreviousAuthors": "zeobviouslyfakeacc",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "修改版蓝图工具",
+    "Name": "ModdedBlueprintUtils",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "Modded Blueprint Utils 是一个实用模组，它可以找出是哪个其他模组添加了某个合成蓝图。它会生成一份来源报告，并为其他模组（例如 Crafting Search）提供查找配方来源的方法。",
+    "Aliases": [
+      "Modded Blueprint Utils"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils",
+    "RepoName": "ModdedBlueprintUtils",
+    "Dependencies": [],
+    "Version": "1.0.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases/download/v1.0.1/ModdedBlueprintUtils.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-ModdedBlueprintUtils/releases/download/v1.0.1/ModdedBlueprintUtils.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-24",
+    "Updated": "2026-11-25",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -9466,6 +9875,60 @@
     "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "tftft"
+    ]
+  },
+  {
+    "DisplayName": "附近的灯开关",
+    "Name": "NearbyLightSwitch",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“附近灯开关”是“房屋照明”插件的一个小巧配件，它添加了一个快捷键，方便您在靠近灯开关时快速切换其状态。此外，它还会记住每个场景中灯的开启状态，并在您下次进入场景时恢复该状态。",
+    "Aliases": [
+      "Nearby Light Switch",
+      "NearbyLightSwitch-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-NearbyLightSwitch",
+    "RepoName": "NearbyLightSwitch",
+    "Dependencies": [
+      "ModSettings",
+      "House Lights"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases/download/v1.0.0/NearbyLightSwitch-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-NearbyLightSwitch/releases/download/v1.0.0/NearbyLightSwitch-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-28",
+    "Updated": "2026-11-28",
+    "Images": [
+      "/thelongdark/assets/img/mods/7db792aa7a7c2e7f51d7059b.jpg?v=cdda1ac4ccd1"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
     ]
   },
   {
@@ -10699,6 +11162,110 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "放置物品卷轴",
+    "Name": "PlaceItemScroll",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“放置物品滚动”功能允许您使用鼠标滚轮在篝火和炉灶上的“放置物品”选择器中滚动。向上滚动选择上一个物品，向下滚动选择下一个物品，然后像往常一样按下“选择”键。",
+    "Aliases": [
+      "Place Item Scroll",
+      "PlaceItemScroll-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-PlaceItemScroll",
+    "RepoName": "PlaceItemScroll",
+    "Dependencies": [],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-11-29",
+    "Updated": "2026-11-29",
+    "Images": [
+      "/thelongdark/assets/img/mods/0476098b6a14314bcafe024e.jpg?v=f194f3e4f42d"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "位置调整",
+    "Name": "PlacementNudge",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "位置微调功能允许您在放置物品或家具时微调其位置。使用方向键移动它，使用 PAGE UP 和 PAGE DOWN 键升高和降低它，然后将其放置在您想要的位置。",
+    "Aliases": [
+      "Placement Nudge",
+      "PlacementNudge-v1.0.1"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-PlacementNudge",
+    "RepoName": "PlacementNudge",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.1/PlacementNudge-v1.0.1.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-PlacementNudge/releases/download/v1.0.1/PlacementNudge-v1.0.1.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-05",
+    "Updated": "2026-12-07",
+    "Images": [
+      "/thelongdark/assets/img/mods/000742d5c7274945d9ac2bcf.jpg?v=9d061af93966"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -12689,6 +13256,59 @@
     "GameVersion": [
       "vanilla",
       "tftft"
+    ]
+  },
+  {
+    "DisplayName": "搜索所有内容",
+    "Name": "SearchEverything",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“搜索一切”功能在配方书、背包、容器转移界面和制作菜单中添加了搜索框，并在配方书中添加了一个“全部”选项卡，将所有配方列在一个地方。",
+    "Aliases": [
+      "Search Everything",
+      "SearchEverything-v1.0.2"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-SearchEverything",
+    "RepoName": "SearchEverything",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.2",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-SearchEverything/releases/download/v1.0.2/SearchEverything-v1.0.2.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-SearchEverything/releases/download/v1.0.2/SearchEverything-v1.0.2.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-01",
+    "Updated": "2026-12-07",
+    "Images": [
+      "/thelongdark/assets/img/mods/d4e28e58b73184990fb8d47b.jpg?v=ad7afa775b6c"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
     ]
   },
   {
@@ -16115,6 +16735,57 @@
     "GameVersion": [
       "vanilla",
       "tftft"
+    ]
+  },
+  {
+    "DisplayName": "边走边吃",
+    "Name": "WalkWhileEating",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“边走边吃”功能允许你在进食或饮水进度条显示的同时保持移动。你可以边走边环顾四周，直到吃完饭或喝完茶，但进度条显示完毕之前你无法奔跑。",
+    "Aliases": [
+      "Walk While Eating",
+      "WalkWhileEating-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-WalkWhileEating",
+    "RepoName": "WalkWhileEating",
+    "Dependencies": [],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-WalkWhileEating/releases/download/v1.0.0/WalkWhileEating-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-WalkWhileEating/releases/download/v1.0.0/WalkWhileEating-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-04",
+    "Updated": "2026-12-04",
+    "Images": [
+      "/thelongdark/assets/img/mods/099260eda5866cad449757d6.jpg?v=a5a4afacf316"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
     ]
   },
   {
