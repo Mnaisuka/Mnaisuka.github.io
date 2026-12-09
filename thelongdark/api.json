@@ -738,62 +738,6 @@
     ]
   },
   {
-    "DisplayName": "建筑师",
-    "Name": "Architect",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "模块化基地建造模组。",
-    "Aliases": [
-      "Architect"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/Architect",
-    "RepoName": "Architect",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent",
-      "ModData"
-    ],
-    "Version": "0.7.9",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/Architect/releases/download/v0.7.9-beta/Architect.zip",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/Architect/releases/download/v0.7.9-beta/Architect.zip"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Gear Items",
-      "Base Building"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-12-21",
-    "Updated": "2026-11-13",
-    "Images": [
-      "/thelongdark/assets/img/mods/0bb04c6d9c5efe3a2783d7ce.webp?v=0f1cae7e476f"
-    ],
-    "Status": {
-      "working": true,
-      "beta": true,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "Arrow Mod 更新版",
     "Name": "ArrowModRenewed",
     "Type": "mod",
@@ -2854,60 +2798,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "服装属性调整 2",
-    "Name": "ClothingTweaker2",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "重新构思的服装调整工具，可在游戏过程中编辑服装属性。",
-    "Aliases": [
-      "Clothing Tweaker 2"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/ClothingTweaker2",
-    "RepoName": "ClothingTweaker2",
-    "Dependencies": [
-      "ModSettings",
-      "ModData"
-    ],
-    "Version": "1.0.5",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/ClothingTweaker2/releases/latest/download/ClothingTweaker2.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/ClothingTweaker2/releases/latest/download/ClothingTweaker2.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Clothing",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-10-10",
-    "Updated": "2026-01-16",
-    "Images": [
-      "/thelongdark/assets/img/mods/b976635afff394791f1dbc4d.webp?v=9a70f7e63d6c"
-    ],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "沿海公路连通",
     "Name": "CoastalConnection",
     "Type": "mod",
@@ -3729,6 +3619,59 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "鹿皮服装",
+    "Name": "DeerClothing",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "新增 3 件之前无法获得的鹿皮服装。",
+    "Aliases": [
+      "Deer Clothing"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/DeerClothing",
+    "RepoName": "DeerClothing",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-12-08",
+    "Updated": "2026-12-08",
+    "Images": [
+      "/thelongdark/assets/img/mods/0a7585067f0df95511a4a40c.png?v=6e675bce9855"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "First release.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
     "GameVersion": [
       "vanilla"
     ]
@@ -5321,59 +5264,6 @@
     ]
   },
   {
-    "DisplayName": "Calorie Waltz 食物包",
-    "Name": "FoodsByCalorieWaltz",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "新增 20 多种独特美味的<a href='https://raw.githubusercontent.com/HAHAYOUDEAD/FoodsByCalorieWaltz/main/Images/allRender2.png' target='_blank'>食物与饮品</a>，还包含可爱的收藏品和实用设置！<br><br>将文件解压到 .../Mods/ 目录即可安装。",
-    "Aliases": [
-      "Foods by 'Calorie Waltz'"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz",
-    "RepoName": "FoodsByCalorieWaltz",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent"
-    ],
-    "Version": "1.0.13",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/releases/latest/download/FoodsByCalorieWaltz.zip",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/releases/latest/download/FoodsByCalorieWaltz.zip"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Food"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2021-09-12",
-    "Updated": "2026-11-16",
-    "Images": [
-      "/thelongdark/assets/img/mods/c0685214b7fc832e2f924a07.webp?v=391a6228c489"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "采集者的乐趣",
     "Name": "ForagersDelight",
     "Type": "mod",
@@ -5901,60 +5791,6 @@
     },
     "PreviousAuthors": "Xpazeman",
     "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "装备信息",
-    "Name": "GearInfo",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "在物品栏中显示额外的装备信息；点击装备名称旁的小型“i”按钮即可查看。",
-    "Aliases": [
-      "Gear Info"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/GearInfo",
-    "RepoName": "GearInfo",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent"
-    ],
-    "Version": "0.9.7",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/GearInfo/releases/latest/download/GearInfo.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/GearInfo/releases/latest/download/GearInfo.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gear Items",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-05-26",
-    "Updated": "2026-02-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/2122b3dcf7dc71ab1c356515.webp?v=8ce3c4388f7e"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -7832,59 +7668,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "跳跃",
-    "Name": "Jump",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "让角色可以跳跃，并提供若干相关设置。将文件放入 .../Mods/ 目录即可安装。",
-    "Aliases": [
-      "Jump"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/Jump",
-    "RepoName": "Jump",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.2.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/Jump/releases/latest/download/Jump.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/Jump/releases/latest/download/Jump.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-01-07",
-    "Updated": "2026-01-04",
-    "Images": [
-      "/thelongdark/assets/img/mods/cc3e83cf0463e8ecfad0808b.webp?v=017daebf3c5b"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "DigitalZombie",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "快速缩放",
     "Name": "JustZoom",
     "Type": "mod",
@@ -9169,12 +8952,12 @@
     "ModUrl": "https://github.com/DigitalzombieTLD/ModSettings/",
     "RepoName": "ModSettings",
     "Dependencies": [],
-    "Version": "2.2.5",
+    "Version": "2.2.6",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.5/ModSettings.dll",
+    "Download": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll",
     "Downloads": [
-      "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.5/ModSettings.dll"
+      "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll"
     ],
     "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
     "SupportUrl": null,
@@ -9182,11 +8965,11 @@
       "Utility Mod"
     ],
     "TestedOn": {
-      "tld": "2.52",
+      "tld": "2.61",
       "ml": "0.7.2.0"
     },
     "Released": "2023-06-22",
-    "Updated": "2026-04-02",
+    "Updated": "2026-12-09",
     "Images": [
       "/thelongdark/assets/img/mods/97aeda36e0a3372775bd180f.jpg?v=a288d8b1cb13"
     ],
@@ -9288,7 +9071,7 @@
       "tld": "2.60",
       "ml": "0.7.2"
     },
-    "Released": "2023-07-27",
+    "Released": "2026-07-27",
     "Updated": "2026-07-16",
     "Images": [
       "/thelongdark/assets/img/mods/375f0f7c73d1cc8d32fc62aa.png?v=595d4aae08fc"
@@ -10290,58 +10073,6 @@
     ]
   },
   {
-    "DisplayName": "北方民俗服装包",
-    "Name": "NorthfolkClothingPack",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "新增 2 件曾经出现过的服装，以及 3 件受北方民俗启发的全新可制作服装。<br><br>这是标准的 ModComponent 物品包，将文件放入 .../Mods/ 目录即可安装。",
-    "Aliases": [
-      "Northfolk Clothing Pack"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/NorthfolkClothingPack",
-    "RepoName": "NorthfolkClothingPack",
-    "Dependencies": [
-      "ModComponent"
-    ],
-    "Version": "1.0.7",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/NorthfolkClothingPack/releases/latest/download/NorthfolkClothingPack.modcomponent",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/NorthfolkClothingPack/releases/latest/download/NorthfolkClothingPack.modcomponent"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Clothing"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2021-10-26",
-    "Updated": "2025-07-11",
-    "Images": [
-      "/thelongdark/assets/img/mods/c80fae168b6a5d904e7f9572.webp?v=5a7c10a00c57"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "nbakulev",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "别再是狼了！",
     "Name": "NotTheWolves",
     "Type": "mod",
@@ -10742,59 +10473,6 @@
     ]
   },
   {
-    "DisplayName": "消遣阅读",
-    "Name": "PastimeReading",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "新增一本可阅读、可自定义的书籍，并带有动画等效果。<br><br><a href='https://youtu.be/MIUvKW89SgI' target='_blank'>功能展示视频</a>。<a href='https://www.youtube.com/watch?v=q_k4YNhaY5A' target='_blank'>详细评测（含字幕）</a>。<br><br>解压 .zip 文件到 .../Mods/ 目录即可安装。",
-    "Aliases": [
-      "Pastime Reading"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/PastimeReading",
-    "RepoName": "PastimeReading",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.2.4",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/PastimeReading/releases/download/v1.2.4-beta/pastimeReading.zip",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/PastimeReading/releases/download/v1.2.4-beta/pastimeReading.zip"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2021-08-30",
-    "Updated": "2026-01-06",
-    "Images": [
-      "/thelongdark/assets/img/mods/0198024bbf859dc6b8b792f6.webp?v=40af14a32100"
-    ],
-    "Status": {
-      "working": true,
-      "beta": true,
-      "patchnotes": "",
-      "notes": "",
-      "issues": "- No sounds"
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "探路者的攀登",
     "Name": "PathfindersAscent",
     "Type": "mod",
@@ -10947,59 +10625,6 @@
     "Source": "https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
     "GameVersion": [
       "tftft"
-    ]
-  },
-  {
-    "DisplayName": "角色外观自定义",
-    "Name": "Personality",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "自定义角色外观：替换贴图并更换服装。<br><br>解压到 .../Mods/ 目录即可安装。",
-    "Aliases": [
-      "Personality"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/Personality",
-    "RepoName": "Personality",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "0.7.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/Personality/releases/download/v0.7.2-beta/Personality.zip",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/Personality/releases/download/v0.7.2-beta/Personality.zip"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Clothing",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2022-11-25",
-    "Updated": "2026-01-11",
-    "Images": [
-      "/thelongdark/assets/img/mods/14c22da10ebc655e402e88b1.webp?v=ee5a50229bfd"
-    ],
-    "Status": {
-      "working": true,
-      "beta": true,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
     ]
   },
   {
@@ -11936,62 +11561,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "场景切换随机化",
-    "Name": "RandomizerTransitions",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "随机改变场景之间的过渡效果，以全新的混乱方式探索大熊岛。可在新游戏创建菜单中启用。",
-    "Aliases": [
-      "Randomizer: Transitions",
-      "Randomizer-Transitions"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/Randomizer",
-    "RepoName": "RandomizerTransitions",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent"
-    ],
-    "Version": "0.3.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/Randomizer/releases/latest/download/Randomizer-Transitions.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/Randomizer/releases/latest/download/Randomizer-Transitions.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Overhaul",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.54",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-04-15",
-    "Updated": "2026-05-30",
-    "Images": [
-      "/thelongdark/assets/img/mods/f1c5e998f3ee178c82c683ae.webp?v=a7c7853d59bd"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "稀有专属物资",
     "Name": "RareExclusiveLoot",
     "Type": "mod",
@@ -12571,6 +12140,56 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
+    "GameVersion": []
+  },
+  {
+    "DisplayName": "重新随机生成烧毁建筑",
+    "Name": "RerollBurntBuildings",
+    "Type": "mod",
+    "Author": "Cass",
+    "DisplayAuthor": [
+      "Cass"
+    ],
+    "Description": "新增控制台命令，可重新随机生成烧毁建筑。现在也支持随机生成的钓鱼小屋门。完整说明请查看 README。",
+    "Aliases": [
+      "Reroll Burnt Buildings"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/GruffCassquatch/RerollBurntBuildings",
+    "RepoName": "RerollBurntBuildings",
+    "Dependencies": [
+      "ModSettings",
+      "DeveloperConsole"
+    ],
+    "Version": "2.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/GruffCassquatch/RerollBurntBuildings/releases/download/2.0.0/RerollBurntBuildings.dll",
+    "Downloads": [
+      "https://github.com/GruffCassquatch/RerollBurntBuildings/releases/download/2.0.0/RerollBurntBuildings.dll"
+    ],
+    "AuthorUrl": "https://github.com/GruffCassquatch",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay",
+      "Cheats"
+    ],
+    "TestedOn": {
+      "tld": "2.12",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-05-02",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/gruffcassquatch.json",
     "GameVersion": []
   },
@@ -12893,64 +12512,6 @@
     ]
   },
   {
-    "DisplayName": "安全屋自由改造增强版",
-    "Name": "SafehouseCustomizationPlus",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "允许在任何地点进行自定义，并可移动或拾取容器、炉灶、工作台等更多物品。<br><br>警告：此模组仍属实验性质。虽然尚无物品丢失报告，但风险依然存在，请务必备份存档。",
-    "Aliases": [
-      "SCPlus",
-      "SafehouseCustomizationPlus",
-      "Safehouse Customization Plus"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus",
-    "RepoName": "SafehouseCustomizationPlus",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent",
-      "ModData"
-    ],
-    "Version": "1.9.8",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus/releases/latest/download/SafehouseCustomizationPlus.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus/releases/latest/download/SafehouseCustomizationPlus.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life",
-      "Base Building",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-12-03",
-    "Updated": "2026-11-03",
-    "Images": [
-      "/thelongdark/assets/img/mods/32bd8370a5de31040b6fb77a.webp?v=f195372aec27"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "存档备份",
     "Name": "SaveBackup",
     "Type": "mod",
@@ -13220,14 +12781,16 @@
     "RepoName": "SeamlessInteriors",
     "Dependencies": [
       "ModData",
-      "ComplexLogger"
+      "ComplexLogger",
+      "ModComponent",
+      "ModSettings"
     ],
-    "Version": "2.5.5",
+    "Version": "2.6.0",
     "Error": false,
     "AutoUpdate": false,
-    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.5/SeamlessInteriors.dll",
+    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.6.0/SeamlessInteriors.dll",
     "Downloads": [
-      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.5.5/SeamlessInteriors.dll"
+      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.6.0/SeamlessInteriors.dll"
     ],
     "AuthorUrl": "https://github.com/karsontr13",
     "SupportUrl": "https://buymeacoffee.com/karsontr13",
@@ -13236,11 +12799,11 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-07-10",
-    "Updated": "2026-11-28",
+    "Updated": "2026-12-08",
     "Images": [
       "/thelongdark/assets/img/mods/f8ae8b18e91daf65b42f9fa4.png?v=5f9a70ae2b46"
     ],
@@ -13359,6 +12922,54 @@
     },
     "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "GameVersion": []
+  },
+  {
+    "DisplayName": "避难所温度调整",
+    "Name": "ShelterTemperatureTweaks",
+    "Type": "mod",
+    "Author": "Cass",
+    "DisplayAuthor": [
+      "Cass"
+    ],
+    "Description": "允许调整没有加载画面的避难所温度，例如登山者小屋。完整说明请查看 README。",
+    "Aliases": [
+      "Shelter Temperature Tweaks"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/GruffCassquatch/ShelterTemperatureTweaks",
+    "RepoName": "ShelterTemperatureTweaks",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "2.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/GruffCassquatch/ShelterTemperatureTweaks/releases/download/2.0.0/ShelterTemperatureTweaks.dll",
+    "Downloads": [
+      "https://github.com/GruffCassquatch/ShelterTemperatureTweaks/releases/download/2.0.0/ShelterTemperatureTweaks.dll"
+    ],
+    "AuthorUrl": "https://github.com/GruffCassquatch",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.12",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-05-02",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
     "GameVersion": []
   },
   {
@@ -13611,59 +13222,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/JesseWV/TLDModsListJson/refs/heads/main/modlist_Lycanthor.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "趣味物理模组",
-    "Name": "SillyMod",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "为装备物品启用物理效果、碰撞等趣味功能。<br><br>不要在常用存档中使用，否则你会后悔的。",
-    "Aliases": [
-      "Silly Mod"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/SillyMod",
-    "RepoName": "SillyMod",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "2.0.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/SillyMod/releases/latest/download/SillyMod.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/SillyMod/releases/latest/download/SillyMod.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Cheats",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-07",
-    "Updated": "2026-01-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/2b6b6f4d48be6e8ce4b16e23.webp?v=9f2cf59d8a44"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
   },
   {
     "DisplayName": "简易存档备份与恢复工具",
@@ -14150,58 +13708,6 @@
     "GameVersion": [
       "vanilla",
       "tftft"
-    ]
-  },
-  {
-    "DisplayName": "音速模式",
-    "Name": "SonicMode",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "允许角色快速移动，并提供额外的耐力恢复设置。",
-    "Aliases": [
-      "Sonic Mode"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/SonicMode",
-    "RepoName": "SonicMode",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "2.2.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/SonicMode/releases/latest/download/SonicMode.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/SonicMode/releases/latest/download/SonicMode.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2021-01-20",
-    "Updated": "2026-01-11",
-    "Images": [
-      "/thelongdark/assets/img/mods/ca8cea2911b27a79a2a0c6b7.webp?v=59dd4935f94d"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
     ]
   },
   {
@@ -14789,6 +14295,52 @@
       "vanilla",
       "tftft"
     ]
+  },
+  {
+    "DisplayName": "太阳方位修复",
+    "Name": "SunOrientationFixes",
+    "Type": "mod",
+    "Author": "Cass",
+    "DisplayAuthor": [
+      "Cass"
+    ],
+    "Description": "修复多个区域中的太阳方位问题，使所有区域与彼此及世界地图保持一致。",
+    "Aliases": [
+      "Sun Orientation Fixes"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/GruffCassquatch/SunOrientationFixes",
+    "RepoName": "SunOrientationFixes",
+    "Dependencies": [],
+    "Version": "2.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/GruffCassquatch/SunOrientationFixes/releases/download/2.0/SunOrientationFixes.dll",
+    "Downloads": [
+      "https://github.com/GruffCassquatch/SunOrientationFixes/releases/download/2.0/SunOrientationFixes.dll"
+    ],
+    "AuthorUrl": "https://github.com/GruffCassquatch",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.06",
+      "ml": "0.6.0"
+    },
+    "Released": "",
+    "Updated": "2023-01-08",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "Go to repo for older game versions",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
+    "GameVersion": []
   },
   {
     "DisplayName": "太阳方位修复",
@@ -15457,649 +15009,6 @@
     "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "tftft"
-    ]
-  },
-  {
-    "DisplayName": "时间流速快捷键",
-    "Name": "TimeScaleHotkey",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "通过可自定义的快捷键加快或减慢时间流逝。",
-    "Aliases": [
-      "TimeAccelerator",
-      "TimeScaleHotkey",
-      "Timescale Hotkey"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TimescaleHotkey",
-    "RepoName": "TimeScaleHotkey",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TimescaleHotkey/releases/latest/download/TimeScaleHotkey.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TimescaleHotkey/releases/latest/download/TimeScaleHotkey.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-01-12",
-    "Updated": "2026-02-02",
-    "Images": [
-      "/thelongdark/assets/img/mods/92dfc4528cccd0b4bcbb118d.webp?v=6029ca6502f3"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：埋葬尸体",
-    "Name": "TinyTweaksBuryHumanCorpses",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "由于 Safehouse Customization 已包含相同功能，此模组功能重复，但仍可正常使用。<br><br>右键点击尸体即可将其移除。",
-    "Aliases": [
-      "Tiny Tweaks: Bury Corpses",
-      "TinyTweaks-BuryHumanCorpses"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksBuryHumanCorpses",
-    "Dependencies": [
-      "ModData"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-BuryHumanCorpses.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-BuryHumanCorpses.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-12",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/fe9f56787639c645e8d84b1c.webp?v=1eb7e70c2c81"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：修正物品掉落方向",
-    "Name": "TinyTweaksDroppedObjectOrientation",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "修正掉落的木制火柴和步枪的朝向。没错，它们之前的朝向确实不对。",
-    "Aliases": [
-      "TinyTweaks-FixDroppedOrientation",
-      "TinyTweaksDroppedObjectOrientation",
-      "Tiny Tweaks: Correct Drop Orientation",
-      "TinyTweaks-DroppedObjectOrientation"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksDroppedObjectOrientation",
-    "Dependencies": [],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-DroppedObjectOrientation.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-DroppedObjectOrientation.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-12",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/192f5603456c4c8c6f9e6fc5.png?v=1cc8a1cebded"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：扩大视野范围",
-    "Name": "TinyTweaksExtendedFOVSlider",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "将视野滑块的最大值扩展至 150。",
-    "Aliases": [
-      "Tiny Tweaks: Extended FOV",
-      "TinyTweaks-ExtendedFOVSlider"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksExtendedFOVSlider",
-    "Dependencies": [],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-ExtendedFOVSlider.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-ExtendedFOVSlider.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Graphics",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-12",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/e82d02baf9d22f425ec509e1.webp?v=cae43395322d"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：移除坠落致死判定",
-    "Name": "TinyTweaksFallDeathGoat",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "禁用坠落致死判定，但会将坠落伤害加倍（可调整）。",
-    "Aliases": [
-      "TinyTweaks-DeathTriggerGoat",
-      "TinyTweaksFallDeathGoat",
-      "Tiny Tweaks: Fall Death Goat",
-      "TinyTweaks-FallDeathGoat"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksFallDeathGoat",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-FallDeathGoat.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-FallDeathGoat.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-12-28",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/c6458deb89b15bbeadb08a32.webp?v=afdc64cd7fc5"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：地图文字描边",
-    "Name": "TinyTweaksMapTextOuline",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "为地图文字添加描边，让文字更容易辨认，并提供若干样式。",
-    "Aliases": [
-      "Tiny Tweaks: Map Text Outline",
-      "TinyTweaks-MapTextOuline"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksMapTextOuline",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-MapTextOuline.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-MapTextOuline.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-12",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/798c0116e0ca3e8383de3cb3.webp?v=59ed08d751f5"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：扭伤时不自动保存",
-    "Name": "TinyTweaksNoSaveOnSprain",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "扭伤时不再自动保存。默认仅适用于在斜坡上行走导致的扭伤，也可启用坠落造成扭伤时的设置。",
-    "Aliases": [
-      "Tiny Tweaks: No Save On Sprains",
-      "TinyTweaks-NoSaveOnSprain"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksNoSaveOnSprain",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-NoSaveOnSprain.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-NoSaveOnSprain.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-03-27",
-    "Updated": "2026-03-27",
-    "Images": [
-      "/thelongdark/assets/img/mods/eda16429a8b9bff584f65fec.webp?v=676c98a9fb62"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：打开环形菜单时减速",
-    "Name": "TinyTweaksPauseOnRadial",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "打开环形菜单时减慢时间流逝。",
-    "Aliases": [
-      "Tiny Tweaks: Pause On Radial",
-      "TinyTweaks-PauseOnRadial"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksPauseOnRadial",
-    "Dependencies": [],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-PauseOnRadial.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-PauseOnRadial.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-10-15",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/d10faf88a44bfacd927dc782.webp?v=482873336cea"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：植物重新生长",
-    "Name": "TinyTweaksRespawnablePlants",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "可采集植物会在 45 天后重新生长（时间可调整）。包括所有会生长的资源，例如树苗、地衣、蘑菇和橡子等。",
-    "Aliases": [
-      "Tiny Tweaks: Plants Regrow",
-      "TinyTweaks-RespawnablePlants"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksRespawnablePlants",
-    "Dependencies": [
-      "ModSettings",
-      "ModData"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-RespawnablePlants.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-RespawnablePlants.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Gameplay",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-03-12",
-    "Updated": "2026-03-27",
-    "Images": [
-      "/thelongdark/assets/img/mods/70a7fa5795e0d6f29037b108.webp?v=90d4fbdd6459"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：手持提灯奔跑",
-    "Name": "TinyTweaksRunWithLantern",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "移除提灯动画带来的限制：允许移动，并解除镜头锁定。",
-    "Aliases": [
-      "Tiny Tweaks: Run With Lantern",
-      "TinyTweaks-RunWithLantern"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksRunWithLantern",
-    "Dependencies": [],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-RunWithLantern.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-RunWithLantern.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-10-15",
-    "Updated": "2026-01-05",
-    "Images": [
-      "/thelongdark/assets/img/mods/b339749f99a4313eb54f83d3.webp?v=451ae025af6c"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：加快交互速度",
-    "Name": "TinyTweaksSpeedyInteractions",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "调整所有非动画交互的速度，包括制作、修理、采集、进食，以及其他带有进度圆环的操作。",
-    "Aliases": [
-      "Tiny Tweaks: Speedy Interactions",
-      "TinyTweaks-SpeedyInteractions"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksSpeedyInteractions",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-SpeedyInteractions.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-SpeedyInteractions.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-05-08",
-    "Updated": "2026-05-08",
-    "Images": [
-      "/thelongdark/assets/img/mods/cae86512168df3e021fa7261.webp?v=7fa54131c47d"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "微调：随时醒来",
-    "Name": "TinyTweaksWakeUpCall",
-    "Type": "mod",
-    "Author": "Waltz",
-    "DisplayAuthor": [
-      "Waltz"
-    ],
-    "Description": "允许玩家随时中断睡眠。还可设置在极光出现时醒来，并提供其他选项。",
-    "Aliases": [
-      "Tiny Tweaks: Wakeup Call",
-      "TinyTweaks-WakeUpCall"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/HAHAYOUDEAD/TinyTweaks",
-    "RepoName": "TinyTweaksWakeUpCall",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-WakeUpCall.dll",
-    "Downloads": [
-      "https://github.com/HAHAYOUDEAD/TinyTweaks/releases/latest/download/TinyTweaks-WakeUpCall.dll"
-    ],
-    "AuthorUrl": "https://github.com/HAHAYOUDEAD",
-    "SupportUrl": "https://paypal.me/FardyHernandez",
-    "Categories": [
-      "Quality of Life",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.55",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-01-12",
-    "Updated": "2026-03-27",
-    "Images": [
-      "/thelongdark/assets/img/mods/2d83df835437ebc15c9ce256.webp?v=a3a4c2f9dbf6"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
     ]
   },
   {
@@ -17237,6 +16146,54 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/JesseWV/TLDModsListJson/refs/heads/main/modlist_Lycanthor.json",
+    "GameVersion": []
+  },
+  {
+    "DisplayName": "狼只在夜间出没",
+    "Name": "WolvesComeOutAtNight",
+    "Type": "mod",
+    "Author": "Cass",
+    "DisplayAuthor": [
+      "Cass"
+    ],
+    "Description": "阻止狼在白天刷新。可按区域设置，也可应用于所有区域。完整说明请查看 README。",
+    "Aliases": [
+      "Wolves Come Out At Night"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/GruffCassquatch/WolvesComeOutAtNight",
+    "RepoName": "WolvesComeOutAtNight",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.2.3.1",
+    "Error": true,
+    "AutoUpdate": true,
+    "Download": "https://github.com/GruffCassquatch/WolvesComeOutAtNight/releases/download/1.2.3.1/WolvesComeOutAtNight.dll",
+    "Downloads": [
+      "https://github.com/GruffCassquatch/WolvesComeOutAtNight/releases/download/1.2.3.1/WolvesComeOutAtNight.dll"
+    ],
+    "AuthorUrl": "https://github.com/GruffCassquatch",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.12",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-04-21",
+    "Images": [],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
     "GameVersion": []
   },
   {
