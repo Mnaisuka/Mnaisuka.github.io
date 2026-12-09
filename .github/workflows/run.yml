@@ -1,13 +1,12 @@
 
 name: Python-debug
-
 on:
   push:
     branches: ["main"]
   pull_request:
     branches: ["main"]
   schedule:
-    # 每天凌晨 1 点（北京时间）
+    # * is a special character in YAML so you have to quote this string
     - cron: "0 17 * * *"
 
 jobs:
@@ -15,46 +14,33 @@ jobs:
     name: Python Crawler
     runs-on: ubuntu-latest
 
-    permissions:
-      contents: write
-
     steps:
-      # 1. 获取仓库代码
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-          token: ${{ secrets.BIG_TOKEN }}
+      - uses: actions/checkout@v2
 
-      # 2. 配置 Python 环境
-      - name: 指定python环境
-        uses: actions/setup-python@v5
+      - name: "指定python环境"
+        uses: actions/setup-python@v3
         with:
           python-version: "3.11"
 
-      # 3. 先同步远程仓库，避免文件冲突
-      - name: 拉取最新代码
+      - name: "先拉取最新代码"
         run: |
           git pull --rebase origin main
 
-      # 4. 安装运行环境
-      - name: 安装运行环境
-        run: |
-          pip install requests
+      - name: "安装运行环境"
+        run: pip install requests
 
-      # 5. 运行 Python 爬虫
-      - name: TLD自动更新
+      - name: "检查目录"
+        run: ls
+
+      - name: "TLD自动更新"
         env:
           GH_TOKEN: ${{ secrets.BIG_TOKEN }}
-        run: |
-          python thelongdark/index.py
+        run: python thelongdark/index.py
 
-      # 6. 检查目录
-      - name: 检查目录
-        run: ls -la thelongdark/
+      - name: "检查目录"
+        run: ls
 
-      # 7. 提交并推送更新
-      - name: 提交更新
+      - name: "提交更新"
         run: |
           git config --local user.email "2567810193@qq.com"
           git config --local user.name "Mnaisuka"
@@ -69,19 +55,17 @@ jobs:
             git push origin main
           fi
 
-  # 8. GitHub Pages 自动部署
-  deploy:
-    name: Deploy GitHub Pages
-    needs: job_update
-
+  deploy: #--------------------
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
 
     concurrency:
       group: "pages"
       cancel-in-progress: true
+
+    needs: job_update
 
     environment:
       name: github-pages
@@ -90,23 +74,23 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # 1. 获取最新仓库代码
       - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
+        uses: actions/checkout@v2
 
-      # 2. 配置 GitHub Pages
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v2
 
-      # 3. 上传网站文件
+      - name: "拉取最新内容"
+        run: |
+          git config --local user.email "2567810193@qq.com"
+          git config --local user.name "Mnaisuka"
+          git pull
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: "."
 
-      # 4. 部署 GitHub Pages
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
