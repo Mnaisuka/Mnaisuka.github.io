@@ -739,5 +739,9 @@
     "Walk While Eating": "边走边吃",
     "Walk While Eating lets you keep moving while the eating and drinking progress bar runs. You can walk and look around while you finish your meal or your tea, but you can't sprint until the bar is done.": "“边走边吃”功能允许你在进食或饮水进度条显示的同时保持移动。你可以边走边环顾四周，直到吃完饭或喝完茶，但进度条显示完毕之前你无法奔跑。",
     "Adds 3 previously unaccessible deer clothing items.": "新增 3 件之前无法获得的鹿皮服装。",
-    "Deer Clothing": "鹿皮服装"
+    "Deer Clothing": "鹿皮服装",
+    "Realistic Eating Time": "实际进食时间",
+    "Realistic Eating Time makes eating and drinking take as long as the amount you're putting away. Heavier food takes longer to eat, and drinks take longer the more you drink. If you're nearly full, you only get the time for the part you'll finish.": "实际进食时间设定会根据你摄入的食物和饮料的量来调整进食和饮水时间。食物越油腻，吃的时间就越长；饮料喝得越多，喝的时间也越长。如果你快吃饱了，那么你只能吃完剩下的部分。",
+    "Smart Eat": "聪明饮食",
+    "Smart Eat adds an EAT hotkey that picks something sensible from your pack and eats it, so you don't have to dig through the FOOD AND DRINK tab or the RADIAL. It skips drinks, raw meat, low-condition food and food you'd rather save, and it tells you what it picked.": "智能进食功能增加了一个“进食”快捷键，它会从你的背包中选择一些合适的食物并吃掉，这样你就不用在“食物和饮料”标签页或环形菜单中翻找了。它会跳过饮料、生肉、低品质食物和你想要保留的食物，并且会告诉你它选择了什么。"
 }
