@@ -7682,8 +7682,7 @@
     ],
     "Description": "拾取树枝、石头等物品时跳过检查界面。<br><br>可一次拾取周围一定范围内的所有树枝、石头或其他物品，并可选择是否消耗热量。<br><br>所有选项均可自定义。",
     "Aliases": [
-      "Item Picker",
-      "ItemPicker-v1.1.1"
+      "Item Picker"
     ],
     "Replaces": [],
     "ModUrl": "https://github.com/leatherneck6017/TLD-ItemPicker",
@@ -7691,12 +7690,12 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.1.1",
+    "Version": "1.2.0",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.1/ItemPicker-v1.1.1.zip",
+    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.0/ItemPicker.dll",
     "Downloads": [
-      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.1.1/ItemPicker-v1.1.1.zip"
+      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.0/ItemPicker.dll"
     ],
     "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
     "SupportUrl": null,
@@ -7708,7 +7707,7 @@
       "ml": "0.7.2.0"
     },
     "Released": "2026-12-09",
-    "Updated": "2026-12-09",
+    "Updated": "2026-12-10",
     "Images": [
       "/thelongdark/assets/img/mods/c384a6daf1b9c02bf447abf2.jpg?v=c9ff26a9cd3d"
     ],
@@ -11225,21 +11224,21 @@
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“放置物品滚动”功能允许您使用鼠标滚轮在篝火和炉灶上的“放置物品”选择器中滚动。向上滚动选择上一个物品，向下滚动选择下一个物品，然后像往常一样按下“选择”键。",
+    "Description": "“放置物品滚动”功能允许您使用鼠标滚轮在篝火和炉灶的“放置物品”选择器中滚动。向上滚动选择上一个物品，向下滚动选择下一个物品，然后像往常一样按下“选择”键。按下“主页”键跳转到第一个物品，按下“结束”键跳转到最后一个物品。",
     "Aliases": [
       "Place Item Scroll",
-      "PlaceItemScroll-v1.0.0"
+      "PlaceItemScroll-v1.1.0"
     ],
     "Replaces": [],
     "ModUrl": "https://github.com/leatherneck6017/TLD-PlaceItemScroll",
     "RepoName": "PlaceItemScroll",
     "Dependencies": [],
-    "Version": "1.0.0",
+    "Version": "1.1.0",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip",
+    "Download": "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.1.0/PlaceItemScroll-v1.1.0.zip",
     "Downloads": [
-      "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.0.0/PlaceItemScroll-v1.0.0.zip"
+      "https://github.com/leatherneck6017/TLD-PlaceItemScroll/releases/download/v1.1.0/PlaceItemScroll-v1.1.0.zip"
     ],
     "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
     "SupportUrl": null,
@@ -11251,7 +11250,7 @@
       "ml": "0.7.2.0"
     },
     "Released": "2026-11-29",
-    "Updated": "2026-11-29",
+    "Updated": "2026-12-10",
     "Images": [
       "/thelongdark/assets/img/mods/0476098b6a14314bcafe024e.jpg?v=0e70e748aaec"
     ],
@@ -13329,12 +13328,12 @@
       "ModComponent",
       "ModSettings"
     ],
-    "Version": "2.6.0",
+    "Version": "2.7.0",
     "Error": false,
     "AutoUpdate": false,
-    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.6.0/SeamlessInteriors.dll",
+    "Download": "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.7.0/SeamlessInteriors.dll",
     "Downloads": [
-      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.6.0/SeamlessInteriors.dll"
+      "https://github.com/karsontr13/TLD-Seamless-Interiors/releases/download/v2.7.0/SeamlessInteriors.dll"
     ],
     "AuthorUrl": "https://github.com/karsontr13",
     "SupportUrl": "https://buymeacoffee.com/karsontr13",
@@ -13347,7 +13346,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-07-10",
-    "Updated": "2026-12-08",
+    "Updated": "2026-12-10",
     "Images": [
       "/thelongdark/assets/img/mods/f8ae8b18e91daf65b42f9fa4.png?v=5f9a70ae2b46"
     ],
