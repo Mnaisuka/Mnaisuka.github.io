@@ -9966,7 +9966,7 @@
     "Released": "2026-11-28",
     "Updated": "2026-11-28",
     "Images": [
-      "/thelongdark/assets/img/mods/7db792aa7a7c2e7f51d7059b.jpg?v=cdda1ac4ccd1"
+      "/thelongdark/assets/img/mods/7db792aa7a7c2e7f51d7059b.jpg?v=6c4645738427"
     ],
     "Status": {
       "working": true,
@@ -13365,6 +13365,61 @@
     ]
   },
   {
+    "DisplayName": "Seamless Outdoors",
+    "Name": "SeamlessOutdoors",
+    "Type": "mod",
+    "Author": "Hamsi Buglama",
+    "DisplayAuthor": [
+      "Hamsi Buglama"
+    ],
+    "Description": "《漫漫长夜》的雪地MOD。积雪会越积越多：每次降雪都会增加积雪，在阳光下融化，留下行人的痕迹，并改变你的生存方式。",
+    "Aliases": [
+      "Seamless Outdoors"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/karsontr13/TLD-Seamless-Outdoors",
+    "RepoName": "SeamlessOutdoors",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/karsontr13/TLD-Seamless-Outdoors/releases/download/v1.0.0/SeamlessOutdoors.dll",
+    "Downloads": [
+      "https://github.com/karsontr13/TLD-Seamless-Outdoors/releases/download/v1.0.0/SeamlessOutdoors.dll"
+    ],
+    "AuthorUrl": "https://github.com/karsontr13",
+    "SupportUrl": "https://buymeacoffee.com/karsontr13",
+    "Categories": [
+      "Gameplay",
+      "Overhaul"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-12-11",
+    "Updated": "2026-12-11",
+    "Images": [
+      "/thelongdark/assets/img/mods/9439b523f669b7ded8107e4d.png?v=491159a561f9"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Details On Github",
+      "notes": "Work in progress. The mod is demanding. If the game stutters, lower the quality preset in Mod Options.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/karsontr13/TLD-Mod-List/refs/heads/main/modlist.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "搜索所有内容",
     "Name": "SearchEverything",
     "Type": "mod",
@@ -16622,6 +16677,57 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "超宽屏修复",
+    "Name": "UltrawideFixes",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“超宽屏修复”插件可修复超宽屏显示器（21:9、32:9 及其他宽屏）上物品和手部位置的显示问题，不会影响您的主要视野，并保持 ESC 菜单居中显示，而非紧贴屏幕边缘。默认的横向偏移量基于屏幕的宽高比，并且在瞄准时偏移量会逐渐消失，从而确保瞄准镜始终居中。",
+    "Aliases": [
+      "Ultrawide Fixes",
+      "UltrawideFixes-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-UltrawideFixes",
+    "RepoName": "UltrawideFixes",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-UltrawideFixes/releases/download/v1.0.0/UltrawideFixes-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-UltrawideFixes/releases/download/v1.0.0/UltrawideFixes-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-11",
+    "Updated": "2026-12-11",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
     ]
