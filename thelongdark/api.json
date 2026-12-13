@@ -831,7 +831,7 @@
     "Released": "2026-11-19",
     "Updated": "2026-11-19",
     "Images": [
-      "/thelongdark/assets/img/mods/fd8452a95132ed263f139c90.jpg?v=19e525a4b3b6"
+      "/thelongdark/assets/img/mods/fd8452a95132ed263f139c90.jpg?v=c179ed50063b"
     ],
     "Status": {
       "working": true,
@@ -9026,7 +9026,7 @@
     "Released": "2026-11-18",
     "Updated": "2026-11-18",
     "Images": [
-      "/thelongdark/assets/img/mods/f0b76f9e3461cfcacc6f5fe4.jpg?v=27d67f8f068f"
+      "/thelongdark/assets/img/mods/f0b76f9e3461cfcacc6f5fe4.jpg?v=56a776eb35b9"
     ],
     "Status": {
       "working": true,
@@ -9130,7 +9130,7 @@
     "Released": "2026-11-27",
     "Updated": "2026-12-08",
     "Images": [
-      "/thelongdark/assets/img/mods/1a090586aadf9128dea5f7a9.jpg?v=5b9c1b6702d8"
+      "/thelongdark/assets/img/mods/1a090586aadf9128dea5f7a9.jpg?v=456b1644eb3a"
     ],
     "Status": {
       "working": true,
@@ -11883,6 +11883,59 @@
     "GameVersion": [
       "vanilla",
       "tftft"
+    ]
+  },
+  {
+    "DisplayName": "径向滚动和行走",
+    "Name": "RadialScrollWalk",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "当“食物”、“饮料”和“急救”类别中的项目过多时，“径向滚动和行走”功能会将这三个类别的径向菜单拆分成多个页面，方便您使用鼠标滚轮快速翻页，找到所有项目。此外，它还允许您在打开径向菜单时继续使用移动键行走，而无需每次打开菜单都停止。",
+    "Aliases": [
+      "Radial Scroll & Walk",
+      "RadialScrollWalk-v1.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-RadialScrollWalk",
+    "RepoName": "RadialScrollWalk",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases/download/v1.0.0/RadialScrollWalk-v1.0.0.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-RadialScrollWalk/releases/download/v1.0.0/RadialScrollWalk-v1.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-12",
+    "Updated": "2026-12-12",
+    "Images": [
+      "/thelongdark/assets/img/mods/c34a5986e9568acf53a41799.jpg?v=eeb659564847"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
     ]
   },
   {
