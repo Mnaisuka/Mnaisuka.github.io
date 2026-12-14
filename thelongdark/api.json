@@ -14270,12 +14270,12 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "2.3.2",
+    "Version": "2.3.3",
     "Error": false,
     "AutoUpdate": false,
-    "Download": "https://github.com/Ezinw/TLD_SleepWithoutABed/releases/tag/v2.3.2",
+    "Download": "https://github.com/Ezinw/TLD_SleepWithoutABed/releases/tag/v2.3.3",
     "Downloads": [
-      "https://github.com/Ezinw/TLD_SleepWithoutABed/releases/tag/v2.3.2"
+      "https://github.com/Ezinw/TLD_SleepWithoutABed/releases/tag/v2.3.3"
     ],
     "AuthorUrl": "https://github.com/Ezinw",
     "SupportUrl": null,
@@ -14283,11 +14283,11 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.59",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2024-02-01",
-    "Updated": "2026-11-01",
+    "Updated": "2026-12-11",
     "Images": [
       "/thelongdark/assets/img/mods/aa4472ba15a8f88c33527117.jpg?v=86ee3e5251a8"
     ],
