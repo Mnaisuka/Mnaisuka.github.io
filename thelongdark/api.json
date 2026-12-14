@@ -866,7 +866,7 @@
       "ModComponent"
     ],
     "Version": "2.2.3",
-    "Error": false,
+    "Error": true,
     "AutoUpdate": true,
     "Download": "https://github.com/ttr/tld-ArrowMod/releases/latest/download/ArrowMod.dll",
     "Downloads": [
@@ -886,7 +886,7 @@
     "Updated": "2025-02-07",
     "Images": [],
     "Status": {
-      "working": true,
+      "working": false,
       "beta": false,
       "patchnotes": "",
       "notes": "",
@@ -1166,7 +1166,7 @@
   {
     "DisplayName": "插件自动更新器",
     "Name": "AutoUpdatingPlugin",
-    "Type": "plugin",
+    "Type": "mod",
     "Author": "TLD Modding Community",
     "DisplayAuthor": [
       "TLD Modding Community"
@@ -1206,7 +1206,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -2190,7 +2190,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-02-08",
@@ -2672,7 +2672,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-01-30",
@@ -2834,7 +2834,7 @@
       "Clothing"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-28",
@@ -2850,7 +2850,7 @@
       "issues": "Crampons will reset to 100% condition after being detached from footwear"
     },
     "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -2938,7 +2938,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-20",
@@ -2954,7 +2954,7 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -3406,7 +3406,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-01-25",
@@ -3574,7 +3574,7 @@
       "issues": ""
     },
     "PreviousAuthors": "MikeyPdog , ds5678",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -4600,7 +4600,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-01-16",
@@ -5570,7 +5570,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-07-25",
@@ -5721,7 +5721,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-05-21",
@@ -5818,7 +5818,7 @@
       "ExamineActionsAPI"
     ],
     "Version": "1.2.31",
-    "Error": false,
+    "Error": true,
     "AutoUpdate": false,
     "Download": "https://github.com/Arkhorse/FuelManager/releases",
     "Downloads": [
@@ -5841,7 +5841,7 @@
     "Updated": "2026-05-27",
     "Images": [],
     "Status": {
-      "working": true,
+      "working": false,
       "beta": false,
       "patchnotes": "",
       "notes": "",
@@ -6146,7 +6146,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-02-24",
@@ -7454,7 +7454,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-04-04",
@@ -7470,7 +7470,7 @@
       "issues": ""
     },
     "PreviousAuthors": "DigitalZombie",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -7505,7 +7505,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-26",
@@ -7521,7 +7521,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Atlas Lumi, Thekillergreece, stmSantana",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "tftft"
     ]
@@ -7653,7 +7653,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-04-14",
@@ -7755,7 +7755,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-17",
@@ -7771,7 +7771,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Atlas Lumi",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -7825,6 +7825,59 @@
     },
     "PreviousAuthors": "",
     "Source": "https://gist.githubusercontent.com/Deaadman/3a1287ffab06a13f98b7d6a6f8785526/raw/ModList.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "物品重量调整器",
+    "Name": "ItemWeightTweaker",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "物品重量调整器可以减轻你携带物品的重量，无论原版游戏还是模组都适用。你可以在模组设置中为整个物品类别设置重量，也可以在物品栏界面使用铅笔图标和垂直重量滑块来微调单个物品的重量。",
+    "Aliases": [
+      "Item Weight Tweaker",
+      "ItemWeightTweaker-v0.9.1"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-ItemWeightTweaker",
+    "RepoName": "ItemWeightTweaker",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "0.9.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-ItemWeightTweaker/releases/download/v0.9.1/ItemWeightTweaker-v0.9.1.zip",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-ItemWeightTweaker/releases/download/v0.9.1/ItemWeightTweaker-v0.9.1.zip"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-12",
+    "Updated": "2026-12-13",
+    "Images": [
+      "/thelongdark/assets/img/mods/4763496902e16309731b3ee8.jpg?v=ec9f79866fdc"
+    ],
+    "Status": {
+      "working": true,
+      "beta": true,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8183,7 +8236,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-09-22",
@@ -8866,7 +8919,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-07-05",
@@ -8972,7 +9025,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-10",
@@ -8988,7 +9041,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -10012,7 +10065,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-29",
@@ -10877,7 +10930,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-06-18",
@@ -11083,7 +11136,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-17",
@@ -11099,7 +11152,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Atlas Lumi",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -11507,7 +11560,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-08-03",
@@ -11611,7 +11664,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-02-28",
@@ -12020,7 +12073,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-19",
@@ -12036,7 +12089,7 @@
       "issues": ""
     },
     "PreviousAuthors": "DS5678",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -12182,7 +12235,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-07-10",
@@ -12340,7 +12393,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-10",
@@ -13556,7 +13609,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-20",
@@ -13572,7 +13625,7 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": []
   },
   {
@@ -13654,7 +13707,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-07-7",
@@ -13706,7 +13759,7 @@
       "Cheats"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-01-25",
@@ -14882,7 +14935,7 @@
       "Gear Items"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-17",
@@ -14898,7 +14951,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "tftft"
     ]
@@ -14934,7 +14987,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-04-21",
@@ -14948,7 +15001,7 @@
       "issues": ""
     },
     "PreviousAuthors": "bushtail, phaedrus",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -15345,7 +15398,7 @@
       "Clothing"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-17",
@@ -15361,7 +15414,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Atlas Lumi",
-    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/misc.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/CommunityMods.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -17391,7 +17444,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-11-13",
