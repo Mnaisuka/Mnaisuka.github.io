@@ -413,6 +413,14 @@ UserState.prototype = {
 				return { id: keys[index], mod: app.data.modList[keys[index]] };
 			}
 		}
+		for (var aliasIndex = 0; aliasIndex < keys.length; aliasIndex++) {
+			var mod = app.data.modList[keys[aliasIndex]];
+			if ((mod.aliases || []).some(function(alias) {
+				return this.normalizeId(alias) === normalized;
+			}, this)) {
+				return { id: keys[aliasIndex], mod: mod };
+			}
+		}
 		return null;
 	},
 
