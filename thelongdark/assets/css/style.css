@@ -916,6 +916,8 @@ a:hover, a:active, a:visited:hover, a:visited:active { color: var(--accent); }
 .catalog-view { padding: 6px 9px; border: 0; border-radius: 7px; color: var(--muted); background: transparent; font-size: 11px; cursor: pointer; }
 .catalog-view.active { color: #08221d; background: var(--accent); }
 .view-count { margin-left: 3px; opacity: .72; }
+.copy-favorites-manifest { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); background: var(--raised); font-size: 12px; /* font-weight: 600; */ line-height: 1.4; cursor: pointer; }
+.copy-favorites-manifest:hover { border-color: var(--accent); color: var(--accent); background: var(--surface); }
 .modlist .mod-sorting .sort-label { margin: 0 2px 0 8px; color: var(--muted); font-size: 11px; }
 .modlist .mod-sorting .sort-item { width: auto; margin: 0; padding: 7px 9px; border: 1px solid transparent; border-radius: 8px; color: var(--muted); background: transparent; font-size: 11px; text-transform: none; cursor: pointer; }
 .modlist .mod-sorting .sort-item:hover, .modlist .mod-sorting .sort-item.active { border-color: var(--line); color: var(--text); background: var(--raised); }

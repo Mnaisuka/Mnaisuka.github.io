@@ -58,13 +58,19 @@ UserState.prototype = {
 			_this.view = $(this).attr("data-view");
 			$(".catalog-view").removeClass("active").attr("aria-selected", "false");
 			$(this).addClass("active").attr("aria-selected", "true");
+			_this.updateManifestButton();
 			if (app.filters) app.filters.applyFilters();
+		});
+
+		$(document).on("click", ".copy-favorites-manifest", function() {
+			_this.copyFavoritesManifest();
 		});
 
 		$(document).on("click", ".empty-show-all", function() {
 			_this.view = "all";
 			$(".catalog-view").removeClass("active").attr("aria-selected", "false");
 			$(".catalog-view[data-view='all']").addClass("active").attr("aria-selected", "true");
+			_this.updateManifestButton();
 			if (app.filters) app.filters.applyFilters();
 		});
 
@@ -203,6 +209,162 @@ UserState.prototype = {
 		if (app.filters) app.filters.applyFilters();
 	},
 
+	updateManifestButton: function() {
+		$(".copy-favorites-manifest").prop("hidden", this.view !== "favorites");
+	},
+
+	copyFavoritesManifest: function() {
+		var _this = this;
+		if (!this.favorites.size) {
+			this.showNotice("请先收藏至少一个模组，再生成清单。");
+			return;
+		}
+		if (!app.data || !app.data.modList) {
+			console.error("Could not build favorites manifest: mod catalog is unavailable.");
+			this.showNotice("模组目录尚未加载，暂时无法生成清单。");
+			return;
+		}
+
+		var manifest = Object.create(null);
+		var visited = new Set();
+		var missingDependencies = [];
+		var missingDependencyIds = new Set();
+		var missingFavorites = [];
+		var missingFavoriteIds = new Set();
+		var unavailableMods = [];
+		var unavailableModIds = new Set();
+
+		function addUnique(list, ids, id, name) {
+			var normalizedId = _this.normalizeId(id);
+			if (ids.has(normalizedId)) return;
+			ids.add(normalizedId);
+			list.push(name);
+		}
+
+		function addMod(modId, mod) {
+			var normalizedId = _this.normalizeId(modId);
+			if (visited.has(normalizedId)) return;
+			visited.add(normalizedId);
+
+			(mod.deps || []).forEach(function(dependencyName) {
+				var dependency = _this.findMod(dependencyName);
+				if (!dependency) {
+					addUnique(missingDependencies, missingDependencyIds, dependencyName, dependencyName);
+					return;
+				}
+				addMod(dependency.id, dependency.mod);
+			});
+
+			var args = _this.getGitHubRepoArgs(mod.downloadURL);
+			if (!args) {
+				addUnique(unavailableMods, unavailableModIds, modId, mod.displayName || mod.name || modId);
+				return;
+			}
+
+			manifest[mod.displayName || mod.name || modId] = {
+				"Description": mod.description || "",
+				"Args": args
+			};
+		}
+
+		Array.from(this.favorites).forEach(function(favoriteId) {
+			var favorite = _this.findMod(favoriteId);
+			if (!favorite) {
+				addUnique(
+					missingFavorites,
+					missingFavoriteIds,
+					favoriteId,
+					favoriteId
+				);
+				return;
+			}
+			addMod(favorite.id, favorite.mod);
+		});
+
+		manifest["模组汉化"] = {
+			"Args": [
+				"Mnaisuka",
+				"Mnaisuka.github.io",
+				"i10n"
+			]
+		};
+
+		var feedback = [];
+		if (missingDependencies.length) {
+			feedback.push("缺少前置模组：" + missingDependencies.join("、"));
+		}
+		if (missingFavorites.length) {
+			feedback.push("目录中找不到收藏模组：" + missingFavorites.join("、"));
+		}
+		if (unavailableMods.length) {
+			feedback.push("无法解析 GitHub 地址：" + unavailableMods.join("、"));
+		}
+
+		this.copyTextToClipboard(
+			JSON.stringify(manifest, null, 4),
+			feedback.length ? "清单已复制，但" + feedback.join("；") : "已复制收藏模组清单（包括前置模组）。"
+		);
+	},
+
+	getGitHubRepoArgs: function(downloadURL) {
+		if (!downloadURL) return null;
+
+		try {
+			var url = new URL(downloadURL);
+			if (url.hostname.toLowerCase() !== "github.com") return null;
+			var pathParts = url.pathname.split("/").filter(Boolean);
+			if (pathParts.length < 2) return null;
+			var repo = decodeURIComponent(pathParts[1]).replace(/\.git$/i, "");
+			if (!pathParts[0] || !repo) return null;
+			return [decodeURIComponent(pathParts[0]), repo];
+		} catch (error) {
+			console.error("Could not parse mod GitHub URL.", downloadURL, error);
+			return null;
+		}
+	},
+
+	copyTextToClipboard: function(text, successMessage) {
+		var _this = this;
+		var clipboard = window.navigator.clipboard;
+		if (window.isSecureContext && clipboard && typeof clipboard.writeText === "function") {
+			try {
+				clipboard.writeText(text).then(function() {
+					_this.showNotice(successMessage);
+				}, function(error) {
+					console.error("Could not copy favorites manifest to clipboard.", error);
+					_this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
+				});
+			} catch (error) {
+				console.error("Could not copy favorites manifest to clipboard.", error);
+				_this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
+			}
+			return;
+		}
+
+		var textarea = document.createElement("textarea");
+		textarea.value = text;
+		textarea.setAttribute("readonly", "");
+		textarea.style.position = "fixed";
+		textarea.style.opacity = "0";
+		document.body.appendChild(textarea);
+		textarea.select();
+
+		var copied = false;
+		try {
+			copied = document.execCommand("copy");
+		} catch (error) {
+			console.error("Could not copy favorites manifest to clipboard.", error);
+		}
+		document.body.removeChild(textarea);
+
+		if (!copied) {
+			console.error("Could not copy favorites manifest: browser copy command failed.");
+			this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
+			return;
+		}
+		this.showNotice(successMessage);
+	},
+
 	collectMissingDependencies: function(modId) {
 		var _this = this;
 		var missing = [];
@@ -303,6 +465,6 @@ UserState.prototype = {
 		window.clearTimeout(this.noticeTimer);
 		this.noticeTimer = window.setTimeout(function() {
 			$("#app-notice").removeClass("is-visible");
-		}, 4200);
+		}, Math.min(12000, Math.max(4200, message.length * 80)));
 	}
 };
