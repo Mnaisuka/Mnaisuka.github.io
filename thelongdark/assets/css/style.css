@@ -854,7 +854,7 @@ font-weight: bold;
   --danger: #db7975;
   --radius: 16px;
 }
-html { scroll-behavior: smooth; }
+html { overflow-y: scroll; scroll-behavior: smooth; scrollbar-gutter: stable; }
 body, html, input, button { font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif; color: var(--text); background-color: var(--page); }
 body { background: radial-gradient(ellipse at 82% -20%, rgba(54,117,109,.22), transparent 38rem), var(--page); font-size: 14px; line-height: 1.55; }
 button { font: inherit; }
