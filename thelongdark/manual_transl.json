@@ -47,10 +47,6 @@
     "DisplayName": "伏击狼",
     "Description": "新增一种潜伏型狼群：它们会藏在地图各处，等待你经过……"
   },
-  "AmmunitionCraftingTools": {
-    "DisplayName": "弹药制作工具",
-    "Description": "重做弹药制作流程。制作难度有所提高，但过程更有趣，完成后也更有成就感。"
-  },
   "AnimalRespawnTimeMod": {
     "DisplayName": "动物重生时间调节",
     "Description": "通过 ModSettings 按天调整动物的重生间隔。"
@@ -203,10 +199,6 @@
     "DisplayName": "沿海公路连通",
     "Description": "打通沿海公路与黯淡海湾之间的道路。"
   },
-  "CollectorCards": {
-    "DisplayName": "收藏卡片",
-    "Description": "在大熊岛各处寻找一套手绘收藏卡片！"
-  },
   "ExpandedAiFrameworkCompanionWolfMod": {
     "DisplayName": "伙伴狼",
     "Description": "新增一种狼：可以用肉引诱，最终驯服为伙伴。模组仍处于早期开发阶段，目前可以让幼狼跟随并成长，但除了让你的肉类储备消耗得更快之外，还没有实际功能。"
@@ -351,10 +343,6 @@
     "DisplayName": "Filigrani 技能",
     "Description": "自定义技能 API。"
   },
-  "FirePackDLC": {
-    "DisplayName": "生火工具包 DLC",
-    "Description": "新增可再生的生火工具。原作者：ds5678 和 WulfMarius。"
-  },
   "FireAddons": {
     "DisplayName": "生火扩展",
     "Description": "加入阴燃灰烬、根据温度计算烹饪时间，以及不同引火物提供不同生火加成等功能。详情请查看 GitHub 上的项目说明。"
@@ -494,10 +482,6 @@
   "ImprovedRestForAll": {
     "DisplayName": "所有模式均可恢复休息状态",
     "Description": "在自定义模式中，即使将“休息期间恢复状态”设为“无”，也能通过 Improved Rest 增益恢复角色状态。"
-  },
-  "ImprovedSoundtrack": {
-    "DisplayName": "游戏配乐扩展",
-    "Description": "扩充游戏配乐的播放条件，让原声带中稀有或已移除的曲目有机会响起，并加入发现新地点时的提示音。"
   },
   "ImprovedTales": {
     "DisplayName": "信号虚空剧情改进",
@@ -716,7 +700,7 @@
     "Description": "关闭信号枪对动物造成的伤害和流血效果。还可选择是否让信号枪弹丸附着在野生动物身上。"
   },
   "NorthernLightsBroadcast": {
-    "DisplayName": "极光影视播放",
+    "DisplayName": "极光电视台",
     "Description": "在《漫漫长夜》中观看你喜爱的电影和电视剧。"
   },
   "NorthfolkClothingPack": {
@@ -951,10 +935,6 @@
     "DisplayName": "区域捷径",
     "Description": "为部分区域新增多条捷径。需要重新载入游戏才能使更改生效。"
   },
-  "Shotgun": {
-    "DisplayName": "霰弹枪",
-    "Description": "听说你们想要一把霰弹枪……"
-  },
   "ShowTraderTrust": {
     "DisplayName": "显示交易者信任度",
     "Description": "<p>通过无线电与交易者交谈时，显示当前的信任等级。</p><p>更多信息请查看<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/ShowTraderTrust#readme\">说明文档</a>。</p>"
@@ -1066,10 +1046,6 @@
   "TargetPracticeAndMasterHunter": {
     "DisplayName": "射击训练与猎人大师",
     "Description": "射击训练：提供多种训练功能，让你练习并享受射击乐趣。<br>猎人大师：提供多种选项，阻止技能等级自动、轻松地提升，确保每个等级都需要努力获得。<br>更多详情请查看 ReadMe。"
-  },
-  "TheLongDevelopment(TLDev)Regions": {
-    "DisplayName": "漫漫长夜开发计划区域",
-    "Description": "THE LONG DEVELOPMENT 是一个小型模组项目团队，致力于以美观且平衡的方式扩展《漫漫长夜》中的大熊岛。"
   },
   "TheLongMood": {
     "DisplayName": "漫漫长夜心境",
@@ -1226,5 +1202,161 @@
   "YesIKnow": {
     "DisplayName": "我知道了",
     "Description": "禁用物品和/或火源上的悬停提示文字。"
+  },
+  "ArrowModRenewed": {
+    "DisplayName": "Arrow Mod（更新版）",
+    "Description": "更新 ttr 的经典 Arrow Mod，使其适用于《漫漫长夜》的现代版本。可调整箭矢和箭头的制作耗时；也可不使用工作台、在任意地点制作箭矢（制作耗时惩罚可调整），并解锁后期用硬木雕刻箭杆的配方。"
+  },
+  "AurOS": {
+    "DisplayName": "AurOS",
+    "Description": "让《漫漫长夜》里的电脑重新焕发生机。电脑起初没有预装软件，去寻找可插入电脑的游戏和活动吧！"
+  },
+  "AutoResumeSurvival": {
+    "DisplayName": "自动继续生存游戏",
+    "Description": "启动游戏后自动进入生存模式菜单并选择“继续”；存档载入完成后打开暂停菜单，让你从暂停状态开始游戏。"
+  },
+  "AutumnComforts": {
+    "DisplayName": "秋日暖意",
+    "Description": "新增 4 种烹饪食谱和一种新食材——南瓜，并重新加入部分“4 Days of Night”（4DON）活动物品。"
+  },
+  "BackgroundLoading": {
+    "DisplayName": "后台加载",
+    "Description": "游戏窗口失去焦点时仍会继续加载，因此加载期间按 Alt+Tab 切换窗口不会中断游戏。加载完成后，游戏仍会像原版一样在窗口失焦时暂停（具体取决于默认设置）。"
+  },
+  "BetterFlasks": {
+    "DisplayName": "保温瓶改进",
+    "Description": "允许饮用保温瓶中的热水，并提供一些基础的自定义选项。"
+  },
+  "ConditionalConditionLoss": {
+    "DisplayName": "环境影响的状态损耗",
+    "Description": "根据气温等因素调整角色因寒冷而损失状态的速度。"
+  },
+  "DeerClothing": {
+    "DisplayName": "鹿皮服装",
+    "Description": "新增 3 件原本无法获得的鹿皮服装。"
+  },
+  "DoubleBarrel": {
+    "DisplayName": "双管霰弹枪",
+    "Description": "听说大家都想要一把霰弹枪……"
+  },
+  "FireForecast": {
+    "DisplayName": "生火效果预览",
+    "Description": "预览选中的燃料会为火堆带来的效果。在“添加燃料”面板的统计信息下方显示提示，例如“增加 1 小时 30 分钟燃烧时间、升温 6°C”。"
+  },
+  "FireOverhaul": {
+    "DisplayName": "火焰机制改造",
+    "Description": "全面改造游戏中的生火机制。"
+  },
+  "FirePack": {
+    "DisplayName": "可再生生火工具包",
+    "Description": "新增可再生的生火工具。原作者：ds5678 和 WulfMarius。"
+  },
+  "Hydrate": {
+    "DisplayName": "补水！",
+    "Description": "Hydrate! 增加了一个可选的饮水快捷键。饮水后，屏幕顶部会显示一条黄色提示，标明背包中剩余的饮用水量，例如“剩余饮用水：1.25 升”。"
+  },
+  "ItemWeightTweaker": {
+    "DisplayName": "物品重量调整",
+    "Description": "调整物品重量，减轻你携带物品的负担，原版和模组物品均适用。可在模组设置中调整整个物品类别的重量，也可在物品栏界面使用铅笔图标和垂直重量滑块单独调整物品。"
+  },
+  "MarcysBowRepair": {
+    "DisplayName": "Marcy 的弓具维修",
+    "Description": "允许维修所有弓，并可自定义维修成本和地点。"
+  },
+  "MarcysPineNeedleTea": {
+    "DisplayName": "Marcy 的松针茶",
+    "Description": "采集松针并泡制富含维生素 C 的茶。所有食材均可按需自定义。"
+  },
+  "MarcysPlantHarvestTweaker": {
+    "DisplayName": "Marcy 的植物采集调整",
+    "Description": "自定义植物采集的各个方面：耗时、所需工具、工具损耗和产量。原作者：Marcy。"
+  },
+  "MissingCraftingIconFix": {
+    "DisplayName": "制作图标缺失修复",
+    "Description": "恢复制作菜单中缺失的蓝图图标，并阻止旧版或未更新模组引发的 NullReferenceException 控制台错误。"
+  },
+  "ModSettingsSearch": {
+    "DisplayName": "模组设置搜索",
+    "Description": "在模组设置界面加入搜索功能。点击模组选择器旁的搜索按钮（或按 Ctrl+F），输入几个字母并从列表中选择模组，即可直接跳转到该模组的设置页面。"
+  },
+  "ModdedBlueprintUtils": {
+    "DisplayName": "模组蓝图来源查询",
+    "Description": "查明某个制作蓝图由哪个模组添加。可生成来源报告，并为 Crafting Search 等其他模组提供查询配方来源的功能。"
+  },
+  "NearbyLightSwitch": {
+    "DisplayName": "附近灯具开关",
+    "Description": "House Lights 的轻量配套模组，增加快捷键，让你靠近灯开关时快速切换灯光。它还会记住各场景中灯的开关状态，并在下次进入场景时恢复。"
+  },
+  "NoLaunchHotkeys": {
+    "DisplayName": "后台禁用快捷键",
+    "Description": "游戏在后台运行时不读取键盘和鼠标输入，避免你在其他窗口打字时意外触发游戏的退出操作或快捷键。"
+  },
+  "NumbersGoUp": {
+    "DisplayName": "Numbers Go Up",
+    "Description": "一款人气游戏，可通过 AurOS 游玩！"
+  },
+  "PlaceItemScroll": {
+    "DisplayName": "放置物品滚轮切换",
+    "Description": "在篝火和炉灶的“放置物品”选择器中使用鼠标滚轮切换物品：向上滚动选择上一项，向下滚动选择下一项，再按“选择”键确认。按 Home 跳到第一项，按 End 跳到最后一项。"
+  },
+  "PlacementNudge": {
+    "DisplayName": "物品摆放微调",
+    "Description": "摆放物品或家具时可微调位置：使用方向键移动，使用 Page Up 和 Page Down 键升高或降低，然后放置到合适的位置。"
+  },
+  "RadialScrollWalk": {
+    "DisplayName": "环形菜单滚动与行走",
+    "Description": "当“食物”“饮料”和“急救”分类中的物品过多时，将对应的环形菜单拆分为多个页面，方便用鼠标滚轮翻页查找。此外，打开环形菜单时仍可使用移动键行走，不必停下。"
+  },
+  "RealisticEatingTime": {
+    "DisplayName": "真实进食耗时",
+    "Description": "根据食物和饮料的摄入量调整进食、饮水所需时间：食物越油腻，吃得越久；饮料喝得越多，耗时也越长。接近饱腹时，只需吃完剩余的部分。"
+  },
+  "SeamlessOutdoors": {
+    "DisplayName": "Seamless Outdoors",
+    "Description": "《漫漫长夜》的动态积雪模组。降雪会不断累积，积雪会在阳光下融化并留下脚印，改变你的生存体验。"
+  },
+  "SearchEverything": {
+    "DisplayName": "全局搜索",
+    "Description": "在配方书、背包、容器转移界面和制作菜单中加入搜索框；还会在配方书中加入“全部”标签，集中列出所有配方。"
+  },
+  "SmartEat": {
+    "DisplayName": "智能进食",
+    "Description": "增加“进食”快捷键，自动从背包中挑选合适的食物并食用，无需在“食物和饮料”标签页或环形菜单中翻找。功能会跳过饮料、生肉、低品质食物以及你想保留的食物，并告知你选中了什么。"
+  },
+  "SpiritsHalloweenSpecial": {
+    "DisplayName": "幽灵：万圣节特辑",
+    "Description": "鬼啊！吓死我了！"
+  },
+  "SteamRailway": {
+    "DisplayName": "蒸汽铁路",
+    "Description": "在《漫漫长夜》的大熊岛加入一条燃煤蒸汽铁路。你需要为锅炉添煤、积蓄蒸汽压力并打开调节阀，驾驶蒸汽机车沿着当地的旧铁路行驶。"
+  },
+  "SweetTreats": {
+    "DisplayName": "甜味改造",
+    "Description": "为大多数饮料和食物加入甜味机制。"
+  },
+  "Teleporter": {
+    "DisplayName": "传送器",
+    "Description": "从菜单中选择游戏中已有的任意地点，即可立即传送过去！兼容 Seamless Interiors。"
+  },
+  "TerrainEditor": {
+    "DisplayName": "地形编辑器",
+    "Description": "允许自定义游戏世界中的地形、建筑和物件。"
+  },
+  "TheLongDoom": {
+    "DisplayName": "The Long Doom",
+    "Description": "没错，你可以在《漫漫长夜》中运行《毁灭战士》。"
+  },
+  "TheLongSnake": {
+    "DisplayName": "The Long Snake",
+    "Description": "经典游戏，可通过 AurOS 游玩！"
+  },
+  "UltrawideFixes": {
+    "DisplayName": "超宽屏修复",
+    "Description": "修复超宽屏显示器（21:9、32:9 等）上物品和手部位置的显示问题，同时保持主要视野不变，并让 ESC 菜单保持在屏幕中央，而非贴着边缘显示。默认横向偏移量按屏幕宽高比计算；瞄准时偏移量会逐渐消失，确保瞄准镜始终居中。"
+  },
+  "WalkWhileEating": {
+    "DisplayName": "边走边吃",
+    "Description": "进食或饮水时可继续移动。你可以边走边环顾四周，直到吃完或喝完；但进度条结束前无法奔跑。"
   }
 }

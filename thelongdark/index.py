@@ -56,13 +56,13 @@ MOD_API_URL = "https://tldmods.net/api.json?details"
 
 # 翻译缓存文件。
 # 使用绝对路径，避免从其他工作目录启动时创建错误的缓存文件。
-CACHE_FILE = os.path.join(BASE_DIR, "transl_cache.json")
+CACHE_FILE = os.path.join(BASE_DIR, "robots_transl.json")
 
 # 高质量模组翻译缓存。
 # 此缓存优先级高于普通机器翻译缓存。
 HIGH_QUALITY_MOD_CACHE_FILE = os.path.join(
     BASE_DIR,
-    "high_quality_mod_translations.json",
+    "manual_transl.json",
 )
 
 # 最终生成的模组 API JSON 文件。
@@ -287,7 +287,6 @@ def load_translation_cache(path):
         logging.exception("读取缓存失败：%s", path)
 
         # 损坏缓存备份文件的命名规则。
-        # 例如 transl_cache.json.corrupt。
         backup_path = path + ".corrupt"
 
         try:
