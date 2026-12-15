@@ -794,14 +794,14 @@
     ]
   },
   {
-    "DisplayName": "Arrow Mod 更新版",
+    "DisplayName": "Arrow Mod（更新版）",
     "Name": "ArrowModRenewed",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "Arrow Mod Renewed 为 ttr 的经典 Arrow Mod 进行了更新，使其适用于现代版本的《漫漫长夜》。您可以调整箭矢和箭头的制作时间，无需工作台即可在任何地方制作箭矢（但制作时间会受到一定程度的惩罚），并解锁游戏中后期用硬木雕刻箭杆的配方。",
+    "Description": "更新 ttr 的经典 Arrow Mod，使其适用于《漫漫长夜》的现代版本。可调整箭矢和箭头的制作耗时；也可不使用工作台、在任意地点制作箭矢（制作耗时惩罚可调整），并解锁后期用硬木雕刻箭杆的配方。",
     "Aliases": [
       "Arrow Mod Renewed"
     ],
@@ -1015,7 +1015,7 @@
     "DisplayAuthor": [
       "MonsieurMeh"
     ],
-    "Description": "让TLD的电脑重新焕发活力。电脑出厂时未预装任何软件，快去寻找可以插入的游戏和活动吧！",
+    "Description": "让《漫漫长夜》里的电脑重新焕发生机。电脑起初没有预装软件，去寻找可插入电脑的游戏和活动吧！",
     "Aliases": [
       "AurOS"
     ],
@@ -1114,14 +1114,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "自动恢复生存",
+    "DisplayName": "自动继续生存游戏",
     "Name": "AutoResumeSurvival",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "自动恢复生存模式会在游戏启动后自动进入生存菜单，选择恢复，并在存档加载完成后打开暂停菜单，这样你就可以以暂停状态开始游戏。",
+    "Description": "启动游戏后自动进入生存模式菜单并选择“继续”；存档载入完成后打开暂停菜单，让你从暂停状态开始游戏。",
     "Aliases": [
       "Auto Resume Survival"
     ],
@@ -1314,14 +1314,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "秋日舒适",
+    "DisplayName": "秋日暖意",
     "Name": "AutumnComforts",
     "Type": "mod",
     "Author": "Sm4rtBoyTom",
     "DisplayAuthor": [
       "Sm4rtBoyTom"
     ],
-    "Description": "新增4个烹饪食谱和一种新食材——南瓜。同时，也重新推出了一些来自4DON活动的物品。",
+    "Description": "新增 4 种烹饪食谱和一种新食材——南瓜，并重新加入部分“4 Days of Night”（4DON）活动物品。",
     "Aliases": [
       "AutumnComforts",
       "v1.0"
@@ -1376,7 +1376,7 @@
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "后台加载功能会在《漫漫长夜》窗口处于非焦点状态时保持加载状态，因此在加载过程中使用 Alt+Tab 切换窗口不会中断游戏。加载完成后，游戏会恢复到非焦点状态时暂停的默认设置，与原版游戏相同。",
+    "Description": "游戏窗口失去焦点时仍会继续加载，因此加载期间按 Alt+Tab 切换窗口不会中断游戏。加载完成后，游戏仍会像原版一样在窗口失焦时暂停（具体取决于默认设置）。",
     "Aliases": [
       "Background Loading"
     ],
@@ -1844,14 +1844,14 @@
     ]
   },
   {
-    "DisplayName": "BetterFlasks",
+    "DisplayName": "保温瓶改进",
     "Name": "BetterFlasks",
     "Type": "mod",
     "Author": "hzb1130",
     "DisplayAuthor": [
       "hzb1130"
     ],
-    "Description": "Drink hot water from flasks, plus some basic modification features. 喝热水的保温杯。",
+    "Description": "允许饮用保温瓶中的热水，并提供一些基础的自定义选项。",
     "Aliases": [
       "BetterFlasks"
     ],
@@ -3062,14 +3062,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "条件损失",
+    "DisplayName": "环境影响的状态损耗",
     "Name": "ConditionalConditionLoss",
     "Type": "mod",
     "Author": "Fuar",
     "DisplayAuthor": [
       "Fuar"
     ],
-    "Description": "一个小型游戏玩法模组，根据温度和其他因素修改冰冻状态的损失速度。",
+    "Description": "根据气温等因素调整角色因寒冷而损失状态的速度。",
     "Aliases": [
       "Conditional Condition Loss",
       "latest"
@@ -3740,7 +3740,7 @@
     "DisplayAuthor": [
       "Jods-Its"
     ],
-    "Description": "新增 3 件之前无法获得的鹿皮服装。",
+    "Description": "新增 3 件原本无法获得的鹿皮服装。",
     "Aliases": [
       "Deer Clothing"
     ],
@@ -3893,14 +3893,14 @@
     ]
   },
   {
-    "DisplayName": "双管猎枪",
+    "DisplayName": "双管霰弹枪",
     "Name": "DoubleBarrel",
     "Type": "mod",
     "Author": "Team Shotgun",
     "DisplayAuthor": [
       "Team Shotgun"
     ],
-    "Description": "听说你们都想要一把霰弹枪……",
+    "Description": "听说大家都想要一把霰弹枪……",
     "Aliases": [
       "Double Barrel Shotgun"
     ],
@@ -5000,14 +5000,14 @@
     ]
   },
   {
-    "DisplayName": "火灾预报",
+    "DisplayName": "生火效果预览",
     "Name": "FireForecast",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "火灾预报显示突出显示的燃料将为您的火灾增加什么，在“添加燃料”面板的统计框下方会显示标签，例如“添加 +1 小时 30 分钟，+6°C”。",
+    "Description": "预览选中的燃料会为火堆带来的效果。在“添加燃料”面板的统计信息下方显示提示，例如“增加 1 小时 30 分钟燃烧时间、升温 6°C”。",
     "Aliases": [
       "Fire Forecast",
       "FireForecast-v1.0.0"
@@ -5051,14 +5051,14 @@
     ]
   },
   {
-    "DisplayName": "火灾清理",
+    "DisplayName": "火焰机制改造",
     "Name": "FireOverhaul",
     "Type": "mod",
     "Author": "Fuar",
     "DisplayAuthor": [
       "Fuar"
     ],
-    "Description": "对游戏的火焰机制进行了全面改进。",
+    "Description": "全面改造游戏中的生火机制。",
     "Aliases": [
       "Fire Overhaul",
       "latest"
@@ -5104,14 +5104,14 @@
     ]
   },
   {
-    "DisplayName": "消防包",
+    "DisplayName": "可再生生火工具包",
     "Name": "FirePack",
     "Type": "mod",
     "Author": "Jods-Its",
     "DisplayAuthor": [
       "Jods-Its"
     ],
-    "Description": "新型可再生生火工具。原作者：ds5678 和 WulfMarius。",
+    "Description": "新增可再生的生火工具。原作者：ds5678 和 WulfMarius。",
     "Aliases": [
       "Fire Pack"
     ],
@@ -6642,14 +6642,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "补充水分！",
+    "DisplayName": "补水！",
     "Name": "Hydrate",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "Hydrate! 添加了一个可选的饮水热键，以及在你喝水后屏幕顶部的一条黄线，显示你的背包中还剩下多少饮用水，例如“剩余饮用水：1.25 升”。",
+    "Description": "Hydrate! 增加了一个可选的饮水快捷键。饮水后，屏幕顶部会显示一条黄色提示，标明背包中剩余的饮用水量，例如“剩余饮用水：1.25 升”。",
     "Aliases": [
       "Hydrate!",
       "Hydrate-v1.0.0"
@@ -7830,14 +7830,14 @@
     ]
   },
   {
-    "DisplayName": "物品重量调整器",
+    "DisplayName": "物品重量调整",
     "Name": "ItemWeightTweaker",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "物品重量调整器可以减轻你携带物品的重量，无论原版游戏还是模组都适用。你可以在模组设置中为整个物品类别设置重量，也可以在物品栏界面使用铅笔图标和垂直重量滑块来微调单个物品的重量。",
+    "Description": "调整物品重量，减轻你携带物品的负担，原版和模组物品均适用。可在模组设置中调整整个物品类别的重量，也可在物品栏界面使用铅笔图标和垂直重量滑块单独调整物品。",
     "Aliases": [
       "Item Weight Tweaker",
       "ItemWeightTweaker-v0.9.1"
@@ -8665,14 +8665,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "玛西的弓箭修理店",
+    "DisplayName": "Marcy 的弓具维修",
     "Name": "MarcysBowRepair",
     "Type": "mod",
     "Author": "Jods-Its",
     "DisplayAuthor": [
       "Jods-Its"
     ],
-    "Description": "使所有弓箭都可维修，费用和地点可定制。",
+    "Description": "允许维修所有弓，并可自定义维修成本和地点。",
     "Aliases": [
       "Bow Repair",
       "MarcysBowRepair",
@@ -8722,14 +8722,14 @@
     ]
   },
   {
-    "DisplayName": "玛西的松针茶",
+    "DisplayName": "Marcy 的松针茶",
     "Name": "MarcysPineNeedleTea",
     "Type": "mod",
     "Author": "Jods-Its",
     "DisplayAuthor": [
       "Jods-Its"
     ],
-    "Description": "采摘松针，泡成富含维生素C的茶。所有食材均可根据个人喜好定制。",
+    "Description": "采集松针并泡制富含维生素 C 的茶。所有食材均可按需自定义。",
     "Aliases": [
       "PineNeedleTea",
       "Pine Needle Tea",
@@ -8783,14 +8783,14 @@
     ]
   },
   {
-    "DisplayName": "玛西的植物收成调整器",
+    "DisplayName": "Marcy 的植物采集调整",
     "Name": "MarcysPlantHarvestTweaker",
     "Type": "mod",
     "Author": "Jods-Its",
     "DisplayAuthor": [
       "Jods-Its"
     ],
-    "Description": "植物收割的方方面面均可自定义：时间、所需工具、工具损耗、产量。原创作者：Marcy",
+    "Description": "自定义植物采集的各个方面：耗时、所需工具、工具损耗和产量。原作者：Marcy。",
     "Aliases": [
       "Marcy's Plant Harvest Tweaker",
       "PlantHarvestTweaker"
@@ -9045,14 +9045,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "修复缺少制作图标的问题",
+    "DisplayName": "制作图标缺失修复",
     "Name": "MissingCraftingIconFix",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "缺失的制作图标修复程序恢复了制作菜单中缺失的蓝图图标，并阻止了由较旧或未更新的模组引起的 NullReferenceException 控制台错误。",
+    "Description": "恢复制作菜单中缺失的蓝图图标，并阻止旧版或未更新模组引发的 NullReferenceException 控制台错误。",
     "Aliases": [
       "Missing Crafting Icon Fix"
     ],
@@ -9152,7 +9152,7 @@
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "模组设置搜索功能在模组设置界面添加了搜索功能。点击模组选择器旁边的搜索按钮（或按 Ctrl+F），输入几个字母，然后从列表中选择模组，即可直接跳转到其设置页面。",
+    "Description": "在模组设置界面加入搜索功能。点击模组选择器旁的搜索按钮（或按 Ctrl+F），输入几个字母并从列表中选择模组，即可直接跳转到该模组的设置页面。",
     "Aliases": [
       "Mod Settings Search",
       "ModSettingsSearch-v1.1.0"
@@ -9307,14 +9307,14 @@
     ]
   },
   {
-    "DisplayName": "修改版蓝图工具",
+    "DisplayName": "模组蓝图来源查询",
     "Name": "ModdedBlueprintUtils",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "Modded Blueprint Utils 是一个实用模组，它可以找出是哪个其他模组添加了某个合成蓝图。它会生成一份来源报告，并为其他模组（例如 Crafting Search）提供查找配方来源的方法。",
+    "Description": "查明某个制作蓝图由哪个模组添加。可生成来源报告，并为 Crafting Search 等其他模组提供查询配方来源的功能。",
     "Aliases": [
       "Modded Blueprint Utils"
     ],
@@ -9981,14 +9981,14 @@
     ]
   },
   {
-    "DisplayName": "附近的灯开关",
+    "DisplayName": "附近灯具开关",
     "Name": "NearbyLightSwitch",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“附近灯开关”是“房屋照明”插件的一个小巧配件，它添加了一个快捷键，方便您在靠近灯开关时快速切换其状态。此外，它还会记住每个场景中灯的开启状态，并在您下次进入场景时恢复该状态。",
+    "Description": "House Lights 的轻量配套模组，增加快捷键，让你靠近灯开关时快速切换灯光。它还会记住各场景中灯的开关状态，并在下次进入场景时恢复。",
     "Aliases": [
       "Nearby Light Switch",
       "NearbyLightSwitch-v1.0.0"
@@ -10137,14 +10137,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "没有启动热键",
+    "DisplayName": "后台禁用快捷键",
     "Name": "NoLaunchHotkeys",
     "Type": "mod",
     "Author": "Lycanthor",
     "DisplayAuthor": [
       "Lycanthor"
     ],
-    "Description": "阻止游戏在后台启动时读取你的键盘和鼠标，因此在另一个窗口中输入内容时无法按下“退出”或使用快捷键。",
+    "Description": "游戏在后台运行时不读取键盘和鼠标输入，避免你在其他窗口打字时意外触发游戏的退出操作或快捷键。",
     "Aliases": [
       "No Launch Hotkeys"
     ],
@@ -10335,7 +10335,7 @@
     ]
   },
   {
-    "DisplayName": "极光影视播放",
+    "DisplayName": "极光电视台",
     "Name": "NorthernLightsBroadcast",
     "Type": "mod",
     "Author": "Digitalzombie",
@@ -10544,14 +10544,14 @@
     ]
   },
   {
-    "DisplayName": "数字上升",
+    "DisplayName": "Numbers Go Up",
     "Name": "NumbersGoUp",
     "Type": "mod",
     "Author": "MonsieurMeh",
     "DisplayAuthor": [
       "MonsieurMeh"
     ],
-    "Description": "一款热门游戏。用 AurOS 玩吧！",
+    "Description": "一款人气游戏，可通过 AurOS 游玩！",
     "Aliases": [
       "Numbers Go Up"
     ],
@@ -11270,14 +11270,14 @@
     ]
   },
   {
-    "DisplayName": "放置物品卷轴",
+    "DisplayName": "放置物品滚轮切换",
     "Name": "PlaceItemScroll",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“放置物品滚动”功能允许您使用鼠标滚轮在篝火和炉灶的“放置物品”选择器中滚动。向上滚动选择上一个物品，向下滚动选择下一个物品，然后像往常一样按下“选择”键。按下“主页”键跳转到第一个物品，按下“结束”键跳转到最后一个物品。",
+    "Description": "在篝火和炉灶的“放置物品”选择器中使用鼠标滚轮切换物品：向上滚动选择上一项，向下滚动选择下一项，再按“选择”键确认。按 Home 跳到第一项，按 End 跳到最后一项。",
     "Aliases": [
       "Place Item Scroll",
       "PlaceItemScroll-v1.1.0"
@@ -11321,14 +11321,14 @@
     ]
   },
   {
-    "DisplayName": "位置调整",
+    "DisplayName": "物品摆放微调",
     "Name": "PlacementNudge",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "位置微调功能允许您在放置物品或家具时微调其位置。使用方向键移动它，使用 PAGE UP 和 PAGE DOWN 键升高和降低它，然后将其放置在您想要的位置。",
+    "Description": "摆放物品或家具时可微调位置：使用方向键移动，使用 Page Up 和 Page Down 键升高或降低，然后放置到合适的位置。",
     "Aliases": [
       "Placement Nudge",
       "PlacementNudge-v1.0.1"
@@ -11939,14 +11939,14 @@
     ]
   },
   {
-    "DisplayName": "径向滚动和行走",
+    "DisplayName": "环形菜单滚动与行走",
     "Name": "RadialScrollWalk",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "当“食物”、“饮料”和“急救”类别中的项目过多时，“径向滚动和行走”功能会将这三个类别的径向菜单拆分成多个页面，方便您使用鼠标滚轮快速翻页，找到所有项目。此外，它还允许您在打开径向菜单时继续使用移动键行走，而无需每次打开菜单都停止。",
+    "Description": "当“食物”“饮料”和“急救”分类中的物品过多时，将对应的环形菜单拆分为多个页面，方便用鼠标滚轮翻页查找。此外，打开环形菜单时仍可使用移动键行走，不必停下。",
     "Aliases": [
       "Radial Scroll & Walk",
       "RadialScrollWalk-v1.0.0"
@@ -12255,14 +12255,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "实际进食时间",
+    "DisplayName": "真实进食耗时",
     "Name": "RealisticEatingTime",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "实际进食时间设定会根据你摄入的食物和饮料的量来调整进食和饮水时间。食物越油腻，吃的时间就越长；饮料喝得越多，喝的时间也越长。如果你快吃饱了，那么你只能吃完剩下的部分。",
+    "Description": "根据食物和饮料的摄入量调整进食、饮水所需时间：食物越油腻，吃得越久；饮料喝得越多，耗时也越长。接近饱腹时，只需吃完剩余的部分。",
     "Aliases": [
       "Realistic Eating Time",
       "RealisticEatingTime-v1.0.1"
@@ -13478,7 +13478,7 @@
     "DisplayAuthor": [
       "Hamsi Buglama"
     ],
-    "Description": "《漫漫长夜》的雪地MOD。积雪会越积越多：每次降雪都会增加积雪，在阳光下融化，留下行人的痕迹，并改变你的生存方式。",
+    "Description": "《漫漫长夜》的动态积雪模组。降雪会不断累积，积雪会在阳光下融化并留下脚印，改变你的生存体验。",
     "Aliases": [
       "Seamless Outdoors"
     ],
@@ -13526,14 +13526,14 @@
     ]
   },
   {
-    "DisplayName": "搜索所有内容",
+    "DisplayName": "全局搜索",
     "Name": "SearchEverything",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“搜索一切”功能在配方书、背包、容器转移界面和制作菜单中添加了搜索框，并在配方书中添加了一个“全部”选项卡，将所有配方列在一个地方。",
+    "Description": "在配方书、背包、容器转移界面和制作菜单中加入搜索框；还会在配方书中加入“全部”标签，集中列出所有配方。",
     "Aliases": [
       "Search Everything",
       "SearchEverything-v1.0.2"
@@ -14306,14 +14306,14 @@
     ]
   },
   {
-    "DisplayName": "聪明饮食",
+    "DisplayName": "智能进食",
     "Name": "SmartEat",
     "Type": "mod",
     "Author": "leatherneck6017",
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "智能进食功能增加了一个“进食”快捷键，它会从你的背包中选择一些合适的食物并吃掉，这样你就不用在“食物和饮料”标签页或环形菜单中翻找了。它会跳过饮料、生肉、低品质食物和你想要保留的食物，并且会告诉你它选择了什么。",
+    "Description": "增加“进食”快捷键，自动从背包中挑选合适的食物并食用，无需在“食物和饮料”标签页或环形菜单中翻找。功能会跳过饮料、生肉、低品质食物以及你想保留的食物，并告知你选中了什么。",
     "Aliases": [
       "Smart Eat",
       "SmartEat-v1.0.0"
@@ -14525,14 +14525,14 @@
     ]
   },
   {
-    "DisplayName": "鬼魂 - 万圣节特辑",
+    "DisplayName": "幽灵：万圣节特辑",
     "Name": "SpiritsHalloweenSpecial",
     "Type": "mod",
     "Author": "EtherSystem",
     "DisplayAuthor": [
       "EtherSystem"
     ],
-    "Description": "鬼！吓死我了！",
+    "Description": "鬼啊！吓死我了！",
     "Aliases": [
       "Spirits - Halloween Special",
       "Spirits___Halloween_Special"
@@ -14751,7 +14751,7 @@
     "DisplayAuthor": [
       "Hamsi Buglama"
     ],
-    "Description": "这是为《漫漫长夜》（The Long Dark）制作的模组，名为“大熊湖”（Great Bear），是一款燃煤蒸汽铁路。玩家需要为炉膛添煤、积蓄压力、打开调节器，然后驾驶自己的蒸汽机车沿着该地区的旧铁路线行驶。",
+    "Description": "在《漫漫长夜》的大熊岛加入一条燃煤蒸汽铁路。你需要为锅炉添煤、积蓄蒸汽压力并打开调节阀，驾驶蒸汽机车沿着当地的旧铁路行驶。",
     "Aliases": [
       "Steam Railway"
     ],
@@ -15310,14 +15310,14 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "甜点",
+    "DisplayName": "甜味改造",
     "Name": "SweetTreats",
     "Type": "mod",
     "Author": "Sm4rtBoyTom",
     "DisplayAuthor": [
       "Sm4rtBoyTom"
     ],
-    "Description": "为大多数饮料/食品添加甜味化机制",
+    "Description": "为大多数饮料和食物加入甜味机制。",
     "Aliases": [
       "SweetTreats",
       "v1.0"
@@ -15483,7 +15483,7 @@
     "DisplayAuthor": [
       "Lycanthor"
     ],
-    "Description": "从菜单中选择任意现有游戏目的地，即可立即前往！兼容 Seamless Interiors 插件。",
+    "Description": "从菜单中选择游戏中已有的任意地点，即可立即传送过去！兼容 Seamless Interiors。",
     "Aliases": [
       "Teleporter"
     ],
@@ -15535,7 +15535,7 @@
     "DisplayAuthor": [
       "Hamsi Buglama"
     ],
-    "Description": "一个可以让你自定义游戏世界地形、建筑和物体的模组。",
+    "Description": "允许自定义游戏世界中的地形、建筑和物件。",
     "Aliases": [
       "Terrain Editor"
     ],
@@ -15576,14 +15576,14 @@
     ]
   },
   {
-    "DisplayName": "漫长的厄运",
+    "DisplayName": "The Long Doom",
     "Name": "TheLongDoom",
     "Type": "mod",
     "Author": "MonsieurMeh",
     "DisplayAuthor": [
       "MonsieurMeh"
     ],
-    "Description": "是的，《毁灭战士》可以在《漫漫长夜》中运行。",
+    "Description": "没错，你可以在《漫漫长夜》中运行《毁灭战士》。",
     "Aliases": [
       "The Long Doom"
     ],
@@ -15626,14 +15626,14 @@
     ]
   },
   {
-    "DisplayName": "长蛇",
+    "DisplayName": "The Long Snake",
     "Name": "TheLongSnake",
     "Type": "mod",
     "Author": "MonsieurMeh",
     "DisplayAuthor": [
       "MonsieurMeh"
     ],
-    "Description": "经典之作。用 AurOS 畅玩！",
+    "Description": "经典游戏，可通过 AurOS 游玩！",
     "Aliases": [
       "The Long Snake"
     ],
@@ -16795,7 +16795,7 @@
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“超宽屏修复”插件可修复超宽屏显示器（21:9、32:9 及其他宽屏）上物品和手部位置的显示问题，不会影响您的主要视野，并保持 ESC 菜单居中显示，而非紧贴屏幕边缘。默认的横向偏移量基于屏幕的宽高比，并且在瞄准时偏移量会逐渐消失，从而确保瞄准镜始终居中。",
+    "Description": "修复超宽屏显示器（21:9、32:9 等）上物品和手部位置的显示问题，同时保持主要视野不变，并让 ESC 菜单保持在屏幕中央，而非贴着边缘显示。默认横向偏移量按屏幕宽高比计算；瞄准时偏移量会逐渐消失，确保瞄准镜始终居中。",
     "Aliases": [
       "Ultrawide Fixes",
       "UltrawideFixes-v1.0.0"
@@ -17116,7 +17116,7 @@
     "DisplayAuthor": [
       "leatherneck6017"
     ],
-    "Description": "“边走边吃”功能允许你在进食或饮水进度条显示的同时保持移动。你可以边走边环顾四周，直到吃完饭或喝完茶，但进度条显示完毕之前你无法奔跑。",
+    "Description": "进食或饮水时可继续移动。你可以边走边环顾四周，直到吃完或喝完；但进度条结束前无法奔跑。",
     "Aliases": [
       "Walk While Eating",
       "WalkWhileEating-v1.0.0"
