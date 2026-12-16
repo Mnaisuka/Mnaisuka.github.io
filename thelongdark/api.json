@@ -1166,7 +1166,7 @@
   {
     "DisplayName": "插件自动更新器",
     "Name": "AutoUpdatingPlugin",
-    "Type": "mod",
+    "Type": "plugin",
     "Author": "TLD Modding Community",
     "DisplayAuthor": [
       "TLD Modding Community"
