@@ -1166,7 +1166,7 @@
   {
     "DisplayName": "插件自动更新器",
     "Name": "AutoUpdatingPlugin",
-    "Type": "mod",
+    "Type": "plugin",
     "Author": "TLD Modding Community",
     "DisplayAuthor": [
       "TLD Modding Community"
@@ -7690,12 +7690,12 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.2.1",
+    "Version": "1.2.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.1/ItemPicker.dll",
+    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.2/ItemPicker.dll",
     "Downloads": [
-      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.1/ItemPicker.dll"
+      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.2/ItemPicker.dll"
     ],
     "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
     "SupportUrl": null,
@@ -7707,7 +7707,7 @@
       "ml": "0.7.2.0"
     },
     "Released": "2026-12-09",
-    "Updated": "2026-12-14",
+    "Updated": "2026-12-16",
     "Images": [
       "/thelongdark/assets/img/mods/c384a6daf1b9c02bf447abf2.jpg?v=c9ff26a9cd3d"
     ],
@@ -10917,12 +10917,12 @@
       "ModData",
       "ModComponent"
     ],
-    "Version": "1.3.1",
+    "Version": "1.4.0",
     "Error": false,
     "AutoUpdate": false,
-    "Download": "https://github.com/moosemeat817/PathfindersAscent/releases/download/1.3.1/PathfindersAscent.zip",
+    "Download": "https://github.com/moosemeat817/PathfindersAscent/releases/download/1.4.0/PathfindersAscent.zip",
     "Downloads": [
-      "https://github.com/moosemeat817/PathfindersAscent/releases/download/1.3.1/PathfindersAscent.zip"
+      "https://github.com/moosemeat817/PathfindersAscent/releases/download/1.4.0/PathfindersAscent.zip"
     ],
     "AuthorUrl": "https://github.com/moosemeat817",
     "SupportUrl": "https://ko-fi.com/moosemeat817",
@@ -10934,7 +10934,7 @@
       "ml": "0.7.2"
     },
     "Released": "2025-06-18",
-    "Updated": "2026-01-30",
+    "Updated": "2026-12-16",
     "Images": [
       "/thelongdark/assets/img/mods/430821833f2bbbd74ab89811.jpg?v=0181288d384c"
     ],
@@ -15150,7 +15150,7 @@
       "beta": false,
       "patchnotes": "",
       "notes": "Go to repo for older game versions",
-      "issues": ""
+      "issues": "The orientation is incorrect in some regions"
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/gruffcassquatch.json",
