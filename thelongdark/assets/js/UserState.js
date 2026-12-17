@@ -62,9 +62,9 @@ UserState.prototype = {
 			if (app.filters) app.filters.applyFilters();
 		});
 
-		$(document).on("click", ".copy-favorites-manifest", function() {
+		/* $(document).on("click", ".copy-favorites-manifest", function() {
 			_this.copyFavoritesManifest();
-		});
+		}); */
 
 		$(document).on("click", ".empty-show-all", function() {
 			_this.view = "all";
@@ -214,6 +214,7 @@ UserState.prototype = {
 	},
 
 	copyFavoritesManifest: function() {
+		return false;
 		var _this = this;
 		if (!this.favorites.size) {
 			this.showNotice("请先收藏至少一个模组，再生成清单。");

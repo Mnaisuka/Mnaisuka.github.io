@@ -915,6 +915,7 @@ a:hover, a:active, a:visited:hover, a:visited:active { color: var(--accent); }
 .catalog-views { display: flex; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: #0b1318; }
 .catalog-view { padding: 6px 9px; border: 0; border-radius: 7px; color: var(--muted); background: transparent; font-size: 11px; cursor: pointer; }
 .catalog-view.active { color: #08221d; background: var(--accent); }
+.copy-favorites-manifest{display: none}
 .view-count { margin-left: 3px; opacity: .72; }
 .copy-favorites-manifest { padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--text); background: var(--raised); font-size: 12px; /* font-weight: 600; */ line-height: 1.4; cursor: pointer; }
 .copy-favorites-manifest:hover { border-color: var(--accent); color: var(--accent); background: var(--surface); }
