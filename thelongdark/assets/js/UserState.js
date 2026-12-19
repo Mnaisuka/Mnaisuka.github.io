@@ -1,4 +1,4 @@
-var UserState = function() {
+var UserState = function () {
 	this.storageKey = "tld-mod-catalog-state-v1";
 	this.favorites = new Set();
 	this.downloaded = new Set();
@@ -10,7 +10,7 @@ var UserState = function() {
 };
 
 UserState.prototype = {
-	load: function() {
+	load: function () {
 		try {
 			var stored = window.localStorage.getItem(this.storageKey);
 			if (!stored) return;
@@ -24,7 +24,7 @@ UserState.prototype = {
 		}
 	},
 
-	save: function() {
+	save: function () {
 		try {
 			window.localStorage.setItem(this.storageKey, JSON.stringify({
 				favorites: Array.from(this.favorites),
@@ -36,10 +36,10 @@ UserState.prototype = {
 		}
 	},
 
-	initEvents: function() {
+	initEvents: function () {
 		var _this = this;
 
-		$(document).on("click", ".favorite-toggle", function(event) {
+		$(document).on("click", ".favorite-toggle", function (event) {
 			event.preventDefault();
 			event.stopPropagation();
 			var modId = _this.getItemId($(this));
@@ -54,7 +54,7 @@ UserState.prototype = {
 			_this.refresh();
 		});
 
-		$(document).on("click", ".catalog-view", function() {
+		$(document).on("click", ".catalog-view", function () {
 			_this.view = $(this).attr("data-view");
 			$(".catalog-view").removeClass("active").attr("aria-selected", "false");
 			$(this).addClass("active").attr("aria-selected", "true");
@@ -62,11 +62,11 @@ UserState.prototype = {
 			if (app.filters) app.filters.applyFilters();
 		});
 
-		/* $(document).on("click", ".copy-favorites-manifest", function() {
+		$(document).on("click", ".copy-favorites-manifest", function () {
 			_this.copyFavoritesManifest();
-		}); */
+		});
 
-		$(document).on("click", ".empty-show-all", function() {
+		$(document).on("click", ".empty-show-all", function () {
 			_this.view = "all";
 			$(".catalog-view").removeClass("active").attr("aria-selected", "false");
 			$(".catalog-view[data-view='all']").addClass("active").attr("aria-selected", "true");
@@ -74,7 +74,7 @@ UserState.prototype = {
 			if (app.filters) app.filters.applyFilters();
 		});
 
-		$(document).on("click", ".reset-downloaded", function() {
+		$(document).on("click", ".reset-downloaded", function () {
 			if (!_this.downloaded.size) {
 				_this.showNotice("目前没有已下载标记。");
 				return;
@@ -86,7 +86,7 @@ UserState.prototype = {
 			_this.showNotice("已清除所有已下载标记。");
 		});
 
-		$(document).on("click", "#modList .mod-download, .mod-modal .mod-download", function(event) {
+		$(document).on("click", "#modList .mod-download, .mod-modal .mod-download", function (event) {
 			var modId = _this.getItemId($(this));
 			if (!modId) return;
 			var downloadUrl = $(this).attr("href");
@@ -108,7 +108,7 @@ UserState.prototype = {
 			_this.markDownloaded(modId);
 		});
 
-		$(document).on("click", ".dependency-download", function() {
+		$(document).on("click", ".dependency-download", function () {
 			var modId = $(this).attr("data-modid");
 			var mod = app.data.modList[modId];
 			if (!mod || !mod.downloadURL) return;
@@ -117,11 +117,11 @@ UserState.prototype = {
 			_this.renderDependencyDialog(_this.collectMissingDependencies(_this.pendingModId));
 		});
 
-		$(document).on("click", ".deps-list-wrapper a[data-modid]", function() {
+		$(document).on("click", ".deps-list-wrapper a[data-modid]", function () {
 			_this.markDownloaded($(this).attr("data-modid"));
 		});
 
-		$(".dependency-continue").on("click", function() {
+		$(".dependency-continue").on("click", function () {
 			var mod = app.data.modList[_this.pendingModId];
 			if (mod && mod.downloadURL) {
 				_this.markDownloaded(_this.pendingModId);
@@ -130,11 +130,11 @@ UserState.prototype = {
 			_this.closeDependencyDialog();
 		});
 
-		$(".dependency-close, .dependency-cancel, .dependency-overlay").on("click", function() {
+		$(".dependency-close, .dependency-cancel, .dependency-overlay").on("click", function () {
 			_this.closeDependencyDialog();
 		});
 
-		$(document).on("keydown", function(event) {
+		$(document).on("keydown", function (event) {
 			if (event.key === "Escape") {
 				_this.closeDependencyDialog();
 				_this.closeMobileFilters();
@@ -145,24 +145,24 @@ UserState.prototype = {
 			}
 		});
 
-		$(".mobile-filter-toggle").on("click", function() {
+		$(".mobile-filter-toggle").on("click", function () {
 			_this.toggleMobileFilters();
 		});
-		$(".filter-close").on("click", function() {
+		$(".filter-close").on("click", function () {
 			_this.closeMobileFilters();
 		});
-		$(".filter-backdrop").on("click", function() {
+		$(".filter-backdrop").on("click", function () {
 			_this.closeMobileFilters();
 		});
 	},
 
-	getItemId: function(element) {
+	getItemId: function (element) {
 		var item = element.closest(".mod-item");
 		if (item.length) return item.attr("id");
 		return $(".mod-modal-wrapper").attr("data-modid") || "";
 	},
 
-	decorateItem: function(item, modId) {
+	decorateItem: function (item, modId) {
 		var favorite = this.favorites.has(modId);
 		var downloaded = this.downloaded.has(modId);
 		item.find(".favorite-toggle")
@@ -177,7 +177,7 @@ UserState.prototype = {
 		}
 	},
 
-	decorateModal: function(modId) {
+	decorateModal: function (modId) {
 		var favorite = this.favorites.has(modId);
 		$(".mod-modal-wrapper .favorite-toggle")
 			.toggleClass("is-favorite", favorite)
@@ -185,36 +185,35 @@ UserState.prototype = {
 			.find("span").text(favorite ? "已收藏" : "收藏");
 	},
 
-	markDownloaded: function(modId) {
+	markDownloaded: function (modId) {
 		if (!modId || this.downloaded.has(modId)) return;
 		this.downloaded.add(modId);
 		this.save();
 		this.refresh();
 	},
 
-	refresh: function() {
+	refresh: function () {
 		var _this = this;
-		$("#modList .mod-item").each(function() {
+		$("#modList .mod-item").each(function () {
 			_this.decorateItem($(this), $(this).attr("id"));
 		});
 		this.decorateModal($(".mod-modal-wrapper").attr("data-modid"));
 		$(".catalog-view .view-count[data-count='all']").text($("#modList .mod-item").length);
-		$(".catalog-view .view-count[data-count='favorites']").text($("#modList .mod-item").filter(function() {
+		$(".catalog-view .view-count[data-count='favorites']").text($("#modList .mod-item").filter(function () {
 			return _this.favorites.has(this.id);
 		}).length);
-		$(".catalog-view .view-count[data-count='downloaded']").text($("#modList .mod-item").filter(function() {
+		$(".catalog-view .view-count[data-count='downloaded']").text($("#modList .mod-item").filter(function () {
 			return _this.downloaded.has(this.id);
 		}).length);
 		$("#catalog-total").text($("#modList .mod-item").length);
 		if (app.filters) app.filters.applyFilters();
 	},
 
-	updateManifestButton: function() {
+	updateManifestButton: function () {
 		$(".copy-favorites-manifest").prop("hidden", this.view !== "favorites");
 	},
 
-	copyFavoritesManifest: function() {
-		return false;
+	copyFavoritesManifest: function () {
 		var _this = this;
 		if (!this.favorites.size) {
 			this.showNotice("请先收藏至少一个模组，再生成清单。");
@@ -247,7 +246,7 @@ UserState.prototype = {
 			if (visited.has(normalizedId)) return;
 			visited.add(normalizedId);
 
-			(mod.deps || []).forEach(function(dependencyName) {
+			(mod.deps || []).forEach(function (dependencyName) {
 				var dependency = _this.findMod(dependencyName);
 				if (!dependency) {
 					addUnique(missingDependencies, missingDependencyIds, dependencyName, dependencyName);
@@ -268,7 +267,7 @@ UserState.prototype = {
 			};
 		}
 
-		Array.from(this.favorites).forEach(function(favoriteId) {
+		Array.from(this.favorites).forEach(function (favoriteId) {
 			var favorite = _this.findMod(favoriteId);
 			if (!favorite) {
 				addUnique(
@@ -282,13 +281,15 @@ UserState.prototype = {
 			addMod(favorite.id, favorite.mod);
 		});
 
-		manifest["模组汉化"] = {
-			"Args": [
-				"Mnaisuka",
-				"Mnaisuka.github.io",
-				"i10n"
-			]
-		};
+		if (Object.hasOwn(a, '模组设置') || Object.hasOwn(a, '模组组件')) {
+			manifest["模组汉化"] = {
+				"Args": [
+					"Mnaisuka",
+					"Mnaisuka.github.io",
+					"i10n"
+				]
+			};
+		} // 仅前置包含的时候才携带汉化
 
 		var feedback = [];
 		if (missingDependencies.length) {
@@ -307,7 +308,7 @@ UserState.prototype = {
 		);
 	},
 
-	getGitHubRepoArgs: function(downloadURL) {
+	getGitHubRepoArgs: function (downloadURL) {
 		if (!downloadURL) return null;
 
 		try {
@@ -324,14 +325,14 @@ UserState.prototype = {
 		}
 	},
 
-	copyTextToClipboard: function(text, successMessage) {
+	copyTextToClipboard: function (text, successMessage) {
 		var _this = this;
 		var clipboard = window.navigator.clipboard;
 		if (window.isSecureContext && clipboard && typeof clipboard.writeText === "function") {
 			try {
-				clipboard.writeText(text).then(function() {
+				clipboard.writeText(text).then(function () {
 					_this.showNotice(successMessage);
-				}, function(error) {
+				}, function (error) {
 					console.error("Could not copy favorites manifest to clipboard.", error);
 					_this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
 				});
@@ -366,7 +367,7 @@ UserState.prototype = {
 		this.showNotice(successMessage);
 	},
 
-	collectMissingDependencies: function(modId) {
+	collectMissingDependencies: function (modId) {
 		var _this = this;
 		var missing = [];
 		var visited = new Set();
@@ -374,7 +375,7 @@ UserState.prototype = {
 		var mod = app.data.modList[modId];
 
 		function visit(currentMod) {
-			(currentMod.deps || []).forEach(function(dependencyName) {
+			(currentMod.deps || []).forEach(function (dependencyName) {
 				var dependencyId = _this.normalizeId(dependencyName);
 				if (visited.has(dependencyId)) return;
 				visited.add(dependencyId);
@@ -402,11 +403,11 @@ UserState.prototype = {
 		return missing;
 	},
 
-	normalizeId: function(value) {
+	normalizeId: function (value) {
 		return String(value || "").toLowerCase().replace(/[\s_-]/g, "");
 	},
 
-	findMod: function(id) {
+	findMod: function (id) {
 		var normalized = this.normalizeId(id);
 		var keys = Object.keys(app.data.modList);
 		for (var index = 0; index < keys.length; index++) {
@@ -416,7 +417,7 @@ UserState.prototype = {
 		}
 		for (var aliasIndex = 0; aliasIndex < keys.length; aliasIndex++) {
 			var mod = app.data.modList[keys[aliasIndex]];
-			if ((mod.aliases || []).some(function(alias) {
+			if ((mod.aliases || []).some(function (alias) {
 				return this.normalizeId(alias) === normalized;
 			}, this)) {
 				return { id: keys[aliasIndex], mod: mod };
@@ -425,10 +426,10 @@ UserState.prototype = {
 		return null;
 	},
 
-	renderDependencyDialog: function(missing) {
+	renderDependencyDialog: function (missing) {
 		var list = $(".dependency-items").empty();
 		var _this = this;
-		missing.forEach(function(dependency) {
+		missing.forEach(function (dependency) {
 			var row = $("<li></li>");
 			var details = $("<span class='dependency-name'></span>").text(dependency.name);
 			row.append(details);
@@ -453,26 +454,26 @@ UserState.prototype = {
 		$(".dependency-close").trigger("focus");
 	},
 
-	closeDependencyDialog: function() {
+	closeDependencyDialog: function () {
 		$("#dependency-dialog").removeClass("is-open").attr("aria-hidden", "true");
 		this.pendingModId = null;
 	},
 
-	toggleMobileFilters: function() {
+	toggleMobileFilters: function () {
 		$("body").toggleClass("filters-open");
 		$(".mobile-filter-toggle").attr("aria-expanded", $("body").hasClass("filters-open") ? "true" : "false");
 	},
 
-	closeMobileFilters: function() {
+	closeMobileFilters: function () {
 		$("body").removeClass("filters-open");
 		$(".mobile-filter-toggle").attr("aria-expanded", "false");
 	},
 
-	showNotice: function(message) {
+	showNotice: function (message) {
 		var _this = this;
 		$("#app-notice").text(message).addClass("is-visible");
 		window.clearTimeout(this.noticeTimer);
-		this.noticeTimer = window.setTimeout(function() {
+		this.noticeTimer = window.setTimeout(function () {
 			$("#app-notice").removeClass("is-visible");
 		}, Math.min(12000, Math.max(4200, message.length * 80)));
 	}
