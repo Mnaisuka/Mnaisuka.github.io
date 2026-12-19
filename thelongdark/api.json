@@ -16750,7 +16750,7 @@
     "ModUrl": "https://github.com/WillWunderhorn/TranslatedTextures",
     "RepoName": "TranslatedTextures",
     "Dependencies": [],
-    "Version": "1.4.4",
+    "Version": "1.5.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/WillWunderhorn/TranslatedTextures/releases/download/Latest/TranslatedTextures.dll",
@@ -16768,7 +16768,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-08-25",
-    "Updated": "2026-12-09",
+    "Updated": "2026-12-19",
     "Images": [
       "/thelongdark/assets/img/mods/cab943747183cdc8ea106029.png?v=c89f8705d916"
     ],
