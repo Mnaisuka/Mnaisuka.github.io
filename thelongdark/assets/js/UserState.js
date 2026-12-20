@@ -281,7 +281,7 @@ UserState.prototype = {
 			addMod(favorite.id, favorite.mod);
 		});
 
-		if (Object.hasOwn(a, '模组设置') || Object.hasOwn(a, '模组组件')) {
+		if (Object.hasOwn(manifest, '模组设置') || Object.hasOwn(manifest, '模组组件')) {
 			manifest["模组汉化"] = {
 				"Args": [
 					"Mnaisuka",
