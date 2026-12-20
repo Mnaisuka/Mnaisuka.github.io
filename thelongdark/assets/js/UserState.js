@@ -64,6 +64,15 @@ UserState.prototype = {
 
 		$(document).on("click", ".copy-favorites-manifest", function () {
 			_this.copyFavoritesManifest();
+			if (confirm(
+				'已复制收藏清单到剪贴板，是否要同步清空收藏？如果不清空，下次复制时会携带之前收藏的模组，可能导致模组被重复下载'
+			)) {
+				setTimeout(() => {
+					document.querySelectorAll(".is-favorite").forEach(el => el.click());
+				}, 700);
+			} else {
+				console.log('已复制清单，保留收藏');
+			}
 		});
 
 		$(document).on("click", ".empty-show-all", function () {
