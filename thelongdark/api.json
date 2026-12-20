@@ -4177,7 +4177,7 @@
       "ModSettings",
       "ModData"
     ],
-    "Version": "1.0.0",
+    "Version": "2.0.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/Fuar11/DynamicTemperature/releases/latest/download/DynamicTemperature.zip",
@@ -4190,11 +4190,11 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.59",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-01-26",
-    "Updated": "2026-01-26",
+    "Updated": "2026-12-19",
     "Images": [],
     "Status": {
       "working": true,
