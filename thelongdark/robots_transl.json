@@ -752,5 +752,9 @@
     "Radial Scroll & Walk": "径向滚动和行走",
     "Radial Scroll & Walk splits the FOOD, DRINK and FIRST AID radials into pages when a category has more items than fit, so you can flip through them with the mouse wheel and reach every item. It also lets you keep walking with the movement keys while the radial is open, instead of stopping dead every time you open it.": "当“食物”、“饮料”和“急救”类别中的项目过多时，“径向滚动和行走”功能会将这三个类别的径向菜单拆分成多个页面，方便您使用鼠标滚轮快速翻页，找到所有项目。此外，它还允许您在打开径向菜单时继续使用移动键行走，而无需每次打开菜单都停止。",
     "Item Weight Tweaker": "物品重量调整器",
-    "Item Weight Tweaker lets you lighten the items you carry, vanilla and modded alike. Set a weight for whole categories in Mod Settings, or fine-tune any single item from the inventory screen with a pencil and a vertical weight slider.": "物品重量调整器可以减轻你携带物品的重量，无论原版游戏还是模组都适用。你可以在模组设置中为整个物品类别设置重量，也可以在物品栏界面使用铅笔图标和垂直重量滑块来微调单个物品的重量。"
+    "Item Weight Tweaker lets you lighten the items you carry, vanilla and modded alike. Set a weight for whole categories in Mod Settings, or fine-tune any single item from the inventory screen with a pencil and a vertical weight slider.": "物品重量调整器可以减轻你携带物品的重量，无论原版游戏还是模组都适用。你可以在模组设置中为整个物品类别设置重量，也可以在物品栏界面使用铅笔图标和垂直重量滑块来微调单个物品的重量。",
+    "Bedrolls On Ice": "冰上的睡袋",
+    "Bedrolls On Ice lets you put a bedroll down on ice, so you can set one up on a frozen lake or right next to your ice fishing holes. Broken or thin ice and every other vanilla placement rule still apply, and it's still just as cold out on the ice.": "《冰上睡袋》MOD允许你在冰面上铺设睡袋，因此你可以在冰封的湖面上或冰钓点旁边安放睡袋。破冰、薄冰以及其他所有原版游戏的放置规则仍然适用，冰面上依然寒冷刺骨。",
+    "Warm Fishing Holes": "温暖的钓鱼点",
+    "Warm Fishing Holes stops ice fishing holes from freezing over while a fire or other heat source is burning close to them. It's built with tip-ups in mind: set them out by a fire, go do something else, and the holes are still open when you come back.": "暖冰钓洞装置可以防止冰钓洞在附近生火或其他热源时结冰。它的设计充分考虑了冰钓竿：将冰钓竿放在火堆旁，然后去做其他事情，回来时冰钓洞仍然畅通无阻。"
 }
