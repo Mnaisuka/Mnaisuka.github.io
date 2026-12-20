@@ -1524,6 +1524,55 @@
     ]
   },
   {
+    "DisplayName": "海滩拾荒调整",
+    "Name": "BeachcombingAdjustments",
+    "Type": "mod",
+    "Author": "ds5678",
+    "DisplayAuthor": [
+      "ds5678"
+    ],
+    "Description": "允许调整海滩拾荒时可以找到的物品。<br><br><a href='https://www.patreon.com/ds5678' target='_blank'>Patreon</a>",
+    "Aliases": [
+      "Beachcombing Adjustments"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/ds5678/BeachcombingAdjustments",
+    "RepoName": "BeachcombingAdjustments",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.1",
+    "Error": true,
+    "AutoUpdate": true,
+    "Download": "https://github.com/ds5678/BeachcombingAdjustments/releases/download/1.1/BeachcombingAdjustments.dll",
+    "Downloads": [
+      "https://github.com/ds5678/BeachcombingAdjustments/releases/download/1.1/BeachcombingAdjustments.dll"
+    ],
+    "AuthorUrl": null,
+    "SupportUrl": "https://www.patreon.com/ds5678",
+    "Categories": [],
+    "TestedOn": {
+      "tld": "1.97",
+      "ml": "0.4.3.0"
+    },
+    "Released": "",
+    "Updated": "2021-01-20",
+    "Images": [],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "睡袋属性调整",
     "Name": "BedrollTweaker",
     "Type": "mod",
@@ -3110,6 +3159,57 @@
     "Source": "https://raw.githubusercontent.com/Fuar11/ModList/main/fuar_mods.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "交互物件坐标查看器",
+    "Name": "CoordinatesGrabber",
+    "Type": "mod",
+    "Author": "ds5678",
+    "DisplayAuthor": [
+      "ds5678"
+    ],
+    "Description": "实用工具模组，可查看或复制可交互物件的名称、位置、旋转角度和场景信息。<br><br><a href='https://www.patreon.com/ds5678' target='_blank'>Patreon</a>",
+    "Aliases": [
+      "Coordinates Grabber",
+      "Coordinates-Grabber"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/ds5678/Coordinates-Grabber",
+    "RepoName": "CoordinatesGrabber",
+    "Dependencies": [
+      "ModSettings",
+      "KeyboardUtilities"
+    ],
+    "Version": "5.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/ds5678/Coordinates-Grabber/releases/download/5.0.0/Coordinates-Grabber.dll",
+    "Downloads": [
+      "https://github.com/ds5678/Coordinates-Grabber/releases/download/5.0.0/Coordinates-Grabber.dll"
+    ],
+    "AuthorUrl": null,
+    "SupportUrl": "https://www.patreon.com/ds5678",
+    "Categories": [],
+    "TestedOn": {
+      "tld": "2.06",
+      "ml": "0.6.0.0"
+    },
+    "Released": "",
+    "Updated": "2023-03-15",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "WulfMarius",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -7641,12 +7741,12 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.2.2",
+    "Version": "1.2.3",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.2/ItemPicker.dll",
+    "Download": "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.3/ItemPicker.dll",
     "Downloads": [
-      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.2/ItemPicker.dll"
+      "https://github.com/leatherneck6017/TLD-ItemPicker/releases/download/v1.2.3/ItemPicker.dll"
     ],
     "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
     "SupportUrl": null,
@@ -7658,7 +7758,7 @@
       "ml": "0.7.2.0"
     },
     "Released": "2026-12-09",
-    "Updated": "2026-12-16",
+    "Updated": "2026-12-19",
     "Images": [
       "/thelongdark/assets/img/mods/c384a6daf1b9c02bf447abf2.jpg?v=c9ff26a9cd3d"
     ],
@@ -8410,6 +8510,55 @@
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Probie_Danileros_modlist.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "状态恢复自定义",
+    "Name": "MaintainYourself",
+    "Type": "mod",
+    "Author": "Deus",
+    "DisplayAuthor": [
+      "Deus"
+    ],
+    "Description": "提供自定义状态恢复幅度的选项。可以让状态恢复变得更难或更容易，并根据角色需求按比例恢复。",
+    "Aliases": [
+      "Maintain Yourself"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Deus13/MaintainYourself",
+    "RepoName": "MaintainYourself",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "2.1.0",
+    "Error": true,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Deus13/MaintainYourself/releases/download/2.1.0/MaintainYourself.dll",
+    "Downloads": [
+      "https://github.com/Deus13/MaintainYourself/releases/download/2.1.0/MaintainYourself.dll"
+    ],
+    "AuthorUrl": null,
+    "SupportUrl": "https://www.patreon.com/ds5678",
+    "Categories": [],
+    "TestedOn": {
+      "tld": "1.94",
+      "ml": "0.4.3.0"
+    },
+    "Released": "",
+    "Updated": "2021-06-18",
+    "Images": [],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -16322,6 +16471,54 @@
     "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "界面指示器切换",
+    "Name": "ToggleHUD",
+    "Type": "mod",
+    "Author": "ds5678",
+    "DisplayAuthor": [
+      "ds5678"
+    ],
+    "Description": "允许玩家切换气味和时间指示器，而不是让它们在一段时间后自动消失。<br><br><a href='https://www.patreon.com/ds5678' target='_blank'>Patreon</a>",
+    "Aliases": [
+      "Toggle HUD",
+      "Toggle-HUD"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/ds5678/Toggle-HUD",
+    "RepoName": "ToggleHUD",
+    "Dependencies": [],
+    "Version": "3.1.0",
+    "Error": true,
+    "AutoUpdate": false,
+    "Download": "https://github.com/ds5678/Toggle-HUD/releases/download/3.1.0/Toggle-HUD.dll",
+    "Downloads": [
+      "https://github.com/ds5678/Toggle-HUD/releases/download/3.1.0/Toggle-HUD.dll"
+    ],
+    "AuthorUrl": null,
+    "SupportUrl": "https://www.patreon.com/ds5678",
+    "Categories": [],
+    "TestedOn": {
+      "tld": "1.97",
+      "ml": "0.4.3.0"
+    },
+    "Released": "",
+    "Updated": "2021-04-01",
+    "Images": [],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "WulfMarius",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/ds5678.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
