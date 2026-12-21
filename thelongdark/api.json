@@ -5121,7 +5121,7 @@
       "ComplexLogger",
       "ModSettings"
     ],
-    "Version": "0.9.0",
+    "Version": "0.9.4",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/Fuar11/FireOverhaul/releases/latest/",
@@ -5135,11 +5135,11 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-11-10",
-    "Updated": "2026-10-10",
+    "Updated": "2026-12-20",
     "Images": [],
     "Status": {
       "working": true,
