@@ -9205,8 +9205,7 @@
     ],
     "Description": "在模组设置界面加入搜索功能。点击模组选择器旁的搜索按钮（或按 Ctrl+F），输入几个字母并从列表中选择模组，即可直接跳转到该模组的设置页面。",
     "Aliases": [
-      "Mod Settings Search",
-      "ModSettingsSearch-v1.1.0"
+      "Mod Settings Search"
     ],
     "Replaces": [],
     "ModUrl": "https://github.com/leatherneck6017/TLD-ModSettingsSearch",
@@ -9214,12 +9213,12 @@
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.1.0",
+    "Version": "1.1.1",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.0/ModSettingsSearch-v1.1.0.zip",
+    "Download": "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.1/ModSettingsSearch.dll",
     "Downloads": [
-      "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.0/ModSettingsSearch-v1.1.0.zip"
+      "https://github.com/leatherneck6017/TLD-ModSettingsSearch/releases/download/v1.1.1/ModSettingsSearch.dll"
     ],
     "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
     "SupportUrl": null,
@@ -9232,7 +9231,7 @@
       "ml": "0.7.2.0"
     },
     "Released": "2026-11-27",
-    "Updated": "2026-12-08",
+    "Updated": "2026-12-21",
     "Images": [
       "/thelongdark/assets/img/mods/1a090586aadf9128dea5f7a9.jpg?v=456b1644eb3a"
     ],
@@ -16782,6 +16781,58 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/WillWunderhorn/LittleWolfStorm_tld_modlist/main/LittleWolfStorm_tld_modlist.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "Travois 扩展",
+    "Name": "TravoisExpanded",
+    "Type": "mod",
+    "Author": "leatherneck6017",
+    "DisplayAuthor": [
+      "leatherneck6017"
+    ],
+    "Description": "“滑索扩展”让滑索的用途大大增加。在攀爬绳索时，将备用绳索系在掉落的滑索上，即可将其拉上或放下；蹲伏时也可拖拽滑索；还能使用1张干鹿皮、1棵干枫树苗和一把刀或斧头在物品栏中修理滑索。拖拽和放下滑索消耗的体力与攀爬绳索相同，消耗量取决于滑索的重量。",
+    "Aliases": [
+      "Travois Expanded"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/leatherneck6017/TLD-TravoisExpanded",
+    "RepoName": "TravoisExpanded",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "0.9.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/leatherneck6017/TLD-TravoisExpanded/releases/download/v0.9.0/TravoisExpanded.dll",
+    "Downloads": [
+      "https://github.com/leatherneck6017/TLD-TravoisExpanded/releases/download/v0.9.0/TravoisExpanded.dll"
+    ],
+    "AuthorUrl": "https://github.com/leatherneck6017?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-12-21",
+    "Updated": "2026-12-21",
+    "Images": [
+      "/thelongdark/assets/img/mods/ff6f3fb1875244ecba30d6f1.jpg?v=4a75d407f8ad"
+    ],
+    "Status": {
+      "working": true,
+      "beta": true,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
+    "GameVersion": [
+      "tftft"
+    ]
   },
   {
     "DisplayName": "擅闯者难度",
