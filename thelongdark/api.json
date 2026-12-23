@@ -294,7 +294,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2022-04-11",
@@ -414,7 +414,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -1622,7 +1622,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Cass, Phaedrus, The Illusion",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -1835,7 +1835,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -2044,7 +2044,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Deus13",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -2094,7 +2094,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -2578,7 +2578,7 @@
       "issues": "Few issues with the Harvest panel.\nEspecially the time displayed.\nThere's workarounds."
     },
     "PreviousAuthors": "Joshuaac",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -3629,6 +3629,61 @@
     "GameVersion": []
   },
   {
+    "DisplayName": "更深沉的夜色",
+    "Name": "DarkerNights",
+    "Type": "mod",
+    "Author": "Xpazeman",
+    "DisplayAuthor": [
+      "Xpazeman"
+    ],
+    "Description": "让《漫漫长夜》的夜晚更加黑暗，带来新的生存挑战。",
+    "Aliases": [
+      "Darker Nights"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Xpazeman/tld-darker-nights",
+    "RepoName": "DarkerNights",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.3",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Xpazeman/tld-darker-nights/releases/latest/download/DarkerNights.dll",
+    "Downloads": [
+      "https://github.com/Xpazeman/tld-darker-nights/releases/latest/download/DarkerNights.dll"
+    ],
+    "AuthorUrl": "https://github.com/Xpazeman?tab=repositories",
+    "SupportUrl": "https://ko-fi.com/xpazeman",
+    "Categories": [
+      "Gameplay",
+      "Graphics"
+    ],
+    "TestedOn": {
+      "tld": "2.24",
+      "ml": "0.6.1"
+    },
+    "Released": "2020-12-22",
+    "Updated": "2023-01-24",
+    "Images": [
+      "https://tld.xpazeapps.com/images/darker_nights_0.jpg",
+      "https://tld.xpazeapps.com/images/darker_nights_1.jpg"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to work with TLD 2.06",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "DeadAir 复刻版",
     "Name": "DeadAirReborn",
     "Type": "mod",
@@ -3661,7 +3716,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-07-13",
@@ -4499,7 +4554,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-08-01",
@@ -4548,7 +4603,7 @@
       "Utility Mod"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-06-22",
@@ -5363,7 +5418,7 @@
       "issues": "Realistic values for Hydration & Vitamin C are missing. You have to set them yourself before starting a new game."
     },
     "PreviousAuthors": "Cass, ttr, Deus, Phaedrus, The Illusion",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "tftft"
     ]
@@ -5948,7 +6003,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Xpazeman",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -6380,6 +6435,54 @@
     "GameVersion": [
       "vanilla"
     ]
+  },
+  {
+    "DisplayName": "可采伐桦树皮",
+    "Name": "HarvestableBirchBark",
+    "Type": "mod",
+    "Author": "EtherSystem",
+    "DisplayAuthor": [
+      "EtherSystem"
+    ],
+    "Description": "桦树 = 桦树皮，gg wp",
+    "Aliases": [
+      "HarvestableBirchBark"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/EtherSystem/HarvestableBirchBark",
+    "RepoName": "HarvestableBirchBark",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/EtherSystem/HarvestableBirchBark/releases/latest/download/HarvestableBirchBark.dll",
+    "Downloads": [
+      "https://github.com/EtherSystem/HarvestableBirchBark/releases/latest/download/HarvestableBirchBark.dll"
+    ],
+    "AuthorUrl": "https://github.com/EtherSystem",
+    "SupportUrl": "https://ko-fi.com/ethersystem",
+    "Categories": [
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-12-23",
+    "Updated": "2026-12-23",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
+    "GameVersion": []
   },
   {
     "DisplayName": "快捷装备键",
@@ -7001,7 +7104,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -7053,7 +7156,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -7193,7 +7296,7 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-02",
@@ -7257,6 +7360,57 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/ttr/tld-modconfig-repo/master/ttr.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "室内营火",
+    "Name": "IndoorCampfires",
+    "Type": "mod",
+    "Author": "Xpazeman",
+    "DisplayAuthor": [
+      "Xpazeman"
+    ],
+    "Description": "允许在室内生起营火。",
+    "Aliases": [
+      "Indoor Campfires"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Xpazeman/tld-indoor-campfires",
+    "RepoName": "IndoorCampfires",
+    "Dependencies": [],
+    "Version": "2.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Xpazeman/tld-indoor-campfires/releases/latest/download/IndoorCampfires.dll",
+    "Downloads": [
+      "https://github.com/Xpazeman/tld-indoor-campfires/releases/latest/download/IndoorCampfires.dll"
+    ],
+    "AuthorUrl": "https://github.com/Xpazeman?tab=repositories",
+    "SupportUrl": "https://ko-fi.com/xpazeman",
+    "Categories": [
+      "Cheats"
+    ],
+    "TestedOn": {
+      "tld": "2.24",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-01-22",
+    "Images": [
+      "https://tld.xpazeapps.com/images/indoor_campfires_0.jpg"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to work with TLD 2.06",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -7548,7 +7702,7 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.60",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-10-23",
@@ -8035,7 +8189,7 @@
       "issues": ""
     },
     "PreviousAuthors": "Xpazeman",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8490,7 +8644,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-05-14",
@@ -8919,7 +9073,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-01-27",
@@ -9841,7 +9995,9 @@
     "Replaces": [],
     "ModUrl": "https://github.com/EtherSystem/Murmurations",
     "RepoName": "Murmurations",
-    "Dependencies": [],
+    "Dependencies": [
+      "ModSettings"
+    ],
     "Version": "1.0.2",
     "Error": false,
     "AutoUpdate": true,
@@ -9855,7 +10011,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-09-12",
@@ -10668,7 +10824,7 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-01-07",
@@ -10703,7 +10859,7 @@
     "ModUrl": "https://github.com/EtherSystem/PZLoadingScreen",
     "RepoName": "PZLoadingScreen",
     "Dependencies": [],
-    "Version": "1.0.0",
+    "Version": "1.1.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/EtherSystem/PZLoadingScreen/releases/latest/download/PZLoadingScreen.dll",
@@ -10716,11 +10872,11 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-04-23",
-    "Updated": "2026-04-23",
+    "Updated": "2026-12-23",
     "Images": [
       "/thelongdark/assets/img/mods/4a6b49287b898d0ae7679bbc.png?v=bddda920883b"
     ],
@@ -10939,7 +11095,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -11151,7 +11307,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -11936,6 +12092,57 @@
     ]
   },
   {
+    "DisplayName": "随机主菜单天气",
+    "Name": "RandomMainMenu",
+    "Type": "mod",
+    "Author": "Xpazeman",
+    "DisplayAuthor": [
+      "Xpazeman"
+    ],
+    "Description": "随机改变主菜单画面中的时间和天气，每次进入主菜单时都会有所不同。",
+    "Aliases": [
+      "Random Main Menu"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Xpazeman/tld-random-mainmenu",
+    "RepoName": "RandomMainMenu",
+    "Dependencies": [],
+    "Version": "2.2",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Xpazeman/tld-random-mainmenu/releases/latest/download/RandomMainMenu.dll",
+    "Downloads": [
+      "https://github.com/Xpazeman/tld-random-mainmenu/releases/latest/download/RandomMainMenu.dll"
+    ],
+    "AuthorUrl": "https://github.com/Xpazeman?tab=repositories",
+    "SupportUrl": "https://ko-fi.com/xpazeman",
+    "Categories": [
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.24",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-01-22",
+    "Images": [
+      "https://tld.xpazeapps.com/images/random_main_menu_0.jpg"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to work with TLD 2.06",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "随机化流浪者稀有物资",
     "Name": "RandomizeInterloperRareSpawns",
     "Type": "mod",
@@ -12511,7 +12718,7 @@
       "issues": ""
     },
     "PreviousAuthors": "zeobviouslyfakeacc",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -12727,7 +12934,7 @@
       "issues": ""
     },
     "PreviousAuthors": "zeobviouslyfakeacc",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -12761,7 +12968,7 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-03-17",
@@ -14359,7 +14566,7 @@
       "issues": ""
     },
     "PreviousAuthors": "WulfMarius, JoeBuckley",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -14433,7 +14640,9 @@
     "Replaces": [],
     "ModUrl": "https://github.com/EtherSystem/Spirits---Halloween-Special",
     "RepoName": "SpiritsHalloweenSpecial",
-    "Dependencies": [],
+    "Dependencies": [
+      "ModSettings"
+    ],
     "Version": "1.0.0",
     "Error": false,
     "AutoUpdate": true,
@@ -14447,7 +14656,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.59",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-10-31",
@@ -15185,7 +15394,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-06-22",
@@ -15362,7 +15571,7 @@
       "issues": ""
     },
     "PreviousAuthors": "MikeyPdog, ds5678, Thekillergreece",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -15590,7 +15799,7 @@
       "ModSettings",
       "ModData"
     ],
-    "Version": "1.3.12",
+    "Version": "1.4.0",
     "Error": false,
     "AutoUpdate": true,
     "Download": "https://github.com/EtherSystem/TheLongMood/releases/latest/download/TheLongMood.dll",
@@ -15603,18 +15812,18 @@
       "Gameplay"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-02-16",
-    "Updated": "2026-09-16",
+    "Updated": "2026-12-23",
     "Images": [
       "/thelongdark/assets/img/mods/95b4d7509d7802cc763ba810.png?v=dc0fb1d9034a"
     ],
     "Status": {
       "working": true,
       "beta": false,
-      "patchnotes": "Fixed a bug preventing cooking recipes from being fully completed due to afflictions crafting penalities, leaving progress stuck at a lower percentage",
+      "patchnotes": "3 new features : food repetitiveness / depression grey filter / mod master switch",
       "notes": "",
       "issues": ""
     },
@@ -16518,7 +16727,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -16995,7 +17204,7 @@
       "issues": ""
     },
     "PreviousAuthors": "",
-    "Source": "https://gist.githubusercontent.com/RomainDeschampsFR/52fc7fdde03b746ef05cee8b525396fb/raw/ModDefinitionFile.json",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -17329,7 +17538,10 @@
     "Replaces": [],
     "ModUrl": "https://github.com/EtherSystem/WeatherOverhaul",
     "RepoName": "WeatherOverhaul",
-    "Dependencies": [],
+    "Dependencies": [
+      "ModSettings",
+      "ModData"
+    ],
     "Version": "1.0.5",
     "Error": false,
     "AutoUpdate": true,
@@ -17343,7 +17555,7 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-10-01",
@@ -17540,7 +17752,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2026-08-25",
@@ -17706,6 +17918,57 @@
     },
     "PreviousAuthors": "nbakulev ds5678",
     "Source": "https://raw.githubusercontent.com/Thekillergreece/mod_list/main/Thekillergreece.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "可运行的时钟",
+    "Name": "WorkingClocks",
+    "Type": "mod",
+    "Author": "Xpazeman",
+    "DisplayAuthor": [
+      "Xpazeman"
+    ],
+    "Description": "让游戏中的部分时钟开始运转。",
+    "Aliases": [
+      "Working Clocks"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Xpazeman/tld-working-clocks",
+    "RepoName": "WorkingClocks",
+    "Dependencies": [],
+    "Version": "1.2",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Xpazeman/tld-working-clocks/releases/latest/download/WorkingClocks.dll",
+    "Downloads": [
+      "https://github.com/Xpazeman/tld-working-clocks/releases/latest/download/WorkingClocks.dll"
+    ],
+    "AuthorUrl": "https://github.com/Xpazeman?tab=repositories",
+    "SupportUrl": "https://ko-fi.com/xpazeman",
+    "Categories": [
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.24",
+      "ml": "0.6.1"
+    },
+    "Released": "",
+    "Updated": "2023-01-22",
+    "Images": [
+      "https://tld.xpazeapps.com/images/working_clocks_0.jpg"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to work with TLD 2.06",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
     "GameVersion": [
       "vanilla",
       "tftft"
