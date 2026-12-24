@@ -314,59 +314,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "酒精系统扩展",
-    "Name": "AlcoholMod",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "ModComponent 的可选扩展，用于启用酒精机制。未安装时，含酒精的食物会按普通食物处理。",
-    "Aliases": [
-      "AlcoholMod"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/AlcoholMod",
-    "RepoName": "AlcoholMod",
-    "Dependencies": [
-      "ModComponent",
-      "ModData"
-    ],
-    "Version": "3.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/AlcoholMod/releases/download/3.0.1/AlcoholMod.dll",
-    "Downloads": [
-      "https://github.com/No3371/AlcoholMod/releases/download/3.0.1/AlcoholMod.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-12",
-    "Updated": "2026-01-21",
-    "Images": [
-      "/thelongdark/assets/img/mods/409f884607897fa307052e2f.jpg?v=775f91fb622c"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "同时启用所有随机布局",
     "Name": "AllRandomLayoutsAtOnce",
     "Type": "mod",
@@ -1056,62 +1003,6 @@
     "GameVersion": [
       "vanilla"
     ]
-  },
-  {
-    "DisplayName": "极光监测器",
-    "Name": "AuroraMonitor",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "仍在开发中的天气控制模组，计划逐步开放完整天气调节功能。目前可控制极光，并在急救界面显示天气数据。",
-    "Aliases": [
-      "Aurora Monitor"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/AuroraMonitor",
-    "RepoName": "AuroraMonitor",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.3.1",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/AuroraMonitor/releases/latest/download/AuroraMonitor.7z",
-    "Downloads": [
-      "AuroraMonitor.7z",
-      "https://github.com/Arkhorse/AuroraMonitor/releases/latest/download/AuroraMonitor.7z"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Graphics",
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.32",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-08-29",
-    "Updated": "2024-10-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/25432a56dc3137b195757ec7.jpg?v=e60f6ee435df",
-      "/thelongdark/assets/img/mods/695bb75185759a93c125637e.jpg?v=9d73e7714392"
-    ],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "This mod will eventually permit management of all weather",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": []
   },
   {
     "DisplayName": "自动继续生存游戏",
@@ -2150,7 +2041,119 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "野外采集丰收",
+    "Name": "BountifulForaging",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "在野外寻找食物和实用材料。",
+    "Aliases": [
+      "Bountiful Foraging"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Bountiful-Foraging",
+    "RepoName": "BountifulForaging",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "1.2.4",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Bountiful-Foraging/releases/download/v.1.2.4/BountifulForaging.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Bountiful-Foraging/releases/download/v.1.2.4/BountifulForaging.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-15",
+    "Updated": "2026-10-28",
+    "Images": [
+      "/thelongdark/assets/img/mods/b3464017866206f24b00a354.jpg?v=cdf89e47f82a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version. Added Russian localization (partial)",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "野外采集丰收",
+    "Name": "BountifulForaging",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "在野外寻找食物和实用材料。",
+    "Aliases": [
+      "Bountiful Foraging"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Bountiful-Foraging",
+    "RepoName": "BountifulForaging",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "1.2.4",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Bountiful-Foraging/releases/download/v.1.2.4/BountifulForaging.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Bountiful-Foraging/releases/download/v.1.2.4/BountifulForaging.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-15",
+    "Updated": "2026-10-28",
+    "Images": [
+      "/thelongdark/assets/img/mods/b3464017866206f24b00a354.jpg?v=cdf89e47f82a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version. Added Russian localization (partial)",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -2364,7 +2367,117 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "露营工具",
+    "Name": "CampingTools",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "为户外探险准备的实用工具。",
+    "Aliases": [
+      "Camping Tools"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Camping-Tools",
+    "RepoName": "CampingTools",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox",
+      "ExamineActionsAPI"
+    ],
+    "Version": "2.2.3",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Camping-Tools/releases/download/v.2.2.3/CampingTools.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Camping-Tools/releases/download/v.2.2.3/CampingTools.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-04-24",
+    "Updated": "2026-07-20",
+    "Images": [
+      "/thelongdark/assets/img/mods/869c5f2cd571ce23d58db13f.jpg?v=0c553f1f3483"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for latest version of the game.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "露营工具",
+    "Name": "CampingTools",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "为户外探险准备的实用工具。",
+    "Aliases": [
+      "Camping Tools"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Camping-Tools",
+    "RepoName": "CampingTools",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox",
+      "ExamineActionsAPI"
+    ],
+    "Version": "2.2.3",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Camping-Tools/releases/download/v.2.2.3/CampingTools.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Camping-Tools/releases/download/v.2.2.3/CampingTools.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-04-24",
+    "Updated": "2026-07-20",
+    "Images": [
+      "/thelongdark/assets/img/mods/869c5f2cd571ce23d58db13f.jpg?v=0c553f1f3483"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for latest version of the game.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -3062,57 +3175,6 @@
     ]
   },
   {
-    "DisplayName": "详细日志记录",
-    "Name": "ComplexLogger",
-    "Type": "library",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "为游戏加入更详尽的日志记录功能。",
-    "Aliases": [
-      "Complex Logger"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/Complex-Logger",
-    "RepoName": "ComplexLogger",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.0.8",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/Complex-Logger/releases/latest/download/ComplexLogger.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/Complex-Logger/releases/latest/download/ComplexLogger.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Graphics",
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-05-29",
-    "Updated": "2024-12-06",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": []
-  },
-  {
     "DisplayName": "环境影响的状态损耗",
     "Name": "ConditionalConditionLoss",
     "Type": "mod",
@@ -3365,7 +3427,113 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "温暖毯子",
+    "Name": "CozyBlankets",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "在寒冷的冬夜里为你增添暖意。原作者：ds5678。",
+    "Aliases": [
+      "Cozy Blankets"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/CozyBlankets",
+    "RepoName": "CozyBlankets",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.4.4",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/CozyBlankets/releases/download/v.1.4.4/CozyBlankets.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/CozyBlankets/releases/download/v.1.4.4/CozyBlankets.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-21",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/bd5425d16c0aa3806176b07d.jpg?v=016d62c45cfe"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for last version.",
+      "notes": "Unzip the .zip, drop contents in mods folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "温暖毯子",
+    "Name": "CozyBlankets",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "在寒冷的冬夜里为你增添暖意。原作者：ds5678。",
+    "Aliases": [
+      "Cozy Blankets"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/CozyBlankets",
+    "RepoName": "CozyBlankets",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.4.4",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/CozyBlankets/releases/download/v.1.4.4/CozyBlankets.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/CozyBlankets/releases/download/v.1.4.4/CozyBlankets.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-21",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/bd5425d16c0aa3806176b07d.jpg?v=016d62c45cfe"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for last version.",
+      "notes": "Unzip the .zip, drop contents in mods folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -3522,57 +3690,6 @@
     },
     "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/STBlade.json",
-    "GameVersion": [
-      "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "制作界面快捷键",
-    "Name": "CraftingHotkey",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "为制作菜单添加快捷键。",
-    "Aliases": [
-      "CraftingHotkey"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/CraftingHotkey",
-    "RepoName": "CraftingHotkey",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "2.0.0",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/CraftingHotkey/releases/download/1.3.0/CraftingHotkey.dll",
-    "Downloads": [
-      "https://github.com/No3371/CraftingHotkey/releases/download/1.3.0/CraftingHotkey.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.16",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-05-08",
-    "Updated": "2023-05-08",
-    "Images": [],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "Merged into QoL (2.17+)",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -3831,7 +3948,113 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "鹿皮服装",
+    "Name": "DeerClothing",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "新增 3 件原本无法获得的鹿皮服装。",
+    "Aliases": [
+      "Deer Clothing"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/DeerClothing",
+    "RepoName": "DeerClothing",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-12-08",
+    "Updated": "2026-12-08",
+    "Images": [
+      "/thelongdark/assets/img/mods/0a7585067f0df95511a4a40c.png?v=6e675bce9855"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "First release.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "鹿皮服装",
+    "Name": "DeerClothing",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "新增 3 件原本无法获得的鹿皮服装。",
+    "Aliases": [
+      "Deer Clothing"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/DeerClothing",
+    "RepoName": "DeerClothing",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/DeerClothing/releases/download/v1.0.0/DeerClothing.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-12-08",
+    "Updated": "2026-12-08",
+    "Images": [
+      "/thelongdark/assets/img/mods/0a7585067f0df95511a4a40c.png?v=6e675bce9855"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "First release.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -4423,55 +4646,6 @@
     ]
   },
   {
-    "DisplayName": "检查动作 API",
-    "Name": "ExamineActionsAPI",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "用于创建自定义检查动作的模组开发框架。",
-    "Aliases": [
-      "Examine Actions API"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-ExamineActionsAPI",
-    "RepoName": "ExamineActionsAPI",
-    "Dependencies": [],
-    "Version": "2.1.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-ExamineActionsAPI/releases/download/2.1.0/ExamineActionsAPI.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-ExamineActionsAPI/releases/download/2.1.0/ExamineActionsAPI.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay",
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-07-07",
-    "Updated": "2026-11-14",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "扩展 AI 框架",
     "Name": "ExpandedAiFramework",
     "Type": "mod",
@@ -4673,115 +4847,6 @@
     ]
   },
   {
-    "DisplayName": "额外画面设置",
-    "Name": "ExtraGraphicsSettings",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "为游戏画面添加更多可调选项。",
-    "Aliases": [
-      "Extra Graphics Settings"
-    ],
-    "Replaces": [
-      "DisableVignette",
-      "WeaponCrosshair",
-      "EnableStatusBarPercentages",
-      "FreeLookInCars",
-      "DisableChromaticAberration",
-      "EnableStatusBarPercentages",
-      "FreeLookInCars"
-    ],
-    "ModUrl": "https://github.com/Arkhorse/ExtraGraphicsSettings",
-    "RepoName": "ExtraGraphicsSettings",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.1.4",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/ExtraGraphicsSettings/releases/latest/download/ExtraGraphicsSettings.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/ExtraGraphicsSettings/releases/latest/download/ExtraGraphicsSettings.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.24",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-07-15",
-    "Updated": "2023-12-05",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "This mod makes Disable Chromatic Aberration, Enable Status Bar Percentages, Free Look In Cars and Weapon Crosshair obsolete",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "极端降温",
-    "Name": "ExtremeTemperatureDrop",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "调整温度下降的幅度。",
-    "Aliases": [
-      "Extreme Temperature Drop",
-      "ExtremeTempDrop"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/ExtremeTempDrop",
-    "RepoName": "ExtremeTemperatureDrop",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/ExtremeTempDrop/releases/latest/download/ExtremeTempDrop.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/ExtremeTempDrop/releases/latest/download/ExtremeTempDrop.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.17",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-05-27",
-    "Updated": "2023-05-27",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": []
-  },
-  {
     "DisplayName": "快速旅行",
     "Name": "FastTravel",
     "Type": "mod",
@@ -4834,60 +4899,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "加快采集速度",
-    "Name": "FasterHarvesting",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "提供自定义选项，可调整采集物品所需的时间。",
-    "Aliases": [
-      "Faster Harvesting"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/FasterHarvesting",
-    "RepoName": "FasterHarvesting",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.0",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/FasterHarvesting/releases/latest/download/FasterHarvesting.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/FasterHarvesting/releases/latest/download/FasterHarvesting.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.23",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-08-31",
-    "Updated": "2023-10-02",
-    "Images": [
-      "/thelongdark/assets/img/mods/7bf47e44adb23cbdd3ad9c06.jpg?v=41e7afc97d97"
-    ],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -4997,56 +5008,6 @@
     "Source": "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
     "GameVersion": [
       "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "Filigrani 技能",
-    "Name": "FiligranisSkills",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "自定义技能 API。",
-    "Aliases": [
-      "Filigrani's Skills"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-FiligranisSkills",
-    "RepoName": "FiligranisSkills",
-    "Dependencies": [
-      "ModData"
-    ],
-    "Version": "2.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-FiligranisSkills/releases/download/2.0.1/FiligranisSkills.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-FiligranisSkills/releases/download/2.0.1/FiligranisSkills.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-29",
-    "Updated": "2026-10-29",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
       "tftft"
     ]
   },
@@ -5204,7 +5165,117 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678, WulfMarius",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "可再生生火工具包",
+    "Name": "FirePack",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "新增可再生的生火工具。原作者：ds5678 和 WulfMarius。",
+    "Aliases": [
+      "Fire Pack"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Fire-Pack-DLC",
+    "RepoName": "FirePack",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "2.7.2",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Fire-Pack-DLC/releases/download/v.2.7.2/FirePack.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Fire-Pack-DLC/releases/download/v.2.7.2/FirePack.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-19",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/ee6456bcb4a997bf52a07bb8.jpg?v=82f0eb90fbfa"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678, WulfMarius",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "可再生生火工具包",
+    "Name": "FirePack",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "新增可再生的生火工具。原作者：ds5678 和 WulfMarius。",
+    "Aliases": [
+      "Fire Pack"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Fire-Pack-DLC",
+    "RepoName": "FirePack",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "2.7.2",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Fire-Pack-DLC/releases/download/v.2.7.2/FirePack.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Fire-Pack-DLC/releases/download/v.2.7.2/FirePack.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-19",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/ee6456bcb4a997bf52a07bb8.jpg?v=82f0eb90fbfa"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678, WulfMarius",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -5585,7 +5656,117 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "锻炉蓝图 DLC",
+    "Name": "ForgeBlueprintsDLC",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "为锻炉增加更多蓝图。原作者：ds5678。",
+    "Aliases": [
+      "Forge Blueprints DLC",
+      "ForgeBlueprints"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Forge-Blueprints-DLC",
+    "RepoName": "ForgeBlueprintsDLC",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.6.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Forge-Blueprints-DLC/releases/download/V.1.6.0/ForgeBlueprints.modcomponent",
+    "Downloads": [
+      "https://github.com/Jods-Its/Forge-Blueprints-DLC/releases/download/V.1.6.0/ForgeBlueprints.modcomponent"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Quality Of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-15",
+    "Updated": "2023-06-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/525f670009d70322669e0e2a.jpg?v=ad350aef871b"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to post DLC update. New crafting icons.",
+      "notes": "Drop file in mods folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "锻炉蓝图 DLC",
+    "Name": "ForgeBlueprintsDLC",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "为锻炉增加更多蓝图。原作者：ds5678。",
+    "Aliases": [
+      "Forge Blueprints DLC",
+      "ForgeBlueprints"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Forge-Blueprints-DLC",
+    "RepoName": "ForgeBlueprintsDLC",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.6.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Forge-Blueprints-DLC/releases/download/V.1.6.0/ForgeBlueprints.modcomponent",
+    "Downloads": [
+      "https://github.com/Jods-Its/Forge-Blueprints-DLC/releases/download/V.1.6.0/ForgeBlueprints.modcomponent"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Quality Of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-06-15",
+    "Updated": "2023-06-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/525f670009d70322669e0e2a.jpg?v=ad350aef871b"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated to post DLC update. New crafting icons.",
+      "notes": "Drop file in mods folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -5840,66 +6021,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Fuar11/ModList/main/fuar_mods.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "燃料管理器",
-    "Name": "FuelManager",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "提供多项便利功能，帮助管理各种燃料物品，并包含 Better-Fuel-Management 的全部功能。",
-    "Aliases": [
-      "Fuel Manager",
-      "releases"
-    ],
-    "Replaces": [
-      "Better-Fuel-Management"
-    ],
-    "ModUrl": "https://github.com/Arkhorse/FuelManager",
-    "RepoName": "FuelManager",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent",
-      "ComplexLogger",
-      "ExamineActionsAPI"
-    ],
-    "Version": "1.2.31",
-    "Error": true,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Arkhorse/FuelManager/releases",
-    "Downloads": [
-      "https://github.com/Arkhorse/FuelManager/releases"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Gear Items",
-      "Overhaul",
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-12",
-    "Updated": "2026-05-27",
-    "Images": [],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -6584,52 +6705,6 @@
     },
     "PreviousAuthors": "Xpazeman",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "如何阅读",
-    "Name": "HowToRead",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "这个模组专门用来测试不看说明的用户。请不要安装它。如果你读到了这里，说明你通过了测试。",
-    "Aliases": [
-      "How To Read"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/HowToRead",
-    "RepoName": "HowToRead",
-    "Dependencies": [],
-    "Version": "1.0.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/HowToRead/releases/latest/download/HowToRead.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/HowToRead/releases/latest/download/HowToRead.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [],
-    "TestedOn": {
-      "tld": "2.24",
-      "ml": "0.6.1"
-    },
-    "Released": "2023-11-19",
-    "Updated": "2023-11-19",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -7466,7 +7541,117 @@
       "issues": "- No pot textures, throwing errors in console."
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "室内种植",
+    "Name": "IndoorsGreenery",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "打造室内农场，让植物重新生长。",
+    "Aliases": [
+      "Indoors Greenery"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Indoors-Greenery",
+    "RepoName": "IndoorsGreenery",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "3.1.2",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Indoors-Greenery/releases/download/v.3.1.2/IndoorsGreenery.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Indoors-Greenery/releases/download/v.3.1.2/IndoorsGreenery.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-04-30",
+    "Updated": "2026-07-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/a3c89ee7236cd033a4138974.jpg?v=27263cca0a95"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for latest version of the game.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": "- No pot textures, throwing errors in console."
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "室内种植",
+    "Name": "IndoorsGreenery",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "打造室内农场，让植物重新生长。",
+    "Aliases": [
+      "Indoors Greenery"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Jods-Indoors-Greenery",
+    "RepoName": "IndoorsGreenery",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "3.1.2",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Jods-Indoors-Greenery/releases/download/v.3.1.2/IndoorsGreenery.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Jods-Indoors-Greenery/releases/download/v.3.1.2/IndoorsGreenery.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-04-30",
+    "Updated": "2026-07-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/a3c89ee7236cd033a4138974.jpg?v=27263cca0a95"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed for latest version of the game.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": "- No pot textures, throwing errors in console."
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8662,61 +8847,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "地图管理器",
-    "Name": "MapManager",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "显示玩家箭头、将地图中心定位到玩家、揭示地图。<br><br>地图勘测选项：<br>- 调整勘测范围<br>- 调整勘测所需时间<br>- 自动使用宝丽来照片（即使没有携带）<br><br>自动将尸体标记到地图上。",
-    "Aliases": [
-      "Map Manager"
-    ],
-    "Replaces": [
-      "MapTweaks",
-      "MapTweaks"
-    ],
-    "ModUrl": "https://github.com/Arkhorse/MapManager",
-    "RepoName": "MapManager",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.1.7",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/MapManager/releases/latest/download/MapManager.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/MapManager/releases/latest/download/MapManager.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-27",
-    "Updated": "2024-12-18",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "地图图标修复",
     "Name": "MapIconFix",
     "Type": "mod",
@@ -8815,7 +8945,182 @@
       "issues": ""
     },
     "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "Marcy 的弓具维修",
+    "Name": "MarcysBowRepair",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "允许维修所有弓，并可自定义维修成本和地点。",
+    "Aliases": [
+      "Bow Repair",
+      "MarcysBowRepair",
+      "Marcy's Bow Repair",
+      "BowRepair"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Marcys_BowRepair",
+    "RepoName": "MarcysBowRepair",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.2.3",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Jods-Its/Marcys_BowRepair/releases/download/v1.2.3/BowRepair.dll",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcys_BowRepair/releases/download/v1.2.3/BowRepair.dll"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-03-10",
+    "Updated": "2026-11-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/ee4d09b7c0299ae1f0ad91ff.jpg?v=edea7370c4ea"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "Marcy 的弓具维修",
+    "Name": "MarcysBowRepair",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "允许维修所有弓，并可自定义维修成本和地点。",
+    "Aliases": [
+      "Bow Repair",
+      "MarcysBowRepair",
+      "Marcy's Bow Repair",
+      "BowRepair"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Marcys_BowRepair",
+    "RepoName": "MarcysBowRepair",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.2.3",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Jods-Its/Marcys_BowRepair/releases/download/v1.2.3/BowRepair.dll",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcys_BowRepair/releases/download/v1.2.3/BowRepair.dll"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-03-10",
+    "Updated": "2026-11-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/ee4d09b7c0299ae1f0ad91ff.jpg?v=edea7370c4ea"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "Marcy 的松针茶",
+    "Name": "MarcysPineNeedleTea",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "采集松针并泡制富含维生素 C 的茶。所有食材均可按需自定义。",
+    "Aliases": [
+      "PineNeedleTea",
+      "Pine Needle Tea",
+      "MarcysPineNeedleTea",
+      "Marcy's Pine Needle Tea"
+    ],
+    "Replaces": [
+      "PineNeedleTea"
+    ],
+    "ModUrl": "https://github.com/Jods-Its/Marcy-s-PineNeedleTea",
+    "RepoName": "MarcysPineNeedleTea",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "2.0.4",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Jods-Its/Marcy-s-PineNeedleTea/releases/download/v.2.0.4/PineNeedleTea.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcy-s-PineNeedleTea/releases/download/v.2.0.4/PineNeedleTea.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-07-06",
+    "Updated": "2026-11-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/7d0c43f5843b4f3a1dcc3b72.jpg?v=0fd10e7e9c80"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8882,6 +9187,123 @@
     ]
   },
   {
+    "DisplayName": "Marcy 的松针茶",
+    "Name": "MarcysPineNeedleTea",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "采集松针并泡制富含维生素 C 的茶。所有食材均可按需自定义。",
+    "Aliases": [
+      "PineNeedleTea",
+      "Pine Needle Tea",
+      "MarcysPineNeedleTea",
+      "Marcy's Pine Needle Tea"
+    ],
+    "Replaces": [
+      "PineNeedleTea"
+    ],
+    "ModUrl": "https://github.com/Jods-Its/Marcy-s-PineNeedleTea",
+    "RepoName": "MarcysPineNeedleTea",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "2.0.4",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Jods-Its/Marcy-s-PineNeedleTea/releases/download/v.2.0.4/PineNeedleTea.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcy-s-PineNeedleTea/releases/download/v.2.0.4/PineNeedleTea.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-07-06",
+    "Updated": "2026-11-15",
+    "Images": [
+      "/thelongdark/assets/img/mods/7d0c43f5843b4f3a1dcc3b72.jpg?v=0fd10e7e9c80"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "Marcy 的植物采集调整",
+    "Name": "MarcysPlantHarvestTweaker",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "自定义植物采集的各个方面：耗时、所需工具、工具损耗和产量。原作者：Marcy。",
+    "Aliases": [
+      "Marcy's Plant Harvest Tweaker",
+      "PlantHarvestTweaker"
+    ],
+    "Replaces": [
+      "PlantHarvestTweaker"
+    ],
+    "ModUrl": "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker",
+    "RepoName": "MarcysPlantHarvestTweaker",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.7.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker/releases/download/v.1.7.1/PlantHarvestTweaker.dll",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker/releases/download/v.1.7.1/PlantHarvestTweaker.dll"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gameplay",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-10-29",
+    "Updated": "2026-10-29",
+    "Images": [
+      "/thelongdark/assets/img/mods/72e561ed09f68b4d83a6f907.jpg?v=df3c775d6d0e"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version.",
+      "notes": "Drop .dll in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
     "DisplayName": "Marcy 的植物采集调整",
     "Name": "MarcysPlantHarvestTweaker",
     "Type": "mod",
@@ -8933,6 +9355,62 @@
     },
     "PreviousAuthors": "Marcy",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "Marcy 的植物采集调整",
+    "Name": "MarcysPlantHarvestTweaker",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "自定义植物采集的各个方面：耗时、所需工具、工具损耗和产量。原作者：Marcy。",
+    "Aliases": [
+      "Marcy's Plant Harvest Tweaker",
+      "PlantHarvestTweaker"
+    ],
+    "Replaces": [
+      "PlantHarvestTweaker"
+    ],
+    "ModUrl": "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker",
+    "RepoName": "MarcysPlantHarvestTweaker",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.7.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker/releases/download/v.1.7.1/PlantHarvestTweaker.dll",
+    "Downloads": [
+      "https://github.com/Jods-Its/Marcys_PlantHarvestTweaker/releases/download/v.1.7.1/PlantHarvestTweaker.dll"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gameplay",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-10-29",
+    "Updated": "2026-10-29",
+    "Images": [
+      "/thelongdark/assets/img/mods/72e561ed09f68b4d83a6f907.jpg?v=df3c775d6d0e"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Updated for latest version.",
+      "notes": "Drop .dll in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "Marcy",
+    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -9502,59 +9980,119 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "模组作者装备工具箱",
+    "Name": "ModdersGearToolbox",
+    "Type": "mod",
+    "Author": "Jods-Its",
+    "DisplayAuthor": [
+      "Jods-Its"
+    ],
+    "Description": "为其他模组作者提供可在模组中使用的通用材料和工具。完整物品列表请查看 GitHub 仓库。",
+    "Aliases": [
+      "Modders' Gear Toolbox"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Jods-Its/Modders-Gear-Toolbox",
+    "RepoName": "ModdersGearToolbox",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.0.6",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Modders-Gear-Toolbox/releases/download/v.1.0.6/ModdersGearToolbox.zip",
+    "Downloads": [
+      "https://github.com/Jods-Its/Modders-Gear-Toolbox/releases/download/v.1.0.6/ModdersGearToolbox.zip"
+    ],
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
+    "Categories": [
+      "Gear Items",
+      "Utility Mod",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.60",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-07-27",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/375f0f7c73d1cc8d32fc62aa.png?v=595d4aae08fc"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fixed NoBones bug.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
     "GameVersion": [
       "vanilla"
     ]
   },
   {
-    "DisplayName": "Moment",
-    "Name": "Moment",
+    "DisplayName": "模组作者装备工具箱",
+    "Name": "ModdersGearToolbox",
     "Type": "mod",
-    "Author": "BA",
+    "Author": "Jods-Its",
     "DisplayAuthor": [
-      "BA"
+      "Jods-Its"
     ],
-    "Description": "模组开发工具，供模组监测游戏内时间并安排事件。",
+    "Description": "为其他模组作者提供可在模组中使用的通用材料和工具。完整物品列表请查看 GitHub 仓库。",
     "Aliases": [
-      "Moment"
+      "Modders' Gear Toolbox"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-Moment",
-    "RepoName": "Moment",
+    "ModUrl": "https://github.com/Jods-Its/Modders-Gear-Toolbox",
+    "RepoName": "ModdersGearToolbox",
     "Dependencies": [
-      "ModData"
+      "ModSettings",
+      "ModComponent"
     ],
-    "Version": "1.0.8",
+    "Version": "1.0.6",
     "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-Moment/releases/download/1.0.8/Moment.dll",
+    "AutoUpdate": false,
+    "Download": "https://github.com/Jods-Its/Modders-Gear-Toolbox/releases/download/v.1.0.6/ModdersGearToolbox.zip",
     "Downloads": [
-      "https://github.com/No3371/TLD-Moment/releases/download/1.0.8/Moment.dll"
+      "https://github.com/Jods-Its/Modders-Gear-Toolbox/releases/download/v.1.0.6/ModdersGearToolbox.zip"
     ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
+    "AuthorUrl": "https://github.com/Jods-Its",
+    "SupportUrl": "https://ko-fi.com/jodsits",
     "Categories": [
-      "Utility Mod"
+      "Gear Items",
+      "Utility Mod",
+      "Misc"
     ],
     "TestedOn": {
-      "tld": "2.52",
+      "tld": "2.60",
       "ml": "0.7.2"
     },
-    "Released": "2023-05-29",
-    "Updated": "2026-04-06",
-    "Images": [],
+    "Released": "2026-07-27",
+    "Updated": "2026-07-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/375f0f7c73d1cc8d32fc62aa.png?v=595d4aae08fc"
+    ],
     "Status": {
       "working": true,
       "beta": false,
-      "patchnotes": "",
-      "notes": "",
+      "patchnotes": "Fixed NoBones bug.",
+      "notes": "Unzip the .zip, drop contents in mod folder.",
       "issues": ""
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
     "GameVersion": [
-      "tftft"
+      "vanilla"
     ]
   },
   {
@@ -10027,58 +10565,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "肌肉锻炼",
-    "Name": "Muscle",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "饮食充足、经常活动并保证良好睡眠，就能增长肌肉。",
-    "Aliases": [
-      "Muscle"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-Muscle",
-    "RepoName": "Muscle",
-    "Dependencies": [
-      "ModSettings",
-      "ModData",
-      "Moment"
-    ],
-    "Version": "1.0.10",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-Muscle/releases/download/1.0.10/Muscle.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-Muscle/releases/download/1.0.10/Muscle.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.52",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-29",
-    "Updated": "2026-04-06",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
   },
   {
     "DisplayName": "附近灯具开关",
@@ -10590,57 +11076,6 @@
     "Source": "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
     "GameVersion": [
       "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "真实物品物理效果",
-    "Name": "NotSoSillyMod",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "让放置的装备在 10 秒内启用物理效果，以便自然地丢放物品，或利用重力将物品堆叠起来。设计目标是在生存模式中实用易用，但仍有一定风险，请先阅读说明文件了解正确用法。",
-    "Aliases": [
-      "NotSoSilly"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-NotSoSilly",
-    "RepoName": "NotSoSillyMod",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.2.3",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-NotSoSilly/releases/download/1.2.3/NotSoSillyMod.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-NotSoSilly/releases/download/1.2.3/NotSoSillyMod.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
-    },
-    "Released": "2023-05-12",
-    "Updated": "2024-12-25",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
     ]
   },
   {
@@ -11784,56 +12219,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "便利性改进",
-    "Name": "QoL",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "减少界面操作中的繁琐之处，让使用体验更加顺畅。现在大多数时候都可以使用键盘控制游戏。",
-    "Aliases": [
-      "QoL"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-QoL",
-    "RepoName": "QoL",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.7.7",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-QoL/releases/download/1.7.7/QoL.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-QoL/releases/download/1.7.7/QoL.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-05-12",
-    "Updated": "2026-10-29",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "Checking the readme is 100% required to properly use this mod.",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "便利生火",
     "Name": "QoLFirestart",
     "Type": "mod",
@@ -11981,58 +12366,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/ttr/tld-modconfig-repo/master/ttr.json",
-    "GameVersion": [
-      "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "环形菜单工具",
-    "Name": "RadialMenuUtilities",
-    "Type": "library",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "实用工具模组，为其他模组添加创建自定义环形菜单的能力。",
-    "Aliases": [
-      "Radial Menu Utilities"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/RadialMenuUtilities",
-    "RepoName": "RadialMenuUtilities",
-    "Dependencies": [
-      "KeyboardUtilities",
-      "ComplexLogger"
-    ],
-    "Version": "1.1.1",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/RadialMenuUtilities/releases/latest/download/RadialMenuUtilities.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/RadialMenuUtilities/releases/latest/download/RadialMenuUtilities.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.22",
-      "ml": "0.6.1"
-    },
-    "Released": "",
-    "Updated": "2023-10-02",
-    "Images": [],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "ds5678",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -13359,108 +13692,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "存档管理器",
-    "Name": "SaveManager",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "允许在沙盒/生存模式中使用快捷键保存、载入和自动保存游戏；同时提供自动保存功能。",
-    "Aliases": [
-      "Save Manager"
-    ],
-    "Replaces": [
-      "SaveAnywhere",
-      "QuickSave"
-    ],
-    "ModUrl": "https://github.com/Arkhorse/SaveManager",
-    "RepoName": "SaveManager",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.9",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/SaveManager/releases/latest/download/SaveManager.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/SaveManager/releases/latest/download/SaveManager.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-10-20",
-    "Updated": "2025-01-02",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "Currently does not re-add the buttons in the pause menu",
-      "issues": "Does not respect save safety (expect this to change in the next major update)"
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "存档安全提示",
-    "Name": "SaveSafety",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "保存或载入失败时向你发出通知，避免存档损坏。",
-    "Aliases": [
-      "Save Safety"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD_SaveSafety",
-    "RepoName": "SaveSafety",
-    "Dependencies": [],
-    "Version": "1.2.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD_SaveSafety/releases/download/1.2.0/SaveSafety.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD_SaveSafety/releases/download/1.2.0/SaveSafety.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-12-06",
-    "Updated": "2026-01-16",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "鱼类模型尺寸变化",
     "Name": "ScaledFishMod",
     "Type": "mod",
@@ -14141,57 +14372,6 @@
     ]
   },
   {
-    "DisplayName": "技能管理器",
-    "Name": "SkillManager",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "",
-    "Aliases": [
-      "Skill Manager"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/SkillManager",
-    "RepoName": "SkillManager",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/SkillManager/releases/latest/download/SkillManager.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/SkillManager/releases/latest/download/SkillManager.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-10-20",
-    "Updated": "2023-10-20",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "环形菜单加入煎锅",
     "Name": "SkilletInRadial",
     "Type": "mod",
@@ -14674,113 +14854,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "扭伤系统增强",
-    "Name": "Sprainkle",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "全面取代旧版脚踝扭伤模组。分别提供脚踝和手腕扭伤设置，以及一般扭伤相关设置。",
-    "Aliases": [
-      "Sprainkle"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/Sprainkle",
-    "RepoName": "Sprainkle",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/Sprainkle/releases/latest/download/Sprainkle.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/Sprainkle/releases/latest/download/Sprainkle.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-10-03",
-    "Updated": "2023-10-03",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "堆叠管理器",
-    "Name": "StackManager",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "让更多物品可以堆叠。",
-    "Aliases": [
-      "Stack Manager"
-    ],
-    "Replaces": [
-      "Better-Stacking"
-    ],
-    "ModUrl": "https://github.com/Arkhorse/StackManager",
-    "RepoName": "StackManager",
-    "Dependencies": [
-      "ModSettings",
-      "ComplexLogger"
-    ],
-    "Version": "1.0.6",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/StackManager/releases/latest/download/StackManager.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/StackManager/releases/latest/download/StackManager.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
-    },
-    "Released": "2024-06-02",
-    "Updated": "2024-06-02",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
-    "GameVersion": [
-      "vanilla",
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "潜行者辅助药剂",
     "Name": "StalkerAidsAndSupplements",
     "Type": "mod",
@@ -14954,56 +15027,6 @@
     "Source": "https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
     "GameVersion": [
       "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "储物难题",
-    "Name": "StorageProblem",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "将容器管理变成一场小游戏。",
-    "Aliases": [
-      "Storage Problem"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-StorageProblem",
-    "RepoName": "StorageProblem",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.0.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-StorageProblem/releases/download/1.0.0/StorageProblem.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-StorageProblem/releases/download/1.0.0/StorageProblem.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
-    },
-    "Released": "2024-12-27",
-    "Updated": "2024-12-27",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": null,
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
     ]
   },
   {
@@ -15308,58 +15331,6 @@
     "Source": "https://raw.githubusercontent.com/Fuar11/ModList/main/fuar_mods.json",
     "GameVersion": [
       "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "幸存者的遗产",
-    "Name": "SurvivorsLegacy",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "实现一种精简的多人互动：让其他玩家能够找到你的尸体（大致如此）。",
-    "Aliases": [
-      "Survivor's Legacy"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-SurvivorsLegacy",
-    "RepoName": "SurvivorsLegacy",
-    "Dependencies": [
-      "ModData"
-    ],
-    "Version": "1.1.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-SurvivorsLegacy/releases/download/1.1.0/SurvivorsLegacy.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-SurvivorsLegacy/releases/download/1.1.0/SurvivorsLegacy.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
-    },
-    "Released": "2023-05-12",
-    "Updated": "2024-12-25",
-    "Images": [
-      "/thelongdark/assets/img/mods/cddddc9a479ea0fb3033f784.png?v=5b5173646133"
-    ],
-    "Status": {
-      "working": true,
-      "beta": true,
-      "patchnotes": "",
-      "notes": "It won't be easy to find one if not many people playing with this.",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
     ]
   },
   {
@@ -15830,56 +15801,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "待办事项",
-    "Name": "ThingsToDo",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "EAAPI 的演示模组，提供一些实用操作。",
-    "Aliases": [
-      "Things To Do"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-ExamineActionsAPI",
-    "RepoName": "ThingsToDo",
-    "Dependencies": [
-      "ExamineActionsAPI"
-    ],
-    "Version": "1.1.4",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-ExamineActionsAPI/releases/download/2.1.0/ThingsToDo.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-ExamineActionsAPI/releases/download/2.1.0/ThingsToDo.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-07-07",
-    "Updated": "2026-11-14",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
   },
   {
     "DisplayName": "时间流速快捷键",
@@ -16993,56 +16914,6 @@
     ]
   },
   {
-    "DisplayName": "知识只读一次",
-    "Name": "UniqueKnowledge",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "每本书只能阅读一次。",
-    "Aliases": [
-      "Unique Knowledge"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-UniqueKnowledge",
-    "RepoName": "UniqueKnowledge",
-    "Dependencies": [
-      "ModData"
-    ],
-    "Version": "1.0.3",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-UniqueKnowledge/releases/download/1.0.3/UniqueKnowledge.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-UniqueKnowledge/releases/download/1.0.3/UniqueKnowledge.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.51",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-06-29",
-    "Updated": "2026-01-19",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "《漫漫长夜》Unity Explorer",
     "Name": "UnityExplorerTLD",
     "Type": "mod",
@@ -17205,58 +17076,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/master/Romains_Community_Managed_Modlist.json",
-    "GameVersion": [
-      "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "维生素 C 追踪器",
-    "Name": "VitaminCTracker",
-    "Type": "mod",
-    "Author": "The Illusion",
-    "DisplayAuthor": [
-      "The Illusion"
-    ],
-    "Description": "终于可以知道自己摄入了多少维生素 C！不必再对自己的营养状况一无所知。",
-    "Aliases": [
-      "Vitamin C Tracker"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Arkhorse/VitaminCTracker",
-    "RepoName": "VitaminCTracker",
-    "Dependencies": [
-      "ComplexLogger",
-      "ModSettings"
-    ],
-    "Version": "1.1.1",
-    "Error": true,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Arkhorse/VitaminCTracker/releases/latest/download/VitaminCTracker.dll",
-    "Downloads": [
-      "https://github.com/Arkhorse/VitaminCTracker/releases/latest/download/VitaminCTracker.dll"
-    ],
-    "AuthorUrl": "https://github.com/Arkhorse",
-    "SupportUrl": "https://paypal.me/Arkhorse",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.35",
-      "ml": "0.6.6"
-    },
-    "Released": "2024-12-13",
-    "Updated": "2024-12-14",
-    "Images": [],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": "Need to rebuild UI"
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -17672,56 +17491,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/moosemeat817/ModListJson/refs/heads/main/moosemeat_tld_mods.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "野生动物行为调整",
-    "Name": "WildlifeTuning",
-    "Type": "mod",
-    "Author": "BA",
-    "DisplayAuthor": [
-      "BA"
-    ],
-    "Description": "随机调整动物行为配置。",
-    "Aliases": [
-      "Wildlife Tuning"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/No3371/TLD-WildlifeTuning",
-    "RepoName": "WildlifeTuning",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.1.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/No3371/TLD-WildlifeTuning/releases/download/1.1.0/WildlifeTuning.dll",
-    "Downloads": [
-      "https://github.com/No3371/TLD-WildlifeTuning/releases/download/1.1.0/WildlifeTuning.dll"
-    ],
-    "AuthorUrl": "https://github.com/No3371",
-    "SupportUrl": "https://paypal.me/badevstudio",
-    "Categories": [
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
-    },
-    "Released": "2024-12-27",
-    "Updated": "2024-12-27",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": null,
-    "Source": "https://raw.githubusercontent.com/No3371/TLD-Mods/main/modlist.json",
-    "GameVersion": [
-      "tftft"
-    ]
   },
   {
     "DisplayName": "风速移动惩罚修复",
