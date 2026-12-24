@@ -63,19 +63,20 @@ UserState.prototype = {
 		});
 
 		$(document).on("click", ".copy-favorites-manifest", function () {
-			_this.copyFavoritesManifest();
-			setTimeout(() => { // 些许增加延迟,避免过快弹窗
-				if (confirm(
-					'已复制清单，是否要清空收藏？'
-				)) {
-					setTimeout(() => {
-						document.querySelectorAll(".is-favorite").forEach(el => el.click());
-					}, 700);
-				} else {
-					console.log('已复制清单，保留收藏');
-				}
-			}, 500);
-
+			_this.copyFavoritesManifest().then(() => {
+				console.log("copyFavoritesManifest - ok");
+				setTimeout(() => { // 些许增加延迟,避免过快弹窗
+					if (confirm(
+						'已复制清单，是否要清空收藏？'
+					)) {
+						setTimeout(() => {
+							document.querySelectorAll(".is-favorite").forEach(el => el.click());
+						}, 700);
+					} else {
+						console.log('已复制清单，保留收藏');
+					}
+				}, 500);
+			});
 		});
 
 		$(document).on("click", ".empty-show-all", function () {
@@ -314,10 +315,27 @@ UserState.prototype = {
 			feedback.push("无法解析 GitHub 地址：" + unavailableMods.join("、"));
 		}
 
-		this.copyTextToClipboard(
-			JSON.stringify(manifest, null, 4),
-			feedback.length ? "清单已复制，但" + feedback.join("；") : "已复制收藏模组清单（包括前置模组）。"
-		);
+		return new Promise((resolve) => {
+			$.getJSON("/thelongdark/fix.json", function (fixMods) {
+				try {
+					console.log(fixMods);
+					for (const key in manifest) {
+						if (Object.hasOwn(fixMods, key)) {
+							manifest[key]["Args"].push(fixMods[key]["tag"]);
+							console.log("追加标签", key, fixMods[key]["tag"]);
+						}
+					}
+
+					_this.copyTextToClipboard(
+						JSON.stringify(manifest, null, 4),
+						feedback.length ? "清单已复制，但" + feedback.join("；") : "已复制收藏模组清单（包括前置模组）。"
+					);
+					resolve(manifest)
+				} finally {
+					resolve(false)
+				}
+			})
+		})
 	},
 
 	getGitHubRepoArgs: function (downloadURL) {
