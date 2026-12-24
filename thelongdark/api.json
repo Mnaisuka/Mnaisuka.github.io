@@ -400,8 +400,8 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.55",
-      "ml": "v0.7.2"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2025-01-18",
     "Updated": "2025-06-01",
@@ -1585,17 +1585,17 @@
       "Bedroll Tweaker"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/BedrollTweaker/",
+    "ModUrl": "https://github.com/leatherneck6017/BedrollTweaker",
     "RepoName": "BedrollTweaker",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "2.1.2",
+    "Version": "2.1.3",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/BedrollTweaker/releases/download/2.1.2/BedrollTweaker.dll",
+    "Download": "https://github.com/leatherneck6017/BedrollTweaker/releases/download/v2.1.3/BedrollTweaker.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/BedrollTweaker/releases/download/2.1.2/BedrollTweaker.dll"
+      "https://github.com/leatherneck6017/BedrollTweaker/releases/download/v2.1.3/BedrollTweaker.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -1606,11 +1606,11 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-02-24",
-    "Updated": "2026-02-09",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/bf81c8a7-6333-4562-b605-22b476b4d5dd&s=600"
     ],
@@ -1821,7 +1821,7 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-04-05",
@@ -2028,7 +2028,7 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2023-11-07",
@@ -2062,17 +2062,17 @@
       "Blueprint Cleaner"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/BlueprintCleaner",
+    "ModUrl": "https://github.com/leatherneck6017/BlueprintCleaner",
     "RepoName": "BlueprintCleaner",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.1.1",
+    "Version": "1.1.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/BlueprintCleaner/releases/download/1.1.1/BlueprintCleaner.dll",
+    "Download": "https://github.com/leatherneck6017/BlueprintCleaner/releases/download/v1.1.2/BlueprintCleaner.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/BlueprintCleaner/releases/download/1.1.1/BlueprintCleaner.dll"
+      "https://github.com/leatherneck6017/BlueprintCleaner/releases/download/v1.1.2/BlueprintCleaner.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -2080,11 +2080,11 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-02-06",
-    "Updated": "2026-02-07",
+    "Updated": "2026-12-23",
     "Images": [],
     "Status": {
       "working": true,
@@ -2562,8 +2562,8 @@
       "Cheats"
     ],
     "TestedOn": {
-      "tld": "2.39",
-      "ml": "0.6.6"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2023-11-05",
     "Updated": "2025-01-21",
@@ -5383,17 +5383,17 @@
       "Food Tweaker"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/FoodTweaker",
+    "ModUrl": "https://github.com/leatherneck6017/FoodTweaker",
     "RepoName": "FoodTweaker",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "2.1.1",
+    "Version": "2.2.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/FoodTweaker/releases/download/2.1.1/FoodTweaker.dll",
+    "Download": "https://github.com/leatherneck6017/FoodTweaker/releases/download/v2.2.2/FoodTweaker.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/FoodTweaker/releases/download/2.1.1/FoodTweaker.dll"
+      "https://github.com/leatherneck6017/FoodTweaker/releases/download/v2.2.2/FoodTweaker.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -5402,11 +5402,11 @@
       "Food"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-02-20",
-    "Updated": "2026-02-09",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/41e52fea-94c6-4017-a6d7-19e94bbfbc2b&s=600"
     ],
@@ -5989,7 +5989,7 @@
       "Cheats"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-03-26",
@@ -7088,7 +7088,7 @@
       "Gear Items"
     ],
     "TestedOn": {
-      "tld": "2.55",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-04-01",
@@ -7140,7 +7140,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-02-18",
@@ -8173,7 +8173,7 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-04-01",
@@ -11079,7 +11079,7 @@
       "Cheats"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-03-17",
@@ -11271,17 +11271,17 @@
       "Pick Water From Fishing Holes"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/",
+    "ModUrl": "https://github.com/leatherneck6017/PickWaterFromFishingHoles",
     "RepoName": "PickWaterFromFishingHoles",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.2.1",
+    "Version": "1.2.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/releases/download/1.2.1/PickWaterFromFishingHoles.dll",
+    "Download": "https://github.com/leatherneck6017/PickWaterFromFishingHoles/releases/download/v1.2.2/PickWaterFromFishingHoles.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/PickWaterFromFishingHoles/releases/download/1.2.1/PickWaterFromFishingHoles.dll"
+      "https://github.com/leatherneck6017/PickWaterFromFishingHoles/releases/download/v1.2.2/PickWaterFromFishingHoles.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -11291,11 +11291,11 @@
       "Cheats"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-03-17",
-    "Updated": "2026-02-09",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/27a10b0a-14d9-4bc0-beaf-57934fa5c87d&s=600"
     ],
@@ -12704,8 +12704,8 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.51",
-      "ml": "v0.7.2"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2025-01-22",
     "Updated": "2026-01-25",
@@ -12900,17 +12900,17 @@
       "ShorterReadingIntervals",
       "ShorterReadingIntervalsLegacy"
     ],
-    "ModUrl": "https://github.com/RomainDeschampsFR/ResearchBookTweaker",
+    "ModUrl": "https://github.com/leatherneck6017/ResearchBookTweaker",
     "RepoName": "ResearchBookTweaker",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.1.1",
+    "Version": "1.1.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/ResearchBookTweaker/releases/download/1.1.1/ResearchBookTweaker.dll",
+    "Download": "https://github.com/leatherneck6017/ResearchBookTweaker/releases/download/v1.1.2/ResearchBookTweaker.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/ResearchBookTweaker/releases/download/1.1.1/ResearchBookTweaker.dll"
+      "https://github.com/leatherneck6017/ResearchBookTweaker/releases/download/v1.1.2/ResearchBookTweaker.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -12918,11 +12918,11 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2023-11-08",
-    "Updated": "2026-01-25",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/283618634-c5d11e63-ee00-4850-bdff-d767781a65c5.png&s=600"
     ],
@@ -14550,8 +14550,8 @@
       "Overhaul"
     ],
     "TestedOn": {
-      "tld": "2.40",
-      "ml": "0.6.6"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2023-12-17",
     "Updated": "2025-02-08",
@@ -15534,18 +15534,18 @@
       "Target Practice & Master Hunter"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter",
+    "ModUrl": "https://github.com/leatherneck6017/TargetPracticeAndMasterHunter",
     "RepoName": "TargetPracticeAndMasterHunter",
     "Dependencies": [
       "ModSettings",
       "ModData"
     ],
-    "Version": "2.2.0",
+    "Version": "2.2.1",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter/releases/download/2.2.0/TargetPracticeAndMasterHunter.dll",
+    "Download": "https://github.com/leatherneck6017/TargetPracticeAndMasterHunter/releases/download/v2.2.1/TargetPracticeAndMasterHunter.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/TargetPracticeAndMasterHunter/releases/download/2.2.0/TargetPracticeAndMasterHunter.dll"
+      "https://github.com/leatherneck6017/TargetPracticeAndMasterHunter/releases/download/v2.2.1/TargetPracticeAndMasterHunter.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -15555,11 +15555,11 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.23",
-      "ml": "0.6.1"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2023-11-05",
-    "Updated": "2023-11-05",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://user-images.githubusercontent.com/38351288/281917179-a6c539e3-a369-4b4f-af2c-b7ca403ba5b5.jpg&s=600"
     ],
@@ -16691,17 +16691,17 @@
       "Torch Tweaker"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/RomainDeschampsFR/TorchTweaker/",
+    "ModUrl": "https://github.com/leatherneck6017/TorchTweaker",
     "RepoName": "TorchTweaker",
     "Dependencies": [
       "ModSettings"
     ],
-    "Version": "1.1.1",
+    "Version": "1.1.2",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/RomainDeschampsFR/TorchTweaker/releases/download/1.1.1/TorchTweaker.dll",
+    "Download": "https://github.com/leatherneck6017/TorchTweaker/releases/download/v1.1.2/TorchTweaker.dll",
     "Downloads": [
-      "https://github.com/RomainDeschampsFR/TorchTweaker/releases/download/1.1.1/TorchTweaker.dll"
+      "https://github.com/leatherneck6017/TorchTweaker/releases/download/v1.1.2/TorchTweaker.dll"
     ],
     "AuthorUrl": "https://github.com/RomainDeschampsFR?tab=repositories",
     "SupportUrl": null,
@@ -16711,11 +16711,11 @@
       "Misc"
     ],
     "TestedOn": {
-      "tld": "2.51",
+      "tld": "2.61",
       "ml": "0.7.2"
     },
     "Released": "2025-03-27",
-    "Updated": "2026-02-07",
+    "Updated": "2026-12-23",
     "Images": [
       "https://tldmods.com/thumb.php?u=https://github.com/user-attachments/assets/8389ed38-79eb-459c-b4fa-a2f3243d417c&s=600"
     ],
@@ -17188,8 +17188,8 @@
       "Quality of Life"
     ],
     "TestedOn": {
-      "tld": "2.23",
-      "ml": "0.6.1"
+      "tld": "2.61",
+      "ml": "0.7.2"
     },
     "Released": "2023-11-09",
     "Updated": "2023-11-09",
