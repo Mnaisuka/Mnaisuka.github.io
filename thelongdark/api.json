@@ -1314,61 +1314,6 @@
     "GameVersion": []
   },
   {
-    "DisplayName": "秋日暖意",
-    "Name": "AutumnComforts",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "新增 4 种烹饪食谱和一种新食材——南瓜，并重新加入部分“4 Days of Night”（4DON）活动物品。",
-    "Aliases": [
-      "AutumnComforts",
-      "v1.0"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/AutumnComforts",
-    "RepoName": "AutumnComforts",
-    "Dependencies": [
-      "ModComponent"
-    ],
-    "Version": "1.0.3",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.3",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.3"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Gameplay",
-      "Gear Items",
-      "Food"
-    ],
-    "TestedOn": {
-      "tld": "2.59",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-10-27",
-    "Updated": "2026-11-13",
-    "Images": [
-      "/thelongdark/assets/img/mods/476dcea03e1b82ec0c39e90c.jpg?v=75e65f9232e1"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/AutumnComforts",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "后台加载",
     "Name": "BackgroundLoading",
     "Type": "mod",
@@ -2794,61 +2739,6 @@
     "Source": "https://raw.githubusercontent.com/Ezinw/ModListTLD/refs/heads/main/ModListTLD.json",
     "GameVersion": [
       "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "自选开局状态",
-    "Name": "ChooseStartingCondition",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "允许在新游戏开始时设置角色状态，包括疲劳、饥饿、口渴、体温、伤势和疾病。",
-    "Aliases": [
-      "ChooseStartingCondition",
-      "ChooseStartingConditions"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions",
-    "RepoName": "ChooseStartingCondition",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "2.1.1",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions/releases/download/v2.1.1/ChooseStartingConditions.dll",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/ChooseStartingConditions/releases/download/v2.1.1/ChooseStartingConditions.dll"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Gameplay",
-      "Cheats",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-07-24",
-    "Updated": "2025-09-20",
-    "Images": [
-      "/thelongdark/assets/img/mods/73c98a6792447efaa82fdd27.jpg?v=03efeb7811b6"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions",
-      "issues": ""
-    },
-    "PreviousAuthors": "Cass, Phaedrus",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
       "tftft"
     ]
   },
@@ -5477,65 +5367,6 @@
     ]
   },
   {
-    "DisplayName": "采集者的乐趣",
-    "Name": "ForagersDelight",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "为所有衣物增加少量（可自定义）的负重加成。",
-    "Aliases": [
-      "ForagersDelight",
-      "v1.3"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/Forager-s-Delight",
-    "RepoName": "ForagersDelight",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.3.1",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.3.1",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.3.1"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Clothing",
-      "Overhaul",
-      "Utility Mod",
-      "Cheats",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-10-05",
-    "Updated": "2026-08-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/feb306dfdf5dc633eb4e8956.jpg?v=8ffcc2a3d93a"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/Forager-s-Delight",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "锻炉蓝图 DLC",
     "Name": "ForgeBlueprintsDLC",
     "Type": "mod",
@@ -6268,62 +6099,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "界面显示调整",
-    "Name": "HUDTweaks",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom",
-      "Digitalzombie"
-    ],
-    "Description": "启用或禁用部分界面元素，让游戏体验更具沉浸感。",
-    "Aliases": [
-      "HUDTweaks",
-      "releases"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/HUDTweaks",
-    "RepoName": "HUDTweaks",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "2.0.1",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/HUDTweaks/releases",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/HUDTweaks/releases"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Graphics",
-      "Utility Mod",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-01-02",
-    "Updated": "2026-07-09",
-    "Images": [],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/HUDImprovements",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8242,66 +8017,6 @@
     ]
   },
   {
-    "DisplayName": "皮革工艺",
-    "Name": "Leatherworks",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "新增从兽皮再生皮革的方法，并允许制作部分皮革服装；还加入可用于制作面粉、食物和绳索等物品的树皮。",
-    "Aliases": [
-      "Leatherworks",
-      "v1.4"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/Leatherworks",
-    "RepoName": "Leatherworks",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent",
-      "Modders' Gear Toolbox"
-    ],
-    "Version": "1.4.1",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/Leatherworks/releases/tag/v1.4.1",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/Leatherworks/releases/tag/v1.4.1"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Gear Items",
-      "Clothing",
-      "Food",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.59",
-      "ml": "0.7.2"
-    },
-    "Released": "2023-11-28",
-    "Updated": "2026-11-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/1104f9f406d779d9af40e047.jpg?v=2103d8705490"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "TonisGaming",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "Lithar 山脊",
     "Name": "LitharsRidge",
     "Type": "mod",
@@ -9867,63 +9582,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "更多木材种类",
-    "Name": "MoreWood",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "新增两种木材：桦木，类似雪松木，刷新于桦树林；橡木，类似冷杉木，可在橡树附近找到，也会随机刷新在森林中。",
-    "Aliases": [
-      "MoreWood",
-      "v2.3"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/MoreWood",
-    "RepoName": "MoreWood",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent"
-    ],
-    "Version": "2.3.0",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/MoreWood/releases/tag/v2.3.0",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/MoreWood/releases/tag/v2.3.0"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Gear Items",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-10-04",
-    "Updated": "2026-01-04",
-    "Images": [
-      "/thelongdark/assets/img/mods/a4c0748372df0e08867650dc.jpg?v=5b6aa7bbe433"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/MoreWood",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
   },
   {
     "DisplayName": "动态追踪地图",
@@ -12619,63 +12277,6 @@
     ]
   },
   {
-    "DisplayName": "静默末日遗物",
-    "Name": "RelicsOfTheQuietApocalypse",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "恢复《漫漫长夜》早期版本中的 GearItem 贴图。（可通过 ModSettings 自定义。）",
-    "Aliases": [
-      "RelicsOfTheQuietApocalypse",
-      "v0.2"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse",
-    "RepoName": "RelicsOfTheQuietApocalypse",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "0.2.0",
-    "Error": true,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse/releases/tag/v0.2.0",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse/releases/tag/v0.2.0"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Graphics",
-      "Overhaul",
-      "Utility Mod",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-07-24",
-    "Updated": "2026-02-28",
-    "Images": [
-      "/thelongdark/assets/img/mods/3d6d84d27b9335eec7b95117.jpg?v=ee0be131a905"
-    ],
-    "Status": {
-      "working": false,
-      "beta": true,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "记住拆解选项",
     "Name": "RememberBreakDownItem",
     "Type": "mod",
@@ -12773,63 +12374,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "修理工具也能修理",
-    "Name": "RepairableRepairables",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "允许修理三种用于修理、制作和打磨的基础工具：步枪清洁套件、缝纫包和磨刀石。",
-    "Aliases": [
-      "RepairableRepairables",
-      "v1.1"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/Repairable-Repairables",
-    "RepoName": "RepairableRepairables",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.1.3",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/Repairable-Repairables/releases/tag/v1.1.3",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/Repairable-Repairables/releases/tag/v1.1.3"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Gear Items",
-      "Overhaul",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2025-05-31",
-    "Updated": "2026-06-25",
-    "Images": [
-      "/thelongdark/assets/img/mods/f614ea6afc1d6e87c563a10b.jpg?v=21cbc8874d07"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/Repairable-Repairables",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -14192,59 +13736,6 @@
     ]
   },
   {
-    "DisplayName": "环形菜单加入煎锅",
-    "Name": "SkilletInRadial",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "顾名思义：将煎锅加入环形菜单。",
-    "Aliases": [
-      "SkilletInRadial"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/SkilletInRadial",
-    "RepoName": "SkilletInRadial",
-    "Dependencies": [],
-    "Version": "1.1.1",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/SkilletInRadial/releases/download/v1.1.1/SkilletInRadial.dll",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/SkilletInRadial/releases/download/v1.1.1/SkilletInRadial.dll"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Utility Mod",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-01-31",
-    "Updated": "2026-10-29",
-    "Images": [
-      "/thelongdark/assets/img/mods/b4faaa061bea234e905e824f.jpg?v=0832008420f7"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/SkilletInRadial?tab=readme-ov-file",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "tftft"
-    ]
-  },
-  {
     "DisplayName": "跳过开场动画增强版",
     "Name": "SkipIntroRedux",
     "Type": "mod",
@@ -14777,71 +14268,6 @@
     "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla",
-      "tftft"
-    ]
-  },
-  {
-    "DisplayName": "潜行者辅助药剂",
-    "Name": "StalkerAidsAndSupplements",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "扩展急救系统，灵感来自《潜行者》系列。兼容 Improved Afflictions。更多信息请查看 GitHub Wiki。",
-    "Aliases": [
-      "StalkerAidsAndSupplements",
-      "v4.1"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements",
-    "RepoName": "StalkerAidsAndSupplements",
-    "Dependencies": [
-      "ModSettings",
-      "ModComponent",
-      "ModData",
-      "AlcoholMod",
-      "Moment",
-      "AfflictionComponent",
-      "ExpandedTradingFramework"
-    ],
-    "Version": "4.1.2",
-    "Error": true,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.1.2",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.1.2"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay",
-      "Gear Items",
-      "Food",
-      "Overhaul",
-      "Cheats",
-      "Misc"
-    ],
-    "TestedOn": {
-      "tld": "2.58",
-      "ml": "0.7.2"
-    },
-    "Released": "2024-08-01",
-    "Updated": "2026-08-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/db23dd549cd6b96f7b85d74a.jpg?v=02b84c82b3ff"
-    ],
-    "Status": {
-      "working": false,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
       "tftft"
     ]
   },
@@ -15410,63 +14836,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "甜味改造",
-    "Name": "SweetTreats",
-    "Type": "mod",
-    "Author": "Sm4rtBoyTom",
-    "DisplayAuthor": [
-      "Sm4rtBoyTom"
-    ],
-    "Description": "为大多数饮料和食物加入甜味机制。",
-    "Aliases": [
-      "SweetTreats",
-      "v1.0"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Sm4rtBoyTom/SweetTreats",
-    "RepoName": "SweetTreats",
-    "Dependencies": [
-      "ModComponent",
-      "ModSettings",
-      "ExpandedTradingFramework"
-    ],
-    "Version": "1.0.0",
-    "Error": false,
-    "AutoUpdate": false,
-    "Download": "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.0",
-    "Downloads": [
-      "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.0"
-    ],
-    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
-    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
-    "Categories": [
-      "Gameplay",
-      "Gear Items",
-      "Food"
-    ],
-    "TestedOn": {
-      "tld": "2.59",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-11-14",
-    "Updated": "2026-11-14",
-    "Images": [
-      "/thelongdark/assets/img/mods/415cee2be28a2f681eceade9.jpg?v=d4e82cf51baf"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "",
-      "notes": "https://github.com/Sm4rtBoyTom/SweetTreats",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
-    "GameVersion": [
-      "tftft"
-    ]
   },
   {
     "DisplayName": "狼皮围巾",
