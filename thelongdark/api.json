@@ -1212,60 +1212,6 @@
     ]
   },
   {
-    "DisplayName": "探索时自动绘制地图",
-    "Name": "AutoFillMaponExplore",
-    "Type": "mod",
-    "Author": "Pathoschild",
-    "DisplayAuthor": [
-      "Pathoschild"
-    ],
-    "Description": "<p>探索时自动绘制周围地图，绘制范围可自行设置。与 Map Manager 完全兼容。</p><p>详细信息请参阅<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/AutoFillMapOnExplore#readme\">项目说明</a>。</p>",
-    "Aliases": [
-      "Auto-Fill Map on Explore"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/AutoFillMapOnExplore#readme",
-    "RepoName": "AutoFillMaponExplore",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.1.0",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Pathoschild/TheLongDarkMods/releases/download/auto-fill-map-on-explore%2F1.1.0/AutoFillMapOnExplore.dll",
-    "Downloads": [
-      "https://github.com/Pathoschild/TheLongDarkMods/releases/download/auto-fill-map-on-explore%2F1.1.0/AutoFillMapOnExplore.dll"
-    ],
-    "AuthorUrl": "https://github.com/Pathoschild",
-    "SupportUrl": "https://www.patreon.com/Pathoschild",
-    "Categories": [
-      "Quality of Life",
-      "Gameplay"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-04-19",
-    "Updated": "2026-11-08",
-    "Images": [
-      "/thelongdark/assets/img/mods/38a716129bfe2f8a554ce99b.png?v=56f16e7e4942",
-      "/thelongdark/assets/img/mods/aca86fc0fe9a9a90f183d023.png?v=84dd24d21881"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "Updated for The Long Dark 2.60+ (including Iron Road DLC). Added options to show your position on the map and center on your position (enabled by default). Added default values to the mod settings UI descriptions.",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
     "DisplayName": "火把熄灭后自动点燃",
     "Name": "AutoTorchLight",
     "Type": "mod",
@@ -4780,63 +4726,6 @@
     "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "快速旅行",
-    "Name": "FastTravel",
-    "Type": "mod",
-    "Author": "Pathoschild",
-    "DisplayAuthor": [
-      "Pathoschild"
-    ],
-    "Description": "<p>保存任意数量的地点，并可随时一键快速前往。包含多种平衡性选项；例如，探索世界时可保留一个固定的家，不必每到一个区域就费力搬运所有囤积物资。</p><p>详情请参阅<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/FastTravel#readme\">项目说明</a>和<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/FastTravel#save-safety\">存档安全说明</a>。</p>",
-    "Aliases": [
-      "Fast Travel"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/FastTravel#readme",
-    "RepoName": "FastTravel",
-    "Dependencies": [
-      "ModSettings",
-      "ModData"
-    ],
-    "Version": "1.0.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Pathoschild/TheLongDarkMods/releases/download/fast-travel%2F1.0.1/FastTravel.dll",
-    "Downloads": [
-      "https://github.com/Pathoschild/TheLongDarkMods/releases/download/fast-travel%2F1.0.1/FastTravel.dll"
-    ],
-    "AuthorUrl": "https://github.com/Pathoschild",
-    "SupportUrl": "https://www.patreon.com/Pathoschild",
-    "Categories": [
-      "Gameplay",
-      "Utility Mod",
-      "Cheats"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-04-19",
-    "Updated": "2026-11-08",
-    "Images": [
-      "/thelongdark/assets/img/mods/ce1057cbe62ccc77ca8012be.png?v=f98eafb83294",
-      "/thelongdark/assets/img/mods/1eee108a66ee17a1db94bd71.png?v=c98c772ff4c4",
-      "/thelongdark/assets/img/mods/fa79fa77bb7e2d684c83532e.png?v=51f754ee931b"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "Updated for The Long Dark 2.60+ (including Iron Road DLC). Added safety check to avoid issues before the game is launched. Fixed unneeded MelonLoader log messages.",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
-    "GameVersion": [
-      "vanilla"
-    ]
   },
   {
     "DisplayName": "加快采集速度",
@@ -9974,6 +9863,61 @@
       "issues": ""
     },
     "PreviousAuthors": "Digitalzombie",
+    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "动态追踪地图",
+    "Name": "MotionTracker",
+    "Type": "mod",
+    "Author": "okclm",
+    "DisplayAuthor": [
+      "okclm"
+    ],
+    "Description": "新增小地图，可显示动物、喷漆标记和选定的装备。",
+    "Aliases": [
+      "MotionTracker"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/okclm/MotionTracker",
+    "RepoName": "MotionTracker",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.4.1",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/okclm/MotionTracker/releases/download/v1.4.1/MotionTracker.dll",
+    "Downloads": [
+      "https://github.com/okclm/MotionTracker/releases/download/v1.4.0/MotionTracker.zip",
+      "https://github.com/okclm/MotionTracker/releases/download/v1.4.1/MotionTracker.dll"
+    ],
+    "AuthorUrl": "https://github.com/okclm?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.55",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2023-04-16",
+    "Updated": "2026-09-12",
+    "Images": [
+      "/thelongdark/assets/img/mods/24c05296b70ae1cde0c1890a.png?v=403643b1cc52"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "TLD 2.55 / Added ability to control the radar mini map placement on the screen.",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Digitalzombie",
     "Source": "https://raw.githubusercontent.com/okclm/ModListJson/refs/heads/main/okclm_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -11727,6 +11671,60 @@
       "issues": ""
     },
     "PreviousAuthors": "okclm",
+    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "生存者储藏点信息",
+    "Name": "PrepperCache",
+    "Type": "mod",
+    "Author": "okclm",
+    "DisplayAuthor": [
+      "okclm"
+    ],
+    "Description": "提供当前游戏中的生存者储藏点信息。",
+    "Aliases": [
+      "PrepperCache"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/okclm/PrepperCache",
+    "RepoName": "PrepperCache",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.2.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/okclm/PrepperCache/releases/download/v1.2.0/PrepperCache.dll",
+    "Downloads": [
+      "https://github.com/okclm/PrepperCache/releases/download/v1.2.0/PrepperCache.dll"
+    ],
+    "AuthorUrl": "https://github.com/okclm?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.52",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-04-07",
+    "Updated": "2026-04-07",
+    "Images": [
+      "/thelongdark/assets/img/mods/fff36ccad998297838e465cf.png?v=63a91ccc046d"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "TLD 2.5 / Unity 6 fix.",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "okclm",
     "Source": "https://raw.githubusercontent.com/okclm/ModListJson/refs/heads/main/okclm_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -12742,12 +12740,12 @@
       "ModSettings",
       "ModComponent"
     ],
-    "Version": "1.1.0",
+    "Version": "1.2.0",
     "Error": false,
     "AutoUpdate": true,
-    "Download": "https://github.com/BaltaZar-7/RenewableGunpowderMod/releases/download/1.1.0/RenewableGunpowderMod.zip",
+    "Download": "https://github.com/BaltaZar-7/RenewableGunpowderMod/releases/download/1.2.0/RenewableGunpowderMod.zip",
     "Downloads": [
-      "https://github.com/BaltaZar-7/RenewableGunpowderMod/releases/download/1.1.0/RenewableGunpowderMod.zip"
+      "https://github.com/BaltaZar-7/RenewableGunpowderMod/releases/download/1.2.0/RenewableGunpowderMod.zip"
     ],
     "AuthorUrl": "https://github.com/BaltaZar-7",
     "SupportUrl": "https://www.patreon.com/c/BaltaZar777/membership",
@@ -12760,7 +12758,7 @@
       "ml": "0.7.2"
     },
     "Released": "2026-01-22",
-    "Updated": "2026-01-22",
+    "Updated": "2026-12-24",
     "Images": [
       "/thelongdark/assets/img/mods/e1aec0913e74621da4c2286a.jpg?v=107d69928fd7"
     ],
@@ -13256,58 +13254,6 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/HAHAYOUDEAD/TLDModList/main/theList.json",
-    "GameVersion": [
-      "vanilla"
-    ]
-  },
-  {
-    "DisplayName": "存档备份",
-    "Name": "SaveBackup",
-    "Type": "mod",
-    "Author": "Pathoschild",
-    "DisplayAuthor": [
-      "Pathoschild"
-    ],
-    "Description": "<p>自动按小时和按天备份存档。尤其是在使用模组时，如果发生问题，可以借此恢复存档。</p><p>更多信息请查看<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/SaveBackup#readme\">说明文档</a>。</p>",
-    "Aliases": [
-      "Save Backup"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/SaveBackup#readme",
-    "RepoName": "SaveBackup",
-    "Dependencies": [
-      "ModSettings"
-    ],
-    "Version": "1.4.1",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Pathoschild/TheLongDarkMods/releases/download/save-backup%2F1.4.1/SaveBackup.dll",
-    "Downloads": [
-      "https://github.com/Pathoschild/TheLongDarkMods/releases/download/save-backup%2F1.4.1/SaveBackup.dll"
-    ],
-    "AuthorUrl": "https://github.com/Pathoschild",
-    "SupportUrl": "https://www.patreon.com/Pathoschild",
-    "Categories": [
-      "Utility Mod"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-04-19",
-    "Updated": "2026-11-08",
-    "Images": [
-      "/thelongdark/assets/img/mods/f421eba8d461a71ca5ea9026.png?v=67d6107651d2"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "Updated for The Long Dark 2.60+ (including Iron Road DLC). Added default values to the mod settings UI descriptions. The README.txt in backup zips no longer mentions folders which don't exist.",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -13877,56 +13823,6 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/moosemeat817/ModListJson/refs/heads/main/moosemeat_tld_mods.json",
     "GameVersion": []
-  },
-  {
-    "DisplayName": "显示交易者信任度",
-    "Name": "ShowTraderTrust",
-    "Type": "mod",
-    "Author": "Pathoschild",
-    "DisplayAuthor": [
-      "Pathoschild"
-    ],
-    "Description": "<p>通过无线电与交易者交谈时，显示当前的信任等级。</p><p>更多信息请查看<a href=\"https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/ShowTraderTrust#readme\">说明文档</a>。</p>",
-    "Aliases": [
-      "Show Trader Trust"
-    ],
-    "Replaces": [],
-    "ModUrl": "https://github.com/Pathoschild/TheLongDarkMods/tree/stable/src/ShowTraderTrust#readme",
-    "RepoName": "ShowTraderTrust",
-    "Dependencies": [],
-    "Version": "1.0.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/Pathoschild/TheLongDarkMods/releases/download/show-trader-trust%2F1.0.2/ShowTraderTrust.dll",
-    "Downloads": [
-      "https://github.com/Pathoschild/TheLongDarkMods/releases/download/show-trader-trust%2F1.0.2/ShowTraderTrust.dll"
-    ],
-    "AuthorUrl": "https://github.com/Pathoschild",
-    "SupportUrl": "https://www.patreon.com/Pathoschild",
-    "Categories": [
-      "Quality of Life"
-    ],
-    "TestedOn": {
-      "tld": "2.60",
-      "ml": "0.7.2"
-    },
-    "Released": "2026-04-26",
-    "Updated": "2026-11-08",
-    "Images": [
-      "/thelongdark/assets/img/mods/0f520b726761dd1595fcf8bd.png?v=ee5690e3689e"
-    ],
-    "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "Updated for The Long Dark 2.60+ (including Iron Road DLC). Fixed unneeded MelonLoader log messages.",
-      "notes": "",
-      "issues": ""
-    },
-    "PreviousAuthors": "",
-    "Source": "https://raw.githubusercontent.com/Pathoschild/TheLongDarkMods/refs/heads/stable/mod-list.json",
-    "GameVersion": [
-      "tftft"
-    ]
   },
   {
     "DisplayName": "静步行者",
