@@ -520,6 +520,59 @@
       "issues": ""
     },
     "PreviousAuthors": "ds5678",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "自定义交互工具",
+    "Name": "AlternativeActionUtilities",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "用于为游戏物件添加自定义点击操作的工具模组。",
+    "Aliases": [
+      "AlternativeActionUtilities"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/AlternativeActionUtilities",
+    "RepoName": "AlternativeActionUtilities",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.1.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/AlternativeActionUtilities/releases/download/v1.10/AlternativeActionUtilities.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/AlternativeActionUtilities/releases/download/v1.10/AlternativeActionUtilities.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2023-04-07",
+    "Updated": "2023-04-07",
+    "Images": [
+      "/thelongdark/assets/img/mods/33ff8f8f49c21ec04da3e05f.jpg?v=a5bc15f24e58"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "First after-DLC release",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -945,7 +998,115 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "音频核心",
+    "Name": "AudioCore",
+    "Type": "plugin",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "这是一个插件！这是插件！这是插件！安装前请确认你需要的是插件。",
+    "Aliases": [
+      "AudioCore"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/AudioCore",
+    "RepoName": "AudioCore",
+    "Dependencies": [],
+    "Version": "3.1.5",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/DigitalzombieTLD/AudioCore/releases/download/v3.1.5/AudioCore.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/AudioCore/releases/download/v3.1.5/AudioCore.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Audio",
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.51",
+      "ml": "0.7.2.0"
+    },
+    "Released": "",
+    "Updated": "2026-07-01",
+    "Images": [
+      "/thelongdark/assets/img/mods/5a79b1d602c6a15db3b0ba90.jpg?v=27f9cbc6f63c"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Fix by Meh",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "音频管理器",
+    "Name": "AudioManager",
+    "Type": "library",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "用于加载自定义音效并控制原版音频的辅助模组。<br><br>可关闭照明弹和瀑布音效、调整室内风声等环境音量，以及调节极光音乐音量。",
+    "Aliases": [
+      "AudioManager"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/AudioManager/",
+    "RepoName": "AudioManager",
+    "Dependencies": [
+      "ModSettings",
+      "AudioCore"
+    ],
+    "Version": "2.0.5",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/AudioManager/releases/download/v2.0.5/AudioManager.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/AudioManager/releases/download/v2.0.5/AudioManager.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Audio",
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.52",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2023-01-14",
+    "Updated": "2026-04-02",
+    "Images": [
+      "/thelongdark/assets/img/mods/bcd52242bf04bfeaac224426.jpg?v=dbd87b8ab2da"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "I did more stuff!",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -1312,6 +1473,61 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "秋日暖意",
+    "Name": "AutumnComforts",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "新增 4 种烹饪食谱和一种新食材——南瓜，并重新加入部分“4 Days of Night”（4DON）活动物品。",
+    "Aliases": [
+      "AutumnComforts",
+      "v1.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/AutumnComforts",
+    "RepoName": "AutumnComforts",
+    "Dependencies": [
+      "ModComponent"
+    ],
+    "Version": "1.0.4",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.4",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/AutumnComforts/releases/tag/v1.0.4"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Gameplay",
+      "Gear Items",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-10-27",
+    "Updated": "2026-12-19",
+    "Images": [
+      "/thelongdark/assets/img/mods/476dcea03e1b82ec0c39e90c.jpg?v=75e65f9232e1"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/AutumnComforts",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "tftft"
+    ]
   },
   {
     "DisplayName": "后台加载",
@@ -2365,6 +2581,63 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "烛光",
+    "Name": "Candlelight",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "新增蜡烛和用于制作蜡烛的材料。",
+    "Aliases": [
+      "Candlelight",
+      "Candlelight_2.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/Candlelight/",
+    "RepoName": "Candlelight",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "ModData"
+    ],
+    "Version": "2.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/Candlelight/releases/download/v2.0.0/Candlelight_2.0.0.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/Candlelight/releases/download/v2.0.0/Candlelight_2.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay",
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.51",
+      "ml": "0.7.2.0"
+    },
+    "Released": "",
+    "Updated": "2026-01-03",
+    "Images": [
+      "/thelongdark/assets/img/mods/b8296d345465d20f5f917123.jpg?v=a5ee553eda6a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -2416,6 +2689,61 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/TonisGaming.JSON",
     "GameVersion": [
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "罐头厂工作台改良",
+    "Name": "CanneryManufacturing",
+    "Type": "mod",
+    "Author": "Varrxion",
+    "DisplayAuthor": [
+      "Varrxion"
+    ],
+    "Description": "改善黯淡海湾 Last Resort 罐头厂工作间的使用体验，尤其适用于流浪者难度。",
+    "Aliases": [
+      "CanneryManufacturing"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Varrxion/CanneryManufacturing",
+    "RepoName": "CanneryManufacturing",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.7.3",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/Varrxion/CanneryManufacturing/releases/download/1.7.3/CanneryManufacturing.zip",
+    "Downloads": [
+      "https://github.com/Varrxion/CanneryManufacturing/releases/download/1.7.3/CanneryManufacturing.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay",
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.39",
+      "ml": "0.6.6.0"
+    },
+    "Released": "2023-04-14",
+    "Updated": "2024-12-13",
+    "Images": [
+      "/thelongdark/assets/img/mods/6b57359134b1ded26d10b679.jpg?v=38b9713f6d7a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "Digitalzombie, Atlas Lumi, ds5678",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
       "tftft"
     ]
   },
@@ -2631,6 +2959,58 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "游戏中调整自定义设置",
+    "Name": "ChangeCustomSettings",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "允许在游戏进行期间修改难度设置。",
+    "Aliases": [
+      "ChangeCustomSettings"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/ChangeCustomSettings",
+    "RepoName": "ChangeCustomSettings",
+    "Dependencies": [],
+    "Version": "1.1.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/ChangeCustomSettings/releases/download/v1.1.0/ChangeCustomSettings.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/ChangeCustomSettings/releases/download/v1.1.0/ChangeCustomSettings.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Misc",
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.43",
+      "ml": "0.6.6.0"
+    },
+    "Released": "2025-05-06",
+    "Updated": "2025-05-28",
+    "Images": [
+      "/thelongdark/assets/img/mods/dac9d9c54bf81699a61a477a.jpg?v=ff0a6569826a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -2739,6 +3119,61 @@
     "Source": "https://raw.githubusercontent.com/Ezinw/ModListTLD/refs/heads/main/ModListTLD.json",
     "GameVersion": [
       "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "自选开局状态",
+    "Name": "ChooseStartingCondition",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "允许在新游戏开始时设置角色状态，包括疲劳、饥饿、口渴、体温、伤势和疾病。",
+    "Aliases": [
+      "ChooseStartingCondition",
+      "ChooseStartingConditions"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions",
+    "RepoName": "ChooseStartingCondition",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "2.1.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions/releases/download/v2.1.1/ChooseStartingConditions.dll",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/ChooseStartingConditions/releases/download/v2.1.1/ChooseStartingConditions.dll"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Gameplay",
+      "Cheats",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.58",
+      "ml": "0.7.2"
+    },
+    "Released": "2025-07-24",
+    "Updated": "2025-09-20",
+    "Images": [
+      "/thelongdark/assets/img/mods/73c98a6792447efaa82fdd27.jpg?v=03efeb7811b6"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/ChooseStartingConditions",
+      "issues": ""
+    },
+    "PreviousAuthors": "Cass, Phaedrus",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
       "tftft"
     ]
   },
@@ -3201,6 +3636,57 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "移除美洲狮主菜单音效",
+    "Name": "CougarSoundBegone",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "启动游戏时移除主菜单中美洲狮的音效。",
+    "Aliases": [
+      "CougarSoundBegone",
+      "CougarSoundBegone_1.3.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/CougarSoundBegone",
+    "RepoName": "CougarSoundBegone",
+    "Dependencies": [],
+    "Version": "1.3.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/CougarSoundBegone/releases/download/v1.3.0/CougarSoundBegone_1.3.0.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/CougarSoundBegone/releases/download/v1.3.0/CougarSoundBegone_1.3.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Audio"
+    ],
+    "TestedOn": {
+      "tld": "2.51",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2024-06-27",
+    "Updated": "2026-01-03",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -3258,6 +3744,61 @@
     "Source": "https://raw.githubusercontent.com/Jods-Its/ModList-JSON/main/Jods-Its.JSON",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "舒适靠垫",
+    "Name": "CozyCushions",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "新增 14 种可制作的靠垫；可以坐在椅子、长凳、马桶等物件上，并可选择启用增益效果。",
+    "Aliases": [
+      "CozyCushions"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/CozyCushions",
+    "RepoName": "CozyCushions",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "1.9.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.9.0/CozyCushions.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/CozyCushions/releases/download/v1.9.0/CozyCushions.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Gear Items"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2023-10-12",
+    "Updated": "2026-12-09",
+    "Images": [
+      "/thelongdark/assets/img/mods/52bfe40b03c8e93ec6a17bca.jpg?v=c36fed7ce20a"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Stuff",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -3777,7 +4318,114 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "开发者控制台",
+    "Name": "DeveloperConsole",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie",
+      "FINDarkside",
+      "zeobviouslyfakeacc",
+      "ds5678"
+    ],
+    "Description": "在游戏中启用 Hinterland 的开发者控制台。按 F1 打开或关闭控制台，输入“help”可查看命令列表。",
+    "Aliases": [
+      "DeveloperConsole"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/TLD-Developer-Console/",
+    "RepoName": "DeveloperConsole",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.8.8",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/TLD-Developer-Console/releases/download/v1.8.8/DeveloperConsole.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/TLD-Developer-Console/releases/download/v1.8.8/DeveloperConsole.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod",
+      "Cheats"
+    ],
+    "TestedOn": {
+      "tld": "2.54",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2023-04-02",
+    "Updated": "2026-04-22",
+    "Images": [
+      "/thelongdark/assets/img/mods/eea4ccceec2805306f116adb.jpg?v=22ca54c51753"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "冬日秘境开发者控制台",
+    "Name": "DeveloperConsoleWintermute",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "剧情模式控制台。详细操作说明请查看版本发布说明。",
+    "Aliases": [
+      "DeveloperConsoleWintermute"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/DeveloperConsoleWintermute",
+    "RepoName": "DeveloperConsoleWintermute",
+    "Dependencies": [],
+    "Version": "1.7.2",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/DigitalzombieTLD/DeveloperConsoleWintermute/releases/download/v1.7.2/DeveloperConsoleWintermute.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/DeveloperConsoleWintermute/releases/download/v1.7.2/DeveloperConsoleWintermute.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod",
+      "Cheats"
+    ],
+    "TestedOn": {
+      "tld": "2.20",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2026-03-21",
+    "Updated": "2026-04-01",
+    "Images": [
+      "/thelongdark/assets/img/mods/1b62b74e3e5037b68e6c13c2.jpg?v=e93e6d448540"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "Check release notes for instructions. Wintermute version lacks behind survival version.",
+      "issues": ""
+    },
+    "PreviousAuthors": "FINDarkside, zeobviouslyfakeacc, ds5678",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -3940,6 +4588,61 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
     "GameVersion": [
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "DualSenseX",
+    "Name": "DualSenseX",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "请查看 GitHub 上的使用说明。",
+    "Aliases": [
+      "DualSenseX",
+      "DualSenseX_1.0.3"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/DualSenseX/",
+    "RepoName": "DualSenseX",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.3",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/DualSenseX/releases/download/1.0.3/DualSenseX_1.0.3.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/DualSenseX/releases/download/1.0.3/DualSenseX_1.0.3.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1"
+    },
+    "Released": "2024-02-16",
+    "Updated": "2024-02-16",
+    "Images": [
+      "/thelongdark/assets/img/mods/b174b628a5ae05b9fc2d64d1.jpg?v=4f22f8243544"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
       "tftft"
     ]
   },
@@ -5367,6 +6070,62 @@
     ]
   },
   {
+    "DisplayName": "采集者的乐趣",
+    "Name": "ForagersDelight",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "为所有衣物增加少量（可自定义）的负重加成。",
+    "Aliases": [
+      "ForagersDelight",
+      "v1.4"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/ForagersDelight",
+    "RepoName": "ForagersDelight",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.4.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.4.0",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/ForagersDelight/releases/tag/v1.4.0"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Clothing",
+      "Cheats"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2025-10-05",
+    "Updated": "2026-12-22",
+    "Images": [
+      "/thelongdark/assets/img/mods/feb306dfdf5dc633eb4e8956.jpg?v=2ca4a9b6cb6b"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "锻炉蓝图 DLC",
     "Name": "ForgeBlueprintsDLC",
     "Type": "mod",
@@ -5470,6 +6229,57 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/moosemeat817/ModListJson/refs/heads/main/moosemeat_tld_mods.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "狐狸伙伴",
+    "Name": "FoxCompanion",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "为孤独的《漫漫长夜》玩家带来一只小狐狸伙伴。",
+    "Aliases": [
+      "FoxCompanion",
+      "TLD.FoxCompanion_Mod_v0.9.9.5_FURY"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/FoxCompanion",
+    "RepoName": "FoxCompanion",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "0.9.9.5",
+    "Error": true,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/FoxCompanion/releases/download/0.9.9.5/TLD.FoxCompanion_Mod_v0.9.9.5_FURY.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/FoxCompanion/releases/download/0.9.9.5/TLD.FoxCompanion_Mod_v0.9.9.5_FURY.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.02",
+      "ml": "0.5.7.0"
+    },
+    "Released": "",
+    "Updated": "2021-10-07",
+    "Images": [],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla"
+    ]
   },
   {
     "DisplayName": "狐狸伙伴",
@@ -5733,6 +6543,59 @@
     "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "冰箱门全幅开启",
+    "Name": "FullSwing",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "调整冰箱门的开启速度和旋转角度。",
+    "Aliases": [
+      "FullSwing"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/FullSwing/",
+    "RepoName": "FullSwing",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/FullSwing/releases/download/v1.0.0/FullSwing.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/FullSwing/releases/download/v1.0.0/FullSwing.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2023-04-09",
+    "Updated": "2023-04-09",
+    "Images": [
+      "/thelongdark/assets/img/mods/bd7eed8fba5c194d2c631c9a.jpg?v=37f6d6cb9525"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -6099,6 +6962,62 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/MarcyModList.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "界面显示调整",
+    "Name": "HUDTweaks",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom",
+      "Digitalzombie"
+    ],
+    "Description": "启用或禁用部分界面元素，让游戏体验更具沉浸感。",
+    "Aliases": [
+      "HUDTweaks",
+      "releases"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/HUDTweaks",
+    "RepoName": "HUDTweaks",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "2.0.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/HUDTweaks/releases",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/HUDTweaks/releases"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Graphics",
+      "Utility Mod",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.58",
+      "ml": "0.7.2"
+    },
+    "Released": "2025-01-02",
+    "Updated": "2026-07-09",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/HUDImprovements",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -8017,6 +8936,66 @@
     ]
   },
   {
+    "DisplayName": "皮革工艺",
+    "Name": "Leatherworks",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "新增从兽皮再生皮革的方法，并允许制作部分皮革服装；还加入可用于制作面粉、食物和绳索等物品的树皮。",
+    "Aliases": [
+      "Leatherworks",
+      "v1.4"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/Leatherworks",
+    "RepoName": "Leatherworks",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "Modders' Gear Toolbox"
+    ],
+    "Version": "1.4.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/Leatherworks/releases/tag/v1.4.1",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/Leatherworks/releases/tag/v1.4.1"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items",
+      "Clothing",
+      "Food",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.59",
+      "ml": "0.7.2"
+    },
+    "Released": "2023-11-28",
+    "Updated": "2026-11-14",
+    "Images": [
+      "/thelongdark/assets/img/mods/1104f9f406d779d9af40e047.jpg?v=2103d8705490"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "TonisGaming",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "Lithar 山脊",
     "Name": "LitharsRidge",
     "Type": "mod",
@@ -8115,6 +9094,58 @@
       "issues": ""
     },
     "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "修补破损衣物",
+    "Name": "LitharsMending",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "允许修补已经损坏至无法使用的衣物。",
+    "Aliases": [
+      "LitharsMending"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/LitharsMending",
+    "RepoName": "LitharsMending",
+    "Dependencies": [],
+    "Version": "1.1.0",
+    "Error": true,
+    "AutoUpdate": false,
+    "Download": "https://github.com/DigitalzombieTLD/LitharsMending/releases/download/1.1.0/LitharsMending.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/LitharsMending/releases/download/1.1.0/LitharsMending.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2024-10-24",
+    "Updated": "2024-10-25",
+    "Images": [
+      "/thelongdark/assets/img/mods/92ee1ff0600532f81a748678.jpg?v=e89868d973e6"
+    ],
+    "Status": {
+      "working": false,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla",
@@ -8165,6 +9196,57 @@
     },
     "PreviousAuthors": "ds5678",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/STBlade.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "孤独的虎鲸",
+    "Name": "LonelyOrca",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "将一款经典模组移植到 DLC 之后的《漫漫长夜》。一头孤独的虎鲸栖息在荒凉据点。",
+    "Aliases": [
+      "LonelyOrca"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/LonelyOrca/",
+    "RepoName": "LonelyOrca",
+    "Dependencies": [],
+    "Version": "4.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/LonelyOrca/releases/download/v4.0.0/LonelyOrca.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/LonelyOrca/releases/download/v4.0.0/LonelyOrca.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2023-04-10",
+    "Updated": "2023-04-10",
+    "Images": [
+      "/thelongdark/assets/img/mods/8c78069fbb587ba25b605f09.jpg?v=b3789d1457c8"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "WulfMarius",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
     "GameVersion": [
       "vanilla",
       "tftft"
@@ -9114,6 +10196,56 @@
       "issues": ""
     },
     "PreviousAuthors": "zeobviouslyfakeacc",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "模组设置",
+    "Name": "ModSettings",
+    "Type": "library",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "允许其他模组在游戏中显示设置。本模组本身不提供功能，仅作为其他模组的依赖项使用。<br><br>感谢 zeobviouslyfakeacc 的所有工作！",
+    "Aliases": [
+      "ModSettings"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/ModSettings/",
+    "RepoName": "ModSettings",
+    "Dependencies": [],
+    "Version": "2.2.6",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/ModSettings/releases/download/v2.2.6/ModSettings.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2023-06-22",
+    "Updated": "2026-12-09",
+    "Images": [
+      "/thelongdark/assets/img/mods/97aeda36e0a3372775bd180f.jpg?v=a288d8b1cb13"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Stuff",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "zeobviouslyfakeacc",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla"
@@ -9582,6 +10714,63 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/hzb1130/modlistjson/main/hzb1130_modlistjson.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "更多木材种类",
+    "Name": "MoreWood",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "新增两种木材：桦木，类似雪松木，刷新于桦树林；橡木，类似冷杉木，可在橡树附近找到，也会随机刷新在森林中。",
+    "Aliases": [
+      "MoreWood",
+      "v2.3"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/MoreWood",
+    "RepoName": "MoreWood",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent"
+    ],
+    "Version": "2.3.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/MoreWood/releases/tag/v2.3.0",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/MoreWood/releases/tag/v2.3.0"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.58",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-10-04",
+    "Updated": "2026-01-04",
+    "Images": [
+      "/thelongdark/assets/img/mods/a4c0748372df0e08867650dc.jpg?v=5b6aa7bbe433"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/MoreWood",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "vanilla"
+    ]
   },
   {
     "DisplayName": "动态追踪地图",
@@ -10090,6 +11279,64 @@
     "Source": "https://raw.githubusercontent.com/monsieurmeh/TLDModJSON/refs/heads/main/modlist.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "极光电视台",
+    "Name": "NorthernLightsBroadcast",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "在《漫漫长夜》中观看你喜爱的电影和电视剧。",
+    "Aliases": [
+      "NorthernLightsBroadcast",
+      "NorthernLightsBroadcast_v2.0.6"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/NorthernLightsBroadcast/",
+    "RepoName": "NorthernLightsBroadcast",
+    "Dependencies": [
+      "ModSettings",
+      "AudioCore",
+      "AudioManager"
+    ],
+    "Version": "2.0.6",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/NorthernLightsBroadcast/releases/download/v2.0.6/NorthernLightsBroadcast_v2.0.6.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/NorthernLightsBroadcast/releases/download/v2.0.6/NorthernLightsBroadcast_v2.0.6.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Graphics",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2023-05-16",
+    "Updated": "2024-10-17",
+    "Images": [
+      "/thelongdark/assets/img/mods/6f95f050fc54cb72210834f3.jpg?v=860fa0534bc7"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "BetterBases compatibility added",
+      "notes": "*.mp4 or *.avi files recommended. Videoplay uses installed codecs. Can be hit and miss, webm *could* maybe work too, feedback about working formats appreciated",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -11129,6 +12376,58 @@
     "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "自由放置物品",
+    "Name": "PlacingAnywhere",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "移除放置物品时的限制，并提供旋转和调整物品位置的操作。",
+    "Aliases": [
+      "Placing Anywhere"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/tld-placing-anywhere",
+    "RepoName": "PlacingAnywhere",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "3.0.5",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/tld-placing-anywhere/releases/download/v3.0.5/PlacingAnywhere.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/tld-placing-anywhere/releases/download/v3.0.5/PlacingAnywhere.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Gameplay"
+    ],
+    "TestedOn": {
+      "tld": "2.51",
+      "ml": "0.7.2.0"
+    },
+    "Released": "",
+    "Updated": "2026-03-20",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Stuff",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "xpazeman",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -12223,57 +13522,60 @@
     ]
   },
   {
-    "DisplayName": "无尽长夜",
-    "Name": "RelentlessNight",
+    "DisplayName": "静默末日遗物",
+    "Name": "RelicsOfTheQuietApocalypse",
     "Type": "mod",
-    "Author": "ShieldHeart",
+    "Author": "Sm4rtBoyTom",
     "DisplayAuthor": [
-      "ShieldHeart",
-      "STBlade"
+      "Sm4rtBoyTom"
     ],
-    "Description": "《漫漫长夜》2.23 请使用 RN 4.7.2；2.19 使用 RN 4.7.1；2.10 及以上版本使用 RN 4.6.3；2.06 和 2.08 使用 RN 4.6.1。<br>地球自转正在减慢，白昼与黑夜变得越来越漫长。每一个长夜都比之前更加寒冷、更加严酷。寒冷无处不在。你能在这个诡异的新世界中生存多久？<br><br>欢迎加入 Relentless Mods Discord 频道，参与模组讨论、获取更新或报告问题：<a href='https://discord.gg/GjAG9XNfR7' target='_blank'>邀请链接</a>。",
+    "Description": "恢复《漫漫长夜》早期版本中的 GearItem 贴图。（可通过 ModSettings 自定义。）",
     "Aliases": [
-      "Relentless Night"
+      "RelicsOfTheQuietApocalypse",
+      "v0.2"
     ],
     "Replaces": [],
-    "ModUrl": "https://github.com/ShieldHeart1/RelentlessNight",
-    "RepoName": "RelentlessNight",
+    "ModUrl": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse",
+    "RepoName": "RelicsOfTheQuietApocalypse",
     "Dependencies": [
-      "ModSettings",
-      "ModData"
+      "ModSettings"
     ],
-    "Version": "4.7.2",
-    "Error": false,
-    "AutoUpdate": true,
-    "Download": "https://github.com/ShieldHeart1/RelentlessNight/releases/download/4.7.2/RelentlessNight.dll",
+    "Version": "0.2.0",
+    "Error": true,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse/releases/tag/v0.2.0",
     "Downloads": [
-      "https://github.com/ShieldHeart1/RelentlessNight/releases/download/4.7.2/RelentlessNight.dll"
+      "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse/releases/tag/v0.2.0"
     ],
-    "AuthorUrl": "https://github.com/ShieldHeart1",
-    "SupportUrl": null,
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
     "Categories": [
-      "Gameplay",
-      "Overhaul"
+      "Quality of Life",
+      "Graphics",
+      "Overhaul",
+      "Utility Mod",
+      "Misc"
     ],
     "TestedOn": {
-      "tld": "2.23",
-      "ml": "0.6.1"
+      "tld": "2.58",
+      "ml": "0.7.2"
     },
-    "Released": "2023-03-30",
-    "Updated": "2023-09-29",
-    "Images": [],
+    "Released": "2025-07-24",
+    "Updated": "2026-02-28",
+    "Images": [
+      "/thelongdark/assets/img/mods/3d6d84d27b9335eec7b95117.jpg?v=ee0be131a905"
+    ],
     "Status": {
-      "working": true,
-      "beta": false,
-      "patchnotes": "Relentless Night updated to work with latest build of game - 2.23.",
-      "notes": "",
+      "working": false,
+      "beta": true,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/RelicsOfTheQuietApocalypse",
       "issues": ""
     },
-    "PreviousAuthors": "ShieldHeart",
-    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
-      "vanilla",
-      "tftft"
+      "vanilla"
     ]
   },
   {
@@ -12374,6 +13676,63 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/BaltaZar-7/TLDmodsiteBalta/heads/main/ModlistFile.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "修理工具也能修理",
+    "Name": "RepairableRepairables",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "允许修理三种用于修理、制作和打磨的基础工具：步枪清洁套件、缝纫包和磨刀石。",
+    "Aliases": [
+      "RepairableRepairables",
+      "v1.1"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/Repairable-Repairables",
+    "RepoName": "RepairableRepairables",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.1.3",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/Repairable-Repairables/releases/tag/v1.1.3",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/Repairable-Repairables/releases/tag/v1.1.3"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Gear Items",
+      "Overhaul",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.58",
+      "ml": "0.7.2"
+    },
+    "Released": "2025-05-31",
+    "Updated": "2026-06-25",
+    "Images": [
+      "/thelongdark/assets/img/mods/f614ea6afc1d6e87c563a10b.jpg?v=21cbc8874d07"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/Repairable-Repairables",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
     "GameVersion": [
       "vanilla"
     ]
@@ -12692,6 +14051,58 @@
     "Source": "https://raw.githubusercontent.com/Atmudia/ModListJsonTLD/refs/heads/main/atmudia_tld_mods.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "后台运行游戏",
+    "Name": "RunInBackground",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "游戏窗口失去焦点时，仍让游戏继续运行。",
+    "Aliases": [
+      "RunInBackground"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/RunInBackground",
+    "RepoName": "RunInBackground",
+    "Dependencies": [],
+    "Version": "1.2.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/RunInBackground/releases/download/v1.2.0/RunInBackground.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/RunInBackground/releases/download/v1.2.0/RunInBackground.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2024-07-01",
+    "Updated": "2024-07-01",
+    "Images": [
+      "/thelongdark/assets/img/mods/cddb2e8f531806d6cc4fd9b1.jpg?v=6c4f6180f0fa"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -13736,6 +15147,59 @@
     ]
   },
   {
+    "DisplayName": "环形菜单加入煎锅",
+    "Name": "SkilletInRadial",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "顾名思义：将煎锅加入环形菜单。",
+    "Aliases": [
+      "SkilletInRadial"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/SkilletInRadial",
+    "RepoName": "SkilletInRadial",
+    "Dependencies": [],
+    "Version": "1.1.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/SkilletInRadial/releases/download/v1.1.1/SkilletInRadial.dll",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/SkilletInRadial/releases/download/v1.1.1/SkilletInRadial.dll"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Quality of Life",
+      "Gameplay",
+      "Utility Mod",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.58",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-01-31",
+    "Updated": "2026-10-29",
+    "Images": [
+      "/thelongdark/assets/img/mods/b4faaa061bea234e905e824f.jpg?v=0832008420f7"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/SkilletInRadial?tab=readme-ov-file",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "tftft"
+    ]
+  },
+  {
     "DisplayName": "跳过开场动画增强版",
     "Name": "SkipIntroRedux",
     "Type": "mod",
@@ -13947,6 +15411,65 @@
     "Source": "https://raw.githubusercontent.com/leatherneck6017/ModListJson/refs/heads/master/leatherneck6017_tld_mods.json",
     "GameVersion": [
       "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "纸牌接龙",
+    "Name": "Solitaire",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "优雅地消磨时间——来玩一局纸牌接龙吧。",
+    "Aliases": [
+      "Solitaire",
+      "Solitaire_1.4.4"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/Solitaire/",
+    "RepoName": "Solitaire",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "AudioCore",
+      "DeveloperConsole",
+      "AudioManager"
+    ],
+    "Version": "1.4.4",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/Solitaire/releases/download/v1.4.4/Solitaire_1.4.4.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/Solitaire/releases/download/v1.4.4/Solitaire_1.4.4.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Gameplay",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "",
+    "Updated": "2024-10-20",
+    "Images": [
+      "/thelongdark/assets/img/mods/ffe92a0468a5045f87756e22.jpg?v=7639e62f3b04"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "Bugfixes",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
     ]
   },
   {
@@ -14268,6 +15791,67 @@
     "Source": "https://raw.githubusercontent.com/Arkhorse/TLD-Modlist/main/modlist.json",
     "GameVersion": [
       "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "潜行者辅助药剂",
+    "Name": "StalkerAidsAndSupplements",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "扩展急救系统，灵感来自《潜行者》系列。兼容 Improved Afflictions。更多信息请查看 GitHub Wiki。",
+    "Aliases": [
+      "StalkerAidsAndSupplements",
+      "v4.2"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements",
+    "RepoName": "StalkerAidsAndSupplements",
+    "Dependencies": [
+      "ModSettings",
+      "ModComponent",
+      "ModData",
+      "AlcoholMod",
+      "AfflictionComponent",
+      "ExpandedTradingFramework"
+    ],
+    "Version": "4.2.0",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.2.0",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/StalkerAidsAndSupplements/releases/tag/v4.2.0"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Gameplay",
+      "Gear Items",
+      "Overhaul",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2024-08-01",
+    "Updated": "2026-11-14",
+    "Images": [
+      "/thelongdark/assets/img/mods/db23dd549cd6b96f7b85d74a.jpg?v=02b84c82b3ff"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
       "tftft"
     ]
   },
@@ -14836,6 +16420,63 @@
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/EtherSystem/TLDModsListJson/refs/heads/main/modlist_EtherSystemMods.json",
     "GameVersion": []
+  },
+  {
+    "DisplayName": "甜味改造",
+    "Name": "SweetTreats",
+    "Type": "mod",
+    "Author": "Sm4rtBoyTom",
+    "DisplayAuthor": [
+      "Sm4rtBoyTom"
+    ],
+    "Description": "为大多数饮料和食物加入甜味机制。",
+    "Aliases": [
+      "SweetTreats",
+      "v1.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/Sm4rtBoyTom/SweetTreats",
+    "RepoName": "SweetTreats",
+    "Dependencies": [
+      "ModComponent",
+      "ModSettings",
+      "ExpandedTradingFramework"
+    ],
+    "Version": "1.0.1",
+    "Error": false,
+    "AutoUpdate": false,
+    "Download": "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.1",
+    "Downloads": [
+      "https://github.com/Sm4rtBoyTom/SweetTreats/releases/tag/v1.0.1"
+    ],
+    "AuthorUrl": "https://github.com/Sm4rtBoyTom",
+    "SupportUrl": "https://ko-fi.com/sm4rtboytom",
+    "Categories": [
+      "Gameplay",
+      "Gear Items",
+      "Food"
+    ],
+    "TestedOn": {
+      "tld": "2.61",
+      "ml": "0.7.2"
+    },
+    "Released": "2026-11-14",
+    "Updated": "2026-12-19",
+    "Images": [
+      "/thelongdark/assets/img/mods/415cee2be28a2f681eceade9.jpg?v=d4e82cf51baf"
+    ],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "https://github.com/Sm4rtBoyTom/SweetTreats",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Sm4rtBoyTom/ModListJson/refs/heads/main/Sm4rtBoyTomModList.json",
+    "GameVersion": [
+      "tftft"
+    ]
   },
   {
     "DisplayName": "狼皮围巾",
@@ -16456,6 +18097,56 @@
       "issues": ""
     },
     "PreviousAuthors": "yukieji, sinai",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
+    "GameVersion": [
+      "vanilla"
+    ]
+  },
+  {
+    "DisplayName": "《漫漫长夜》Unity Explorer",
+    "Name": "UnityExplorerTLD",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "针对《漫漫长夜》优化的 UnityExplorer。",
+    "Aliases": [
+      "UnityExplorerTLD",
+      "UnityExplorerTLD_6.0.0"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/UnityExplorerTLD/",
+    "RepoName": "UnityExplorerTLD",
+    "Dependencies": [],
+    "Version": "6.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/UnityExplorerTLD/releases/download/v6.0.0/UnityExplorerTLD_6.0.0.zip",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/UnityExplorerTLD/releases/download/v6.0.0/UnityExplorerTLD_6.0.0.zip"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Misc",
+      "Utility Mod"
+    ],
+    "TestedOn": {
+      "tld": "2.51",
+      "ml": "0.7.2.0"
+    },
+    "Released": "2024-12-08",
+    "Updated": "2026-01-03",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "yukieji, sinai",
     "Source": "https://raw.githubusercontent.com/DigitalzombieTLD/ModListJson/master/digitalzombie_tld_mods.json",
     "GameVersion": [
       "vanilla"
@@ -17338,6 +19029,58 @@
     },
     "PreviousAuthors": "",
     "Source": "https://raw.githubusercontent.com/TLD-Mods/ModLists/refs/heads/master/xpazeman.json",
+    "GameVersion": [
+      "vanilla",
+      "tftft"
+    ]
+  },
+  {
+    "DisplayName": "我知道了",
+    "Name": "YesIKnow",
+    "Type": "mod",
+    "Author": "Digitalzombie",
+    "DisplayAuthor": [
+      "Digitalzombie"
+    ],
+    "Description": "禁用物品和/或火源上的悬停提示文字。",
+    "Aliases": [
+      "Yes I Know"
+    ],
+    "Replaces": [],
+    "ModUrl": "https://github.com/DigitalzombieTLD/YesIKnow",
+    "RepoName": "YesIKnow",
+    "Dependencies": [
+      "ModSettings"
+    ],
+    "Version": "1.0.0",
+    "Error": false,
+    "AutoUpdate": true,
+    "Download": "https://github.com/DigitalzombieTLD/YesIKnow/releases/download/v1.0.0/YesIKnow.dll",
+    "Downloads": [
+      "https://github.com/DigitalzombieTLD/YesIKnow/releases/download/v1.0.0/YesIKnow.dll"
+    ],
+    "AuthorUrl": "https://github.com/DigitalzombieTLD?tab=repositories",
+    "SupportUrl": null,
+    "Categories": [
+      "Quality of Life",
+      "Misc"
+    ],
+    "TestedOn": {
+      "tld": "2.32",
+      "ml": "0.6.1.0"
+    },
+    "Released": "2024-07-01",
+    "Updated": "2024-07-01",
+    "Images": [],
+    "Status": {
+      "working": true,
+      "beta": false,
+      "patchnotes": "",
+      "notes": "",
+      "issues": ""
+    },
+    "PreviousAuthors": "",
+    "Source": "https://raw.githubusercontent.com/Burakalite/ModInstallerDescription/master/RelentlessNight.json",
     "GameVersion": [
       "vanilla",
       "tftft"
