@@ -316,7 +316,7 @@ UserState.prototype = {
 		}
 
 		return new Promise((resolve) => {
-			$.getJSON("/thelongdark/fix.json", function (fixMods) {
+			/* $.getJSON("/thelongdark/fix.json", function (fixMods) {
 				try {
 					console.log(fixMods);
 					for (const key in manifest) {
@@ -334,7 +334,38 @@ UserState.prototype = {
 				} finally {
 					resolve(false)
 				}
-			})
+			}) */
+			try {
+				let fixMods = { // 补丁1
+					"快速旅行": {
+						"tag": "fast-travel/1.0.1"
+					},
+					"存档备份": {
+						"tag": "save-backup/1.4.1"
+					},
+					"显示交易者信任度": {
+						"tag": "show-trader-trust/1.0.2"
+					},
+					"探索时自动绘制地图": {
+						"tag": "auto-fill-map-on-explore/1.1.0"
+					}
+				};
+				console.log(fixMods);
+				for (const key in manifest) {
+					if (Object.hasOwn(fixMods, key)) {
+						manifest[key]["Args"].push(fixMods[key]["tag"]);
+						console.log("追加标签", key, fixMods[key]["tag"]);
+					}
+				}
+
+				_this.copyTextToClipboard(
+					JSON.stringify(manifest, null, 4),
+					feedback.length ? "清单已复制，但" + feedback.join("；") : "已复制收藏模组清单（包括前置模组）。"
+				);
+				resolve(manifest)
+			} finally {
+				resolve(false)
+			}
 		})
 	},
 
@@ -355,24 +386,52 @@ UserState.prototype = {
 		}
 	},
 
+
 	copyTextToClipboard: function (text, successMessage) {
 		var _this = this;
 		var clipboard = window.navigator.clipboard;
-		if (window.isSecureContext && clipboard && typeof clipboard.writeText === "function") {
+
+		// 复制失败时使用 SweetAlert2 提示手动复制
+		function showManualCopy(error) {
+			if (error) {
+				console.error("Could not copy favorites manifest to clipboard.", error);
+			}
+
+			Swal.fire({
+				title: "复制失败",
+				text: "请手动复制以下内容",
+				input: "textarea",
+				inputValue: text,
+				inputAttributes: {
+					"aria-label": "需要手动复制的内容",
+					"spellcheck": "false"
+				},
+				showCancelButton: false,
+				confirmButtonText: "完成",
+				didOpen: function () {
+					var textarea = Swal.getInput();
+					if (textarea) {
+						textarea.focus();
+						textarea.select();
+					}
+				}
+			});
+		}
+
+		if (window.isSecureContext &&
+			clipboard &&
+			typeof clipboard.writeText === "function") {
 			try {
 				clipboard.writeText(text).then(function () {
 					_this.showNotice(successMessage);
-				}, function (error) {
-					console.error("Could not copy favorites manifest to clipboard.", error);
-					_this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
-				});
+				}).catch(showManualCopy);
 			} catch (error) {
-				console.error("Could not copy favorites manifest to clipboard.", error);
-				_this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
+				showManualCopy(error);
 			}
 			return;
 		}
 
+		// 兼容旧浏览器
 		var textarea = document.createElement("textarea");
 		textarea.value = text;
 		textarea.setAttribute("readonly", "");
@@ -387,15 +446,17 @@ UserState.prototype = {
 		} catch (error) {
 			console.error("Could not copy favorites manifest to clipboard.", error);
 		}
+
 		document.body.removeChild(textarea);
 
 		if (!copied) {
-			console.error("Could not copy favorites manifest: browser copy command failed.");
-			this.showNotice("复制清单失败，请检查浏览器剪贴板权限。");
+			showManualCopy();
 			return;
 		}
+
 		this.showNotice(successMessage);
 	},
+
 
 	collectMissingDependencies: function (modId) {
 		var _this = this;
