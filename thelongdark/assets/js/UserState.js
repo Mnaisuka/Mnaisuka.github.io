@@ -276,8 +276,10 @@ UserState.prototype = {
 
 			manifest[mod.displayName || mod.name || modId] = {
 				"Description": mod.description || "",
+				"Download": mod.downloadURL,
 				"Args": args
 			};
+			console.log(manifest);
 		}
 
 		Array.from(this.favorites).forEach(function (favoriteId) {
